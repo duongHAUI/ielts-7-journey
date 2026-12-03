@@ -1,0 +1,141 @@
+{
+ "slug": "listening-b-daily",
+ "title": "Daily Activities: My weekday",
+ "description": "Nghe một người mô tả ngày làm việc, chú ý giờ giấc.",
+ "category": "Listening",
+ "level": "Beginner",
+ "difficulty": "Easy",
+ "durationMinutes": 8,
+ "topics": [
+  "daily-activities"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "A day in the life of Mai",
+   "instructions": "Nghe Mai kể về một ngày của cô ấy.",
+   "passage": null,
+   "transcript": "Hi, I'm Mai. On weekdays I get up at six o'clock. I have breakfast with my mum, usually bread and milk.\nI leave home at seven and go to work by motorbike. I work in an office from eight to five.\nAt lunchtime, I eat with my colleagues in a small restaurant near the office.\nIn the evening I go to the gym on Mondays and Wednesdays. On other days, I watch TV or read a book.\nI usually go to bed at eleven.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "NoteCompletion",
+     "groupInstruction": "Viết MỘT TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "Gets up at ______ o'clock",
+     "answers": [
+      "6",
+      "six"
+     ],
+     "explanation": "\"I get up at six o'clock\".",
+     "evidence": "On weekdays I get up at six o'clock.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "How does Mai go to work?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"go to work by motorbike\".",
+     "evidence": "go to work by motorbike",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "by bus"
+      },
+      {
+       "key": "B",
+       "text": "by bike"
+      },
+      {
+       "key": "C",
+       "text": "by motorbike"
+      },
+      {
+       "key": "D",
+       "text": "on foot"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Where does Mai have lunch?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"in a small restaurant near the office\".",
+     "evidence": "I eat with my colleagues in a small restaurant near the office",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "at home"
+      },
+      {
+       "key": "B",
+       "text": "in the office"
+      },
+      {
+       "key": "C",
+       "text": "in a restaurant near the office"
+      },
+      {
+       "key": "D",
+       "text": "in the park"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Which days does Mai go to the gym?",
+     "answers": [
+      "A"
+     ],
+     "explanation": "\"on Mondays and Wednesdays\".",
+     "evidence": "I go to the gym on Mondays and Wednesdays",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Monday and Wednesday"
+      },
+      {
+       "key": "B",
+       "text": "Tuesday and Thursday"
+      },
+      {
+       "key": "C",
+       "text": "every day"
+      },
+      {
+       "key": "D",
+       "text": "weekends"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+  "code": "pre-ielts",
+  "order": 3,
+  "title": "Pre-IELTS",
+  "subtitle": "Làm quen IELTS",
+  "description": "Làm quen các dạng câu hỏi IELTS, nền tảng Writing Task 1/2 và Speaking Part 1.",
+  "bandLabel": "4.0 – 5.0",
+  "estimatedHours": 100,
+  "goals": [
+    "Nhận biết mọi dạng câu hỏi Listening/Reading",
+    "Viết được bài Task 1 và Task 2 cơ bản",
+    "Trả lời trôi chảy Speaking Part 1"
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "title": "Làm quen bài thi IELTS",
+      "description": "Hiểu cấu trúc, cách chấm điểm và cách làm từng phần.",
+      "skill": "Strategy",
+      "lessons": [
+        {
+          "slug": "p-exam-format",
+          "title": "Tổng quan bài thi IELTS Academic",
+          "summary": "4 kỹ năng, thời gian, số câu và cách tính band điểm.",
+          "skill": "Strategy",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "strategy.exam-format"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Kỹ năng | Thời gian | Nội dung |\n|---|---|---|\n| **Listening** | ~30 phút | 4 phần, 40 câu |\n| **Reading** | 60 phút | 3 bài đọc, 40 câu |\n| **Writing** | 60 phút | Task 1 (≥150 từ, ~20 phút) + Task 2 (≥250 từ, ~40 phút) |\n| **Speaking** | 11–14 phút | Part 1, 2, 3 với giám khảo |\n\n## Cách tính band\n- Listening & Reading: số câu đúng (trên 40) được quy đổi sang band 0–9.\n- Writing & Speaking: chấm theo 4 tiêu chí, mỗi tiêu chí 0–9.\n- **Overall** = trung bình 4 kỹ năng, làm tròn đến 0.5 gần nhất (ví dụ 6.25 → 6.5; 6.75 → 7.0).\n\n## Muốn đạt 7.0 cần gì?\nThông thường cần khoảng **30/40 câu** Listening, **30/40** Reading (Academic), và Writing/Speaking ổn định ở mức 6.5–7.0. Con số chính xác thay đổi theo từng đề."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Writing Task 2 yêu cầu tối thiểu bao nhiêu từ?",
+                    "options": [
+                      "150",
+                      "200",
+                      "250",
+                      "300"
+                    ],
+                    "answer": "250",
+                    "explanation": "Task 1 ≥ 150 từ, Task 2 ≥ 250 từ.",
+                    "tag": "strategy.exam-format"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Điểm 4 kỹ năng: 7.0, 6.5, 6.0, 6.5 → trung bình 6.5. Overall là:",
+                    "options": [
+                      "6.0",
+                      "6.5",
+                      "7.0",
+                      "6.25"
+                    ],
+                    "answer": "6.5",
+                    "explanation": "Trung bình = 6.5 → giữ nguyên 6.5.",
+                    "tag": "strategy.exam-format"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Điểm 4 kỹ năng: 7.0, 7.0, 6.5, 6.5 → trung bình 6.75. Overall là:",
+                    "options": [
+                      "6.5",
+                      "6.75",
+                      "7.0",
+                      "7.5"
+                    ],
+                    "answer": "7.0",
+                    "explanation": ".75 được làm tròn lên band nguyên tiếp theo → 7.0.",
+                    "tag": "strategy.exam-format"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Listening theo dạng câu hỏi",
+      "description": "Các dạng câu hỏi Listening và kỹ thuật tương ứng.",
+      "skill": "Listening",
+      "lessons": [
+        {
+          "slug": "p-form-completion",
+          "title": "Listening: Form & Note completion",
+          "summary": "Đọc trước câu hỏi, đoán loại từ, chú ý giới hạn số từ.",
+          "skill": "Listening",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "listening.form-completion",
+            "listening.numbers",
+            "listening.distractors"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Các bước làm bài\n1. **Đọc hướng dẫn**: *Write NO MORE THAN TWO WORDS AND/OR A NUMBER* – viết quá số từ là sai.\n2. **Đoán loại thông tin** cần điền: số? tên? ngày? danh từ?\n3. **Nghe từ khóa** và chú ý **thông tin bị sửa**: *\"It's on the 15th… oh sorry, the 16th.\"* → đáp án 16th.\n4. **Kiểm tra chính tả** – sai chính tả là sai."
+              }
+            },
+            {
+              "kind": "Audio",
+              "body": {
+                "title": "Booking a gym membership",
+                "script": "Receptionist: Good afternoon, Fitness Plus. How can I help?\nCaller: Hi, I'd like to join the gym. Could you tell me about membership?\nReceptionist: Sure. Can I take your name first?\nCaller: It's David Clarke. That's C-L-A-R-K-E.\nReceptionist: Thank you. And your date of birth?\nCaller: The fourteenth of March, nineteen ninety-eight.\nReceptionist: We have two options: standard membership is twenty-five pounds a month, and premium is forty pounds, which includes swimming.\nCaller: I'll go for standard. Actually, no – I love swimming, so I'll take premium.\nReceptionist: Great. When would you like to start?\nCaller: Next Monday, please.",
+                "audioUrl": null,
+                "note": "Âm thanh được đọc bằng giọng máy của trình duyệt."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "text",
+                    "prompt": "Surname: ______ (ONE WORD)",
+                    "answer": [
+                      "Clarke"
+                    ],
+                    "explanation": "Được đánh vần C-L-A-R-K-E – chú ý chữ E ở cuối.",
+                    "tag": "listening.form-completion"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "text",
+                    "prompt": "Date of birth: 14th ______ 1998 (ONE WORD)",
+                    "answer": [
+                      "March"
+                    ],
+                    "explanation": "\"The fourteenth of March\".",
+                    "tag": "listening.numbers"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "text",
+                    "prompt": "Monthly fee: £______ (NUMBER)",
+                    "answer": [
+                      "40",
+                      "forty"
+                    ],
+                    "explanation": "Ban đầu chọn standard (£25) nhưng đổi sang premium (£40) – bẫy thông tin thay đổi.",
+                    "tag": "listening.distractors"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "text",
+                    "prompt": "Start date: next ______ (ONE WORD)",
+                    "answer": [
+                      "Monday"
+                    ],
+                    "explanation": "\"Next Monday, please.\"",
+                    "tag": "listening.form-completion"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Reading theo dạng câu hỏi",
+      "description": "Kỹ thuật cho các dạng câu hỏi Reading phổ biến.",
+      "skill": "Reading",
+      "lessons": [
+        {
+          "slug": "p-tfng",
+          "title": "Reading: True / False / Not Given",
+          "summary": "Phân biệt False và Not Given – dạng câu hỏi khiến nhiều người mất điểm nhất.",
+          "skill": "Reading",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 18,
+          "tags": [
+            "reading.tfng",
+            "reading.paraphrase"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Đáp án | Khi nào |\n|---|---|\n| **TRUE** | Bài đọc nói **giống** câu hỏi (thường được paraphrase) |\n| **FALSE** | Bài đọc nói **ngược lại** câu hỏi |\n| **NOT GIVEN** | Bài đọc **không đề cập** thông tin đó – không thể kết luận đúng hay sai |\n\n⚠️ Không dùng kiến thức bên ngoài. Chỉ dựa vào bài đọc.\n⚠️ Chú ý từ mang tính tuyệt đối: *all, always, only, never* – thường là dấu hiệu của FALSE/NOT GIVEN."
+              }
+            },
+            {
+              "kind": "Passage",
+              "body": {
+                "title": "Urban bees",
+                "markdown": "In recent years, beekeeping has become increasingly popular in large cities such as London and Paris. Many companies now keep beehives on the roofs of their office buildings. Supporters argue that city bees are healthier than those in the countryside, because urban gardens contain a wider variety of flowers and fewer chemicals are used.\n\nHowever, some scientists warn that there may now be too many hives in certain areas. In central London, the number of hives doubled between 2008 and 2013, but the number of flowers did not increase. As a result, bees may struggle to find enough food."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Beekeeping in cities has become more popular recently.",
+                    "options": [
+                      "TRUE",
+                      "FALSE",
+                      "NOT GIVEN"
+                    ],
+                    "answer": "TRUE",
+                    "explanation": "\"beekeeping has become increasingly popular in large cities\" – paraphrase của 'more popular recently'.",
+                    "tag": "reading.tfng"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "All office buildings in London have beehives on their roofs.",
+                    "options": [
+                      "TRUE",
+                      "FALSE",
+                      "NOT GIVEN"
+                    ],
+                    "answer": "FALSE",
+                    "explanation": "Bài đọc nói 'many companies', không phải 'all'. Từ tuyệt đối 'all' mâu thuẫn với bài.",
+                    "tag": "reading.tfng"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Countryside bees produce more honey than city bees.",
+                    "options": [
+                      "TRUE",
+                      "FALSE",
+                      "NOT GIVEN"
+                    ],
+                    "answer": "NOT GIVEN",
+                    "explanation": "Bài chỉ so sánh sức khỏe, không nói gì về lượng mật.",
+                    "tag": "reading.tfng"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "The number of flowers in central London rose between 2008 and 2013.",
+                    "options": [
+                      "TRUE",
+                      "FALSE",
+                      "NOT GIVEN"
+                    ],
+                    "answer": "FALSE",
+                    "explanation": "\"the number of flowers did not increase\" – ngược với 'rose'.",
+                    "tag": "reading.tfng"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Nền tảng Writing Task 1 & Task 2",
+      "description": "Hiểu yêu cầu và cấu trúc hai bài viết.",
+      "skill": "Writing",
+      "lessons": [
+        {
+          "slug": "p-task1-intro",
+          "title": "Writing Task 1: Tổng quan & câu Overview",
+          "summary": "Cấu trúc 4 đoạn và cách viết câu tổng quan – yếu tố quyết định band Task Achievement.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "writing.task1-overview"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Cấu trúc 4 đoạn (khoảng 170 từ)\n1. **Introduction**: paraphrase đề bài (1 câu).\n2. **Overview**: 1–2 câu nêu **đặc điểm nổi bật nhất** (xu hướng chính, mục lớn nhất/nhỏ nhất) – **không có số liệu chi tiết**.\n3. **Body 1** và 4. **Body 2**: mô tả chi tiết, có số liệu, có so sánh.\n\n## Ví dụ Overview\n> *Overall, the number of international students increased significantly over the period, and China remained the largest source of students throughout.*\n\n⚠️ Thiếu Overview → Task Achievement thường **không vượt quá 5.0**.\n⚠️ Không đưa ý kiến cá nhân hay giải thích nguyên nhân trong Task 1."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Câu nào là Overview tốt?",
+                    "options": [
+                      "In 2010, 25% of people used buses.",
+                      "Overall, car use rose steadily while bus use declined over the period.",
+                      "I think people should use buses more.",
+                      "The chart shows information about transport."
+                    ],
+                    "answer": "Overall, car use rose steadily while bus use declined over the period.",
+                    "explanation": "Overview nêu xu hướng chính, không có số liệu chi tiết, không ý kiến cá nhân.",
+                    "tag": "writing.task1-overview"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Điều gì KHÔNG nên có trong Task 1?",
+                    "options": [
+                      "So sánh số liệu",
+                      "Ý kiến cá nhân về nguyên nhân",
+                      "Câu tổng quan",
+                      "Paraphrase đề bài"
+                    ],
+                    "answer": "Ý kiến cá nhân về nguyên nhân",
+                    "explanation": "Task 1 chỉ mô tả dữ liệu khách quan.",
+                    "tag": "writing.task1-overview"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "p-task2-structure",
+          "title": "Writing Task 2: Cấu trúc bài luận 4 đoạn",
+          "summary": "Mở bài – 2 thân bài – kết bài, và cách phát triển một ý.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 18,
+          "tags": [
+            "writing.task2-structure"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Cấu trúc khuyến nghị (~270 từ)\n1. **Introduction** (2 câu): paraphrase đề + nêu quan điểm/hướng bài (thesis).\n2. **Body 1** (5–6 câu): ý chính 1.\n3. **Body 2** (5–6 câu): ý chính 2.\n4. **Conclusion** (1–2 câu): nhắc lại quan điểm.\n\n## Phát triển một đoạn thân bài: P-E-E\n- **Point**: câu chủ đề nêu ý.\n- **Explain**: giải thích vì sao/như thế nào.\n- **Example**: ví dụ cụ thể.\n\n> ***Point:*** *Firstly, online learning offers greater flexibility.* ***Explain:*** *Students can study at their own pace and choose when to attend lessons, which suits people who work full-time.* ***Example:*** *For instance, many office workers in Vietnam now complete MBA courses online in the evening.*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Mở bài Task 2 nên gồm:",
+                    "options": [
+                      "Paraphrase đề + quan điểm",
+                      "Toàn bộ ví dụ",
+                      "Câu hỏi tu từ và trích dẫn",
+                      "Số liệu thống kê"
+                    ],
+                    "answer": "Paraphrase đề + quan điểm",
+                    "explanation": "Mở bài ngắn gọn: paraphrase đề và thesis statement.",
+                    "tag": "writing.task2-structure"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Trong mô hình P-E-E, chữ E thứ hai là:",
+                    "options": [
+                      "Example",
+                      "Ending",
+                      "Evaluate",
+                      "Essay"
+                    ],
+                    "answer": "Example",
+                    "explanation": "Point – Explain – Example.",
+                    "tag": "writing.task2-structure"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Speaking Part 1",
+      "description": "Trả lời tự nhiên các câu hỏi chủ đề quen thuộc.",
+      "skill": "Speaking",
+      "lessons": [
+        {
+          "slug": "p-speaking-part1",
+          "title": "Speaking Part 1: Chiến lược và lỗi thường gặp",
+          "summary": "Cách mở rộng câu trả lời, tránh học thuộc và tránh trả lời cụt.",
+          "skill": "Speaking",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "speaking.part1",
+            "speaking.fluency"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Part 1 diễn ra thế nào?\n4–5 phút, giám khảo hỏi 2–3 chủ đề quen thuộc: *work/study, hometown, hobbies, food, weather…*\n\n## Nên\n- Trả lời **2–3 câu**, có lý do hoặc ví dụ.\n- Dùng thì đúng với câu hỏi: *Do you…?* → hiện tại; *Did you…when you were a child?* → quá khứ.\n- Thể hiện cảm xúc: *I absolutely love…, I'm not a big fan of…*\n\n## Không nên\n- Trả lời 1 từ: *Yes. / No.*\n- Học thuộc câu trả lời dài (giám khảo nhận ra và bị trừ điểm Fluency).\n- Lặp lại nguyên văn câu hỏi."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Q: \"Did you like sport when you were a child?\" — câu trả lời nào đúng thì?",
+                    "options": [
+                      "Yes, I love football.",
+                      "Yes, I loved playing football with my cousins after school.",
+                      "Yes, I am loving sport.",
+                      "Yes, I have loved."
+                    ],
+                    "answer": "Yes, I loved playing football with my cousins after school.",
+                    "explanation": "Câu hỏi quá khứ → trả lời bằng quá khứ đơn, kèm chi tiết.",
+                    "tag": "speaking.part1"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Câu trả lời Part 1 lý tưởng dài khoảng:",
+                    "options": [
+                      "1 từ",
+                      "2–3 câu",
+                      "2 phút",
+                      "Một đoạn học thuộc"
+                    ],
+                    "answer": "2–3 câu",
+                    "explanation": "Part 1 cần ngắn gọn nhưng có phát triển ý.",
+                    "tag": "speaking.fluency"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

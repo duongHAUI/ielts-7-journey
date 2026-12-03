@@ -1,0 +1,30 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/**/storage/
+*.user
+.vs/
+TestResults/
+
+# Node / Next
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+**/appsettings.*.local.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local PostgreSQL password used by start.bat
+scripts/db.local

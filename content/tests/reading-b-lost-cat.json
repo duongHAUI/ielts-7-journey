@@ -1,0 +1,186 @@
+{
+ "slug": "reading-b-lost-cat",
+ "title": "Short Story: The Lost Cat",
+ "description": "Truyện ngắn đơn giản – tìm thông tin chi tiết.",
+ "category": "Reading",
+ "level": "Beginner",
+ "difficulty": "Easy",
+ "durationMinutes": 10,
+ "topics": [
+  "short-stories"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "The Lost Cat",
+   "instructions": "Đọc câu chuyện và trả lời câu hỏi.",
+   "passage": "**The Lost Cat**\n\nLan has a small grey cat called Mimi. One Sunday morning, Lan could not find Mimi anywhere. She looked under the bed, in the kitchen and in the garden, but Mimi was not there.\n\nLan was very sad. Her brother Nam helped her make posters with a photo of Mimi. They put the posters on trees in their street.\n\nIn the evening, an old woman from the next street called Lan. \"I think your cat is in my garage,\" she said. Lan and Nam ran to her house. Mimi was sleeping in a box! Lan thanked the woman and gave her a cake the next day.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "What colour is Mimi?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"a small grey cat\".",
+     "evidence": "a small grey cat called Mimi",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "black"
+      },
+      {
+       "key": "B",
+       "text": "white"
+      },
+      {
+       "key": "C",
+       "text": "grey"
+      },
+      {
+       "key": "D",
+       "text": "orange"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "When did Mimi go missing?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"One Sunday morning\".",
+     "evidence": "One Sunday morning",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "on Saturday evening"
+      },
+      {
+       "key": "B",
+       "text": "on Sunday morning"
+      },
+      {
+       "key": "C",
+       "text": "on Monday"
+      },
+      {
+       "key": "D",
+       "text": "at night"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Who helped Lan make posters?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"Her brother Nam helped her make posters\".",
+     "evidence": "Her brother Nam helped her make posters",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "her mother"
+      },
+      {
+       "key": "B",
+       "text": "her friend"
+      },
+      {
+       "key": "C",
+       "text": "her brother"
+      },
+      {
+       "key": "D",
+       "text": "the old woman"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Where was Mimi found?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Mimi ngủ trong hộp ở gara nhà bà cụ.",
+     "evidence": "I think your cat is in my garage",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "in a garden"
+      },
+      {
+       "key": "B",
+       "text": "in a garage"
+      },
+      {
+       "key": "C",
+       "text": "under a bed"
+      },
+      {
+       "key": "D",
+       "text": "in a tree"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "How did Lan thank the woman?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"gave her a cake the next day\".",
+     "evidence": "gave her a cake the next day",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "She gave her money."
+      },
+      {
+       "key": "B",
+       "text": "She gave her a cake."
+      },
+      {
+       "key": "C",
+       "text": "She sent a card."
+      },
+      {
+       "key": "D",
+       "text": "She bought her flowers."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

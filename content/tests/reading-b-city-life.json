@@ -1,0 +1,123 @@
+{
+ "slug": "reading-b-city-life",
+ "title": "Daily Life: Living in a Big City",
+ "description": "Đoạn văn về cuộc sống thành phố – thông tin chi tiết và ý chính.",
+ "category": "Reading",
+ "level": "Beginner",
+ "difficulty": "Easy",
+ "durationMinutes": 10,
+ "topics": [
+  "daily-life"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Living in a Big City",
+   "instructions": "Đọc đoạn văn và trả lời câu hỏi.",
+   "passage": "**Living in a Big City**\n\nHuy is twenty-four and he lives in Ho Chi Minh City. He moved there from a small village two years ago to work in an IT company.\n\nHuy likes many things about the city. There are a lot of restaurants, cinemas and shopping centres. He can also find good jobs and meet people from different places.\n\nHowever, city life is not always easy. The traffic is very heavy, so Huy spends about one hour every day going to work. The rent for his small flat is also expensive – it costs half of his salary.\n\nHuy says he will stay in the city for a few more years. Then he wants to go back to his village and open a coffee shop.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "Why did Huy move to the city?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"to work in an IT company\".",
+     "evidence": "to work in an IT company",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "to study"
+      },
+      {
+       "key": "B",
+       "text": "to work"
+      },
+      {
+       "key": "C",
+       "text": "to visit family"
+      },
+      {
+       "key": "D",
+       "text": "to open a shop"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": "Câu sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN)?",
+     "prompt": "Huy moved to the city five years ago.",
+     "answers": [
+      "FALSE"
+     ],
+     "explanation": "Bài viết nói \"two years ago\", không phải năm năm.",
+     "evidence": "He moved there from a small village two years ago",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 3,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "Huy enjoys the restaurants and cinemas in the city.",
+     "answers": [
+      "TRUE"
+     ],
+     "explanation": "\"Huy likes many things… restaurants, cinemas\" – paraphrase của enjoys.",
+     "evidence": "There are a lot of restaurants, cinemas and shopping centres.",
+     "tags": [
+      "reading.tfng",
+      "reading.paraphrase"
+     ],
+     "options": []
+    },
+    {
+     "number": 4,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "Huy goes to work by motorbike.",
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "explanation": "Bài chỉ nói mất một giờ đi làm, không nói phương tiện.",
+     "evidence": null,
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 5,
+     "type": "ShortAnswer",
+     "groupInstruction": "Viết KHÔNG QUÁ BA TỪ lấy từ bài đọc.",
+     "prompt": "How much of his salary does Huy pay for rent?",
+     "answers": [
+      "half",
+      "half of his salary"
+     ],
+     "explanation": "\"it costs half of his salary\".",
+     "evidence": "it costs half of his salary",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 3
+     }
+    }
+   ]
+  }
+ ]
+}

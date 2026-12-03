@@ -1,0 +1,316 @@
+{
+  "code": "advanced",
+  "order": 5,
+  "title": "Advanced",
+  "subtitle": "Nâng cao",
+  "description": "Diễn đạt phức tạp, ngữ pháp chính xác, coherence & cohesion, luyện đề có giới hạn thời gian.",
+  "bandLabel": "6.0 – 6.5",
+  "estimatedHours": 140,
+  "goals": [
+    "Câu phức và đa dạng cấu trúc",
+    "Giảm lỗi lặp lại",
+    "Liên kết ý mạch lạc",
+    "Làm đề đúng thời gian"
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "title": "Ngữ pháp phức tạp & chính xác",
+      "description": "Đa dạng cấu trúc câu – yêu cầu của band 7 Grammatical Range.",
+      "skill": "Grammar",
+      "lessons": [
+        {
+          "slug": "a-relative-clauses",
+          "title": "Mệnh đề quan hệ",
+          "summary": "Dùng who/which/that/whose để viết câu phức tự nhiên.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "grammar.relative-clauses",
+            "grammar.complex-sentences"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Đại từ | Thay cho | Ví dụ |\n|---|---|---|\n| **who** | người | Students **who** study abroad often become more independent. |\n| **which** | vật/sự việc | The policy, **which** was introduced in 2015, has reduced traffic. |\n| **that** | người/vật (MĐ xác định) | The book **that** I borrowed is very useful. |\n| **whose** | sở hữu | Children **whose** parents read to them develop better language skills. |\n\n## Xác định vs. không xác định\n- **Xác định** (không dấu phẩy): cần thiết để biết đang nói về ai/cái gì.\n- **Không xác định** (có dấu phẩy): thông tin bổ sung. **Không dùng *that*** sau dấu phẩy.\n❌ *Hanoi, that is the capital…* → ✅ *Hanoi, **which** is the capital…*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "People ___ exercise regularly tend to live longer.",
+                    "options": [
+                      "who",
+                      "which",
+                      "whose",
+                      "where"
+                    ],
+                    "answer": "who",
+                    "explanation": "Thay cho người làm chủ ngữ → who.",
+                    "tag": "grammar.relative-clauses"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Da Nang, ___ is famous for its beaches, attracts many tourists.",
+                    "options": [
+                      "that",
+                      "which",
+                      "who",
+                      "whose"
+                    ],
+                    "answer": "which",
+                    "explanation": "Mệnh đề không xác định (có dấu phẩy) về vật → which, không dùng that.",
+                    "tag": "grammar.relative-clauses"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Students ___ families are poor may receive scholarships.",
+                    "options": [
+                      "who",
+                      "whose",
+                      "which",
+                      "that's"
+                    ],
+                    "answer": "whose",
+                    "explanation": "Chỉ sở hữu (gia đình của sinh viên) → whose.",
+                    "tag": "grammar.relative-clauses"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "a-common-errors",
+          "title": "10 lỗi ngữ pháp người Việt hay mắc trong Writing",
+          "summary": "Nhận diện và sửa các lỗi lặp lại làm giảm band Grammar.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "writing.common-errors",
+            "grammar.subject-verb-agreement",
+            "grammar.articles",
+            "grammar.plurals"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "1. **Thiếu chia động từ ngôi 3**: ❌ *Technology make life easier.* → ✅ *makes*\n2. **Thiếu mạo từ**: ❌ *Government should invest…* → ✅ ***The** government…*\n3. **Danh từ không đếm được thêm -s**: ❌ *researches, equipments* → ✅ *research, equipment*\n4. **Dùng 'people' với động từ số ít**: ❌ *People is…* → ✅ *People **are**…*\n5. **Câu chạy (run-on)**: hai mệnh đề nối bằng dấu phẩy → dùng dấu chấm hoặc liên từ.\n6. **Although … but**: ❌ *Although it is expensive, but…* → bỏ *but*.\n7. **There have + N**: ❌ *There have many problems.* → ✅ *There **are** many problems.*\n8. **Sai dạng từ**: ❌ *It is very benefit.* → ✅ *beneficial*\n9. **Giới từ**: ❌ *discuss about* → ✅ *discuss* (không có about)\n10. **Thì không nhất quán** trong cùng một đoạn."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Câu nào ĐÚNG?",
+                    "options": [
+                      "Although it is cheap, but it is low quality.",
+                      "Although it is cheap, it is low quality.",
+                      "Although it is cheap, so it is low quality.",
+                      "It is cheap although, it is low quality."
+                    ],
+                    "answer": "Although it is cheap, it is low quality.",
+                    "explanation": "Although và but không dùng cùng nhau.",
+                    "tag": "writing.common-errors"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Câu nào ĐÚNG?",
+                    "options": [
+                      "There have many reasons for this.",
+                      "There are many reasons for this.",
+                      "It has many reason for this.",
+                      "There is many reasons for this."
+                    ],
+                    "answer": "There are many reasons for this.",
+                    "explanation": "There are + danh từ số nhiều.",
+                    "tag": "writing.common-errors"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Internet ___ changed the way we communicate.",
+                    "options": [
+                      "have",
+                      "has",
+                      "having",
+                      "are"
+                    ],
+                    "answer": "has",
+                    "explanation": "Internet là danh từ số ít → has.",
+                    "tag": "grammar.subject-verb-agreement"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "We need to discuss ___ this problem.",
+                    "options": [
+                      "about",
+                      "(không cần giới từ)",
+                      "on",
+                      "for"
+                    ],
+                    "answer": "(không cần giới từ)",
+                    "explanation": "discuss là ngoại động từ: discuss something.",
+                    "tag": "writing.common-errors"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Coherence & Cohesion",
+      "description": "Liên kết ý mạch lạc mà không lạm dụng từ nối.",
+      "skill": "Writing",
+      "lessons": [
+        {
+          "slug": "a-cohesion",
+          "title": "Từ nối và liên kết tự nhiên",
+          "summary": "Dùng linking words chính xác, đa dạng và đúng chức năng.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "writing.cohesion"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Chức năng | Từ nối |\n|---|---|\n| Thêm ý | Furthermore, In addition, Moreover |\n| Đối lập | However, On the other hand, Nevertheless |\n| Nguyên nhân – kết quả | Therefore, As a result, Consequently |\n| Ví dụ | For instance, For example, such as |\n\n## Không chỉ có từ nối\nBand 7 đánh giá cao **liên kết bằng từ thay thế và đại từ**:\n> *Many cities are building more roads. **This approach**, however, often leads to more traffic in the long term.*\n\n⚠️ Lạm dụng từ nối ở đầu mọi câu khiến bài viết máy móc. ⚠️ *On the other hand* chỉ dùng khi nói **mặt đối lập**, không dùng để thêm ý."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Online shopping is convenient. ___, it can lead to overspending.",
+                    "options": [
+                      "Moreover",
+                      "However",
+                      "For example",
+                      "Therefore"
+                    ],
+                    "answer": "However",
+                    "explanation": "Ý thứ hai đối lập với ý thứ nhất → However.",
+                    "tag": "writing.cohesion"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Fuel prices rose sharply. ___, many people switched to public transport.",
+                    "options": [
+                      "As a result",
+                      "On the other hand",
+                      "For instance",
+                      "Nevertheless"
+                    ],
+                    "answer": "As a result",
+                    "explanation": "Quan hệ nguyên nhân – kết quả.",
+                    "tag": "writing.cohesion"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Luyện đề có giới hạn thời gian",
+      "description": "Tốc độ và độ chính xác trong điều kiện thi.",
+      "skill": "Reading",
+      "lessons": [
+        {
+          "slug": "a-reading-timing",
+          "title": "Reading: Kỹ thuật làm bài trong 60 phút",
+          "summary": "Phân bổ 20 phút mỗi bài đọc và xử lý câu hỏi khó.",
+          "skill": "Reading",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "reading.skimming-scanning",
+            "strategy.time-management"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Phân bổ thời gian\n- Passage 1: **17 phút** · Passage 2: **20 phút** · Passage 3: **23 phút** (khó nhất).\n- Không có thời gian chép đáp án riêng – **ghi thẳng vào answer sheet**.\n\n## Quy tắc 90 giây\nMột câu quá 90 giây chưa tìm ra → **đoán, đánh dấu, đi tiếp**. Quay lại nếu còn thời gian. Không bỏ trống (không bị trừ điểm khi sai).\n\n## Thứ tự\nLàm câu hỏi theo thứ tự xuất hiện trong bài (đa số dạng câu hỏi theo thứ tự đoạn văn), trừ Matching headings – nên làm **trước** vì giúp hiểu cấu trúc bài."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Bị kẹt ở một câu hỏi quá lâu, bạn nên:",
+                    "options": [
+                      "Tiếp tục cho đến khi tìm ra",
+                      "Đoán, đánh dấu và làm tiếp",
+                      "Bỏ trống",
+                      "Đọc lại toàn bộ bài"
+                    ],
+                    "answer": "Đoán, đánh dấu và làm tiếp",
+                    "explanation": "Không bị trừ điểm khi sai, nên đừng bỏ trống và đừng mất quá nhiều thời gian.",
+                    "tag": "strategy.time-management"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Passage nào nên được dành nhiều thời gian nhất?",
+                    "options": [
+                      "Passage 1",
+                      "Passage 2",
+                      "Passage 3",
+                      "Như nhau"
+                    ],
+                    "answer": "Passage 3",
+                    "explanation": "Passage 3 thường khó và dài nhất.",
+                    "tag": "strategy.time-management"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

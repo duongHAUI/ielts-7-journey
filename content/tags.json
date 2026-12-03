@@ -1,0 +1,238 @@
+{
+  "grammar.to-be": {
+    "label": "Động từ to be (am/is/are)",
+    "skill": "Grammar"
+  },
+  "grammar.present-simple": {
+    "label": "Thì hiện tại đơn",
+    "skill": "Grammar"
+  },
+  "grammar.present-continuous": {
+    "label": "Thì hiện tại tiếp diễn",
+    "skill": "Grammar"
+  },
+  "grammar.past-simple": {
+    "label": "Thì quá khứ đơn",
+    "skill": "Grammar"
+  },
+  "grammar.future": {
+    "label": "Thì tương lai (will / be going to)",
+    "skill": "Grammar"
+  },
+  "grammar.present-perfect": {
+    "label": "Thì hiện tại hoàn thành",
+    "skill": "Grammar"
+  },
+  "grammar.articles": {
+    "label": "Mạo từ a / an / the",
+    "skill": "Grammar"
+  },
+  "grammar.plurals": {
+    "label": "Danh từ số nhiều",
+    "skill": "Grammar"
+  },
+  "grammar.pronouns": {
+    "label": "Đại từ & tính từ sở hữu",
+    "skill": "Grammar"
+  },
+  "grammar.prepositions": {
+    "label": "Giới từ chỉ thời gian & nơi chốn",
+    "skill": "Grammar"
+  },
+  "grammar.comparatives": {
+    "label": "So sánh hơn & so sánh nhất",
+    "skill": "Grammar"
+  },
+  "grammar.sentence-structure": {
+    "label": "Cấu trúc câu cơ bản (S + V + O)",
+    "skill": "Grammar"
+  },
+  "grammar.conjunctions": {
+    "label": "Liên từ (and, but, because, so)",
+    "skill": "Grammar"
+  },
+  "grammar.relative-clauses": {
+    "label": "Mệnh đề quan hệ",
+    "skill": "Grammar"
+  },
+  "grammar.complex-sentences": {
+    "label": "Câu phức",
+    "skill": "Grammar"
+  },
+  "grammar.passive": {
+    "label": "Câu bị động",
+    "skill": "Grammar"
+  },
+  "grammar.subject-verb-agreement": {
+    "label": "Hòa hợp chủ ngữ – động từ",
+    "skill": "Grammar"
+  },
+  "grammar.modals": {
+    "label": "Động từ khuyết thiếu (can, should, must)",
+    "skill": "Grammar"
+  },
+  "vocab.family": {
+    "label": "Từ vựng: gia đình & bản thân",
+    "skill": "Vocabulary"
+  },
+  "vocab.daily-routine": {
+    "label": "Từ vựng: hoạt động hằng ngày",
+    "skill": "Vocabulary"
+  },
+  "vocab.food": {
+    "label": "Từ vựng: đồ ăn",
+    "skill": "Vocabulary"
+  },
+  "vocab.places": {
+    "label": "Từ vựng: địa điểm trong thành phố",
+    "skill": "Vocabulary"
+  },
+  "vocab.shopping": {
+    "label": "Từ vựng: mua sắm",
+    "skill": "Vocabulary"
+  },
+  "vocab.education": {
+    "label": "Từ vựng: giáo dục",
+    "skill": "Vocabulary"
+  },
+  "vocab.environment": {
+    "label": "Từ vựng: môi trường",
+    "skill": "Vocabulary"
+  },
+  "vocab.work": {
+    "label": "Từ vựng: công việc",
+    "skill": "Vocabulary"
+  },
+  "vocab.technology": {
+    "label": "Từ vựng: công nghệ",
+    "skill": "Vocabulary"
+  },
+  "vocab.collocations": {
+    "label": "Collocation thông dụng",
+    "skill": "Vocabulary"
+  },
+  "vocab.academic": {
+    "label": "Từ vựng học thuật",
+    "skill": "Vocabulary"
+  },
+  "vocab.word-form": {
+    "label": "Dạng từ (danh/động/tính/trạng từ)",
+    "skill": "Vocabulary"
+  },
+  "pron.alphabet": {
+    "label": "Bảng chữ cái & đánh vần",
+    "skill": "Pronunciation"
+  },
+  "pron.vowels": {
+    "label": "Nguyên âm ngắn & dài",
+    "skill": "Pronunciation"
+  },
+  "pron.ending-sounds": {
+    "label": "Âm cuối (-s, -ed)",
+    "skill": "Pronunciation"
+  },
+  "listening.numbers": {
+    "label": "Nghe số, ngày tháng, tên riêng",
+    "skill": "Listening"
+  },
+  "listening.detail": {
+    "label": "Nghe thông tin chi tiết",
+    "skill": "Listening"
+  },
+  "listening.gist": {
+    "label": "Nghe ý chính",
+    "skill": "Listening"
+  },
+  "listening.form-completion": {
+    "label": "Listening: Form/Note completion",
+    "skill": "Listening"
+  },
+  "listening.multiple-choice": {
+    "label": "Listening: Multiple choice",
+    "skill": "Listening"
+  },
+  "listening.distractors": {
+    "label": "Bẫy thông tin bị thay đổi trong bài nghe",
+    "skill": "Listening"
+  },
+  "reading.detail": {
+    "label": "Đọc tìm thông tin chi tiết",
+    "skill": "Reading"
+  },
+  "reading.main-idea": {
+    "label": "Đọc tìm ý chính",
+    "skill": "Reading"
+  },
+  "reading.inference": {
+    "label": "Suy luận khi đọc",
+    "skill": "Reading"
+  },
+  "reading.tfng": {
+    "label": "Reading: True / False / Not Given",
+    "skill": "Reading"
+  },
+  "reading.matching-headings": {
+    "label": "Reading: Matching headings",
+    "skill": "Reading"
+  },
+  "reading.paraphrase": {
+    "label": "Nhận diện paraphrase",
+    "skill": "Reading"
+  },
+  "reading.skimming-scanning": {
+    "label": "Kỹ thuật skimming & scanning",
+    "skill": "Reading"
+  },
+  "writing.paragraph": {
+    "label": "Viết đoạn văn",
+    "skill": "Writing"
+  },
+  "writing.task1-overview": {
+    "label": "Task 1: câu tổng quan (overview)",
+    "skill": "Writing"
+  },
+  "writing.task1-trends": {
+    "label": "Task 1: mô tả xu hướng",
+    "skill": "Writing"
+  },
+  "writing.task2-structure": {
+    "label": "Task 2: cấu trúc bài luận",
+    "skill": "Writing"
+  },
+  "writing.task2-opinion": {
+    "label": "Task 2: dạng Opinion",
+    "skill": "Writing"
+  },
+  "writing.cohesion": {
+    "label": "Liên kết câu & đoạn (cohesion)",
+    "skill": "Writing"
+  },
+  "writing.common-errors": {
+    "label": "Lỗi viết thường gặp",
+    "skill": "Writing"
+  },
+  "speaking.part1": {
+    "label": "Speaking Part 1",
+    "skill": "Speaking"
+  },
+  "speaking.part2": {
+    "label": "Speaking Part 2 (cue card)",
+    "skill": "Speaking"
+  },
+  "speaking.part3": {
+    "label": "Speaking Part 3",
+    "skill": "Speaking"
+  },
+  "speaking.fluency": {
+    "label": "Nói trôi chảy, phát triển ý",
+    "skill": "Speaking"
+  },
+  "strategy.exam-format": {
+    "label": "Cấu trúc bài thi IELTS",
+    "skill": "Strategy"
+  },
+  "strategy.time-management": {
+    "label": "Phân bổ thời gian làm bài",
+    "skill": "Strategy"
+  }
+}

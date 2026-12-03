@@ -1,0 +1,292 @@
+{
+ "slug": "listening-e-directions",
+ "title": "Directions: A town centre map",
+ "description": "Dạng Map labelling: nghe chỉ đường và xác định vị trí trên bản đồ.",
+ "category": "Listening",
+ "level": "Elementary",
+ "difficulty": "Medium",
+ "durationMinutes": 10,
+ "topics": [
+  "directions",
+  "map"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Finding places in Riverside town centre",
+   "instructions": "Nhìn bản đồ, nghe hướng dẫn viên và chọn chữ cái (A–G) cho mỗi địa điểm.",
+   "passage": "![Bản đồ trung tâm thị trấn Riverside](/content/maps/riverside.svg)\n\nBạn đang đứng ở **lối vào (You are here)** phía nam bản đồ. Đường chính **High Street** chạy từ nam lên bắc; **Bridge Road** cắt ngang ở giữa.",
+   "transcript": "Welcome to Riverside. We're standing at the south entrance, on High Street.\nFirst, the post office. Walk up High Street and it's the first building on your left, opposite the bank.\nThe bank is the first building on the right.\nContinue to the crossroads with Bridge Road. Turn right, and the library is the building at the end of Bridge Road, next to the river.\nIf you turn left at the crossroads instead, you'll find the cinema on the corner, on your left.\nThe museum is at the very top of High Street, at the north end, facing the park.\nFinally, the café is on Bridge Road, between the crossroads and the library, on the north side of the road.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MapLabelling",
+     "groupInstruction": "Chọn đúng chữ cái A–G trên bản đồ.",
+     "prompt": "Post office",
+     "answers": [
+      "A"
+     ],
+     "explanation": "Tòa nhà đầu tiên bên trái High Street, đối diện ngân hàng → A.",
+     "evidence": "it's the first building on your left, opposite the bank",
+     "tags": [
+      "listening.detail",
+      "grammar.prepositions"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Vị trí A"
+      },
+      {
+       "key": "B",
+       "text": "Vị trí B"
+      },
+      {
+       "key": "C",
+       "text": "Vị trí C"
+      },
+      {
+       "key": "D",
+       "text": "Vị trí D"
+      },
+      {
+       "key": "E",
+       "text": "Vị trí E"
+      },
+      {
+       "key": "F",
+       "text": "Vị trí F"
+      },
+      {
+       "key": "G",
+       "text": "Vị trí G"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MapLabelling",
+     "groupInstruction": null,
+     "prompt": "Bank",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Tòa nhà đầu tiên bên phải → B.",
+     "evidence": "The bank is the first building on the right.",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Vị trí A"
+      },
+      {
+       "key": "B",
+       "text": "Vị trí B"
+      },
+      {
+       "key": "C",
+       "text": "Vị trí C"
+      },
+      {
+       "key": "D",
+       "text": "Vị trí D"
+      },
+      {
+       "key": "E",
+       "text": "Vị trí E"
+      },
+      {
+       "key": "F",
+       "text": "Vị trí F"
+      },
+      {
+       "key": "G",
+       "text": "Vị trí G"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MapLabelling",
+     "groupInstruction": null,
+     "prompt": "Library",
+     "answers": [
+      "E"
+     ],
+     "explanation": "Rẽ phải ở ngã tư, cuối Bridge Road, cạnh sông → E.",
+     "evidence": "the library is the building at the end of Bridge Road, next to the river",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Vị trí A"
+      },
+      {
+       "key": "B",
+       "text": "Vị trí B"
+      },
+      {
+       "key": "C",
+       "text": "Vị trí C"
+      },
+      {
+       "key": "D",
+       "text": "Vị trí D"
+      },
+      {
+       "key": "E",
+       "text": "Vị trí E"
+      },
+      {
+       "key": "F",
+       "text": "Vị trí F"
+      },
+      {
+       "key": "G",
+       "text": "Vị trí G"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MapLabelling",
+     "groupInstruction": null,
+     "prompt": "Cinema",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Rẽ trái ở ngã tư, ngay góc bên trái → C.",
+     "evidence": "you'll find the cinema on the corner, on your left",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Vị trí A"
+      },
+      {
+       "key": "B",
+       "text": "Vị trí B"
+      },
+      {
+       "key": "C",
+       "text": "Vị trí C"
+      },
+      {
+       "key": "D",
+       "text": "Vị trí D"
+      },
+      {
+       "key": "E",
+       "text": "Vị trí E"
+      },
+      {
+       "key": "F",
+       "text": "Vị trí F"
+      },
+      {
+       "key": "G",
+       "text": "Vị trí G"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "MapLabelling",
+     "groupInstruction": null,
+     "prompt": "Museum",
+     "answers": [
+      "G"
+     ],
+     "explanation": "Cuối phía bắc High Street, đối diện công viên → G.",
+     "evidence": "The museum is at the very top of High Street",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Vị trí A"
+      },
+      {
+       "key": "B",
+       "text": "Vị trí B"
+      },
+      {
+       "key": "C",
+       "text": "Vị trí C"
+      },
+      {
+       "key": "D",
+       "text": "Vị trí D"
+      },
+      {
+       "key": "E",
+       "text": "Vị trí E"
+      },
+      {
+       "key": "F",
+       "text": "Vị trí F"
+      },
+      {
+       "key": "G",
+       "text": "Vị trí G"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "type": "MapLabelling",
+     "groupInstruction": null,
+     "prompt": "Café",
+     "answers": [
+      "D"
+     ],
+     "explanation": "Trên Bridge Road giữa ngã tư và thư viện, phía bắc đường → D.",
+     "evidence": "the café is on Bridge Road, between the crossroads and the library, on the north side of the road",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Vị trí A"
+      },
+      {
+       "key": "B",
+       "text": "Vị trí B"
+      },
+      {
+       "key": "C",
+       "text": "Vị trí C"
+      },
+      {
+       "key": "D",
+       "text": "Vị trí D"
+      },
+      {
+       "key": "E",
+       "text": "Vị trí E"
+      },
+      {
+       "key": "F",
+       "text": "Vị trí F"
+      },
+      {
+       "key": "G",
+       "text": "Vị trí G"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "slug": "reading-ielts-homework",
+ "title": "IELTS Academic: Rethinking Homework",
+ "description": "Education – Yes/No/Not Given, MCQ, matching sentence endings.",
+ "category": "Reading",
+ "level": "IELTS",
+ "difficulty": "Hard",
+ "durationMinutes": 20,
+ "topics": [
+  "education"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Passage – Rethinking Homework",
+   "instructions": "Đọc bài và trả lời các câu hỏi.",
+   "passage": "**Rethinking Homework**\n\nHomework has long been regarded as an essential part of schooling. Parents often judge a school by how much homework it sets, and many teachers believe that practice at home reinforces what has been taught in class. However, a growing body of research suggests that the relationship between homework and achievement is more complex than is commonly assumed.\n\nFor secondary school students, studies generally show a positive link between homework and test scores, but only up to a point. Beyond about two hours a night, additional homework appears to bring little benefit and may even lead to stress and loss of sleep. For primary school children, the evidence is weaker still. In my view, the time young children spend on repetitive worksheets would be better used for reading, play and family activities.\n\nThat is not to say homework should be abolished. Well-designed tasks – for example, asking pupils to interview a grandparent for a history project – can develop independence and connect learning to real life. The problem is not homework itself but homework that is set out of habit rather than with a clear purpose.\n\nFinland is often cited as an example. Students there receive relatively little homework, yet consistently perform well in international comparisons. Of course, many other factors, such as highly trained teachers, contribute to Finland's success, so it would be a mistake to conclude that less homework alone produces better results.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "YesNoNotGiven",
+     "groupInstruction": "Câu sau có phù hợp với quan điểm của tác giả (YES), trái ngược (NO), hay không thể xác định (NOT GIVEN)?",
+     "prompt": "The amount of homework a school sets is a reliable indicator of its quality.",
+     "answers": [
+      "NO"
+     ],
+     "explanation": "Tác giả cho rằng quan hệ giữa bài tập và thành tích phức tạp hơn nhiều người nghĩ, tức là không đồng ý.",
+     "evidence": "the relationship between homework and achievement is more complex than is commonly assumed",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 2,
+     "type": "YesNoNotGiven",
+     "groupInstruction": null,
+     "prompt": "Young children would benefit more from reading and play than from repetitive worksheets.",
+     "answers": [
+      "YES"
+     ],
+     "explanation": "\"In my view… would be better used for reading, play and family activities\" – quan điểm của tác giả.",
+     "evidence": "In my view, the time young children spend on repetitive worksheets would be better used for reading, play and family activities.",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 3,
+     "type": "YesNoNotGiven",
+     "groupInstruction": null,
+     "prompt": "Homework should be completely banned in primary schools.",
+     "answers": [
+      "NO"
+     ],
+     "explanation": "\"That is not to say homework should be abolished\".",
+     "evidence": "That is not to say homework should be abolished.",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 4,
+     "type": "YesNoNotGiven",
+     "groupInstruction": null,
+     "prompt": "Finnish teachers are paid more than teachers in other countries.",
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "explanation": "Bài chỉ nói giáo viên được đào tạo tốt, không nói về lương.",
+     "evidence": null,
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 5,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "According to the passage, for secondary students more than two hours of homework a night",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"Beyond about two hours a night, additional homework appears to bring little benefit\".",
+     "evidence": "Beyond about two hours a night, additional homework appears to bring little benefit",
+     "tags": [
+      "reading.detail",
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "greatly improves test scores"
+      },
+      {
+       "key": "B",
+       "text": "brings little extra benefit"
+      },
+      {
+       "key": "C",
+       "text": "is required in most countries"
+      },
+      {
+       "key": "D",
+       "text": "is recommended by teachers"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What is the writer's main criticism of homework?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"homework that is set out of habit rather than with a clear purpose\".",
+     "evidence": "homework that is set out of habit rather than with a clear purpose",
+     "tags": [
+      "reading.main-idea"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "It is too difficult."
+      },
+      {
+       "key": "B",
+       "text": "It is often set without a clear purpose."
+      },
+      {
+       "key": "C",
+       "text": "Parents dislike it."
+      },
+      {
+       "key": "D",
+       "text": "It is never useful."
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "type": "MatchingSentenceEndings",
+     "groupInstruction": "Hoàn thành mỗi câu bằng phần kết đúng (A–E).",
+     "prompt": "A well-designed task such as interviewing a grandparent",
+     "answers": [
+      "A"
+     ],
+     "explanation": "\"can develop independence and connect learning to real life\".",
+     "evidence": "can develop independence and connect learning to real life",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "can help pupils connect learning to real life."
+      },
+      {
+       "key": "B",
+       "text": "does not prove that less homework alone produces better results."
+      },
+      {
+       "key": "C",
+       "text": "may cause stress and lack of sleep."
+      },
+      {
+       "key": "D",
+       "text": "is mainly about the training of teachers."
+      },
+      {
+       "key": "E",
+       "text": "should only be given at weekends."
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "type": "MatchingSentenceEndings",
+     "groupInstruction": null,
+     "prompt": "Too much homework for secondary students",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"may even lead to stress and loss of sleep\".",
+     "evidence": "may even lead to stress and loss of sleep",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "can help pupils connect learning to real life."
+      },
+      {
+       "key": "B",
+       "text": "does not prove that less homework alone produces better results."
+      },
+      {
+       "key": "C",
+       "text": "may cause stress and lack of sleep."
+      },
+      {
+       "key": "D",
+       "text": "is mainly about the training of teachers."
+      },
+      {
+       "key": "E",
+       "text": "should only be given at weekends."
+      }
+     ]
+    },
+    {
+     "number": 9,
+     "type": "MatchingSentenceEndings",
+     "groupInstruction": null,
+     "prompt": "According to the writer, the example of Finland",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Tác giả cảnh báo: nhiều yếu tố khác (giáo viên giỏi) góp phần, nên không thể kết luận ít bài tập là nguyên nhân. D sai vì đoạn văn không 'chủ yếu nói về' đào tạo giáo viên.",
+     "evidence": "it would be a mistake to conclude that less homework alone produces better results",
+     "tags": [
+      "reading.inference"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "can help pupils connect learning to real life."
+      },
+      {
+       "key": "B",
+       "text": "does not prove that less homework alone produces better results."
+      },
+      {
+       "key": "C",
+       "text": "may cause stress and lack of sleep."
+      },
+      {
+       "key": "D",
+       "text": "is mainly about the training of teachers."
+      },
+      {
+       "key": "E",
+       "text": "should only be given at weekends."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

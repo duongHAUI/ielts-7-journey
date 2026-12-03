@@ -1,0 +1,137 @@
+{
+ "slug": "listening-ielts-s4-lecture",
+ "title": "IELTS Section 4: The history of coffee",
+ "description": "Bài giảng học thuật – Note completion.",
+ "category": "Listening",
+ "level": "IELTS",
+ "difficulty": "Hard",
+ "durationMinutes": 10,
+ "topics": [
+  "section-4"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Section 4 – Lecture: The spread of coffee",
+   "instructions": "Hoàn thành ghi chú bài giảng.",
+   "passage": "**The spread of coffee**\n\n- Coffee plant originally grew in **(1)** ______ (country)\n- First drunk as a beverage in **(2)** ______ in the 15th century\n- Early coffee houses were called \"schools of the **(3)** ______\"\n- Reached Europe through the port of **(4)** ______\n- Some religious leaders described it as a **(5)** ______ drink\n- Vietnam is now the world's **(6)** ______ largest producer",
+   "transcript": "Today I'd like to look at how coffee spread around the world.\nThe coffee plant is believed to have first grown wild in Ethiopia, although the famous story of a goat herder discovering it is probably a legend.\nHowever, the first clear evidence of people drinking coffee comes from Yemen, in the fifteenth century, where it was used by religious communities to stay awake during night prayers.\nFrom there it spread to Cairo and Istanbul. Coffee houses became important social centres. In fact, they were so popular for conversation and learning that people called them \"schools of the wise\".\nCoffee arrived in Europe in the seventeenth century, mainly through the port of Venice, which had strong trade links with the Ottoman Empire.\nAt first, it was controversial. Some religious leaders in Europe called it a bitter drink of the devil, but it quickly became fashionable.\nFinally, let's look at production today. Brazil is the largest producer, and you may be surprised to learn that Vietnam is now the second largest, mainly growing the robusta variety.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "NoteCompletion",
+     "groupInstruction": "Viết MỘT TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "Coffee plant originally grew in ______",
+     "answers": [
+      "Ethiopia"
+     ],
+     "explanation": "\"first grown wild in Ethiopia\". Yemen là nơi uống cà phê đầu tiên, không phải nơi cây mọc.",
+     "evidence": "first grown wild in Ethiopia",
+     "tags": [
+      "listening.form-completion",
+      "listening.distractors"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 2,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "First drunk as a beverage in ______",
+     "answers": [
+      "Yemen"
+     ],
+     "explanation": "\"evidence of people drinking coffee comes from Yemen\".",
+     "evidence": "the first clear evidence of people drinking coffee comes from Yemen",
+     "tags": [
+      "listening.form-completion"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 3,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "\"schools of the ______\"",
+     "answers": [
+      "wise"
+     ],
+     "explanation": "\"people called them 'schools of the wise'\".",
+     "evidence": "schools of the wise",
+     "tags": [
+      "listening.form-completion"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 4,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Reached Europe through the port of ______",
+     "answers": [
+      "Venice"
+     ],
+     "explanation": "\"mainly through the port of Venice\".",
+     "evidence": "mainly through the port of Venice",
+     "tags": [
+      "listening.form-completion"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 5,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Described as a ______ drink",
+     "answers": [
+      "bitter"
+     ],
+     "explanation": "\"called it a bitter drink of the devil\".",
+     "evidence": "called it a bitter drink of the devil",
+     "tags": [
+      "listening.form-completion"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 6,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Vietnam is the world's ______ largest producer",
+     "answers": [
+      "second",
+      "2nd"
+     ],
+     "explanation": "Brazil lớn nhất, Việt Nam lớn thứ hai.",
+     "evidence": "Vietnam is now the second largest",
+     "tags": [
+      "listening.form-completion",
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "slug": "listening-ielts-s2-park",
+ "title": "IELTS Section 2: Greenwood Nature Park",
+ "description": "Độc thoại mang tính xã hội – Multiple choice và Note completion.",
+ "category": "Listening",
+ "level": "IELTS",
+ "difficulty": "Medium",
+ "durationMinutes": 10,
+ "topics": [
+  "section-2"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Section 2 – Greenwood Nature Park",
+   "instructions": "Nghe hướng dẫn viên giới thiệu công viên.",
+   "passage": null,
+   "transcript": "Good morning everyone, and welcome to Greenwood Nature Park. My name is Daniel and I'll be your guide today.\nThe park opened in 1998, although the land was used as a farm for over a hundred years before that.\nToday it covers about four hundred hectares, which makes it the largest nature park in the region.\nLet me tell you about today's programme. We'll start with a short walk to the lake, where you can see many water birds. Please don't feed them bread – it's actually bad for their health.\nAt eleven o'clock there's a talk at the visitor centre about the park's bats. Many people expect it to be scary, but most visitors say it's the most interesting part of the day.\nLunch can be eaten at the picnic area. The café is closed this month for repairs, so I hope you've brought your own food.\nIn the afternoon, you can choose between cycling and a guided forest walk. Bikes can be hired for eight pounds, but the forest walk is free.\nThe park closes at five thirty, and the last bus back to the city leaves from the main gate at five forty-five.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng A, B, C hoặc D.",
+     "prompt": "Before it became a nature park, the land was",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"the land was used as a farm for over a hundred years\".",
+     "evidence": "the land was used as a farm for over a hundred years before that",
+     "tags": [
+      "listening.multiple-choice"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "a forest"
+      },
+      {
+       "key": "B",
+       "text": "a farm"
+      },
+      {
+       "key": "C",
+       "text": "a factory site"
+      },
+      {
+       "key": "D",
+       "text": "a lake"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Visitors are asked not to",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"Please don't feed them bread\".",
+     "evidence": "Please don't feed them bread",
+     "tags": [
+      "listening.multiple-choice"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "walk near the lake"
+      },
+      {
+       "key": "B",
+       "text": "feed the birds bread"
+      },
+      {
+       "key": "C",
+       "text": "take photographs"
+      },
+      {
+       "key": "D",
+       "text": "make noise"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "According to Daniel, most visitors find the bat talk",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Nhiều người nghĩ sẽ đáng sợ (bẫy) nhưng đa số thấy thú vị nhất.",
+     "evidence": "most visitors say it's the most interesting part of the day",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "frightening"
+      },
+      {
+       "key": "B",
+       "text": "too long"
+      },
+      {
+       "key": "C",
+       "text": "the most interesting part"
+      },
+      {
+       "key": "D",
+       "text": "difficult to understand"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Why should visitors bring their own lunch?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"The café is closed this month for repairs\".",
+     "evidence": "The café is closed this month for repairs",
+     "tags": [
+      "listening.multiple-choice"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "food is expensive"
+      },
+      {
+       "key": "B",
+       "text": "the café is closed"
+      },
+      {
+       "key": "C",
+       "text": "there is no picnic area"
+      },
+      {
+       "key": "D",
+       "text": "lunch is not included"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "NoteCompletion",
+     "groupInstruction": "Viết MỘT TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "Bike hire costs £______",
+     "answers": [
+      "8",
+      "eight"
+     ],
+     "explanation": "\"Bikes can be hired for eight pounds\".",
+     "evidence": "Bikes can be hired for eight pounds",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 6,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Last bus leaves at ______",
+     "answers": [
+      "5:45",
+      "5.45",
+      "five forty-five",
+      "17:45"
+     ],
+     "explanation": "Công viên đóng cửa 5:30 (bẫy), xe buýt cuối lúc 5:45.",
+     "evidence": "the last bus back to the city leaves from the main gate at five forty-five",
+     "tags": [
+      "listening.distractors",
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}

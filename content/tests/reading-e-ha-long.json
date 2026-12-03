@@ -1,0 +1,128 @@
+{
+ "slug": "reading-e-ha-long",
+ "title": "Descriptive Article: Ha Long Bay",
+ "description": "Bài miêu tả – ý chính và chi tiết.",
+ "category": "Reading",
+ "level": "Elementary",
+ "difficulty": "Medium",
+ "durationMinutes": 12,
+ "topics": [
+  "descriptive-articles",
+  "travel"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Ha Long Bay",
+   "instructions": "Đọc bài và trả lời câu hỏi.",
+   "passage": "**Ha Long Bay**\n\nHa Long Bay, in the north-east of Vietnam, is one of the most beautiful places in Asia. The bay has nearly two thousand limestone islands, many of them covered in green forest. Some islands have large caves inside, such as Sung Sot Cave, whose name means \"Surprise Cave\".\n\nThe bay became a UNESCO World Heritage Site in 1994. Since then, the number of tourists has grown quickly. Today, most visitors explore the bay on wooden boats, and many choose to stay overnight on the water.\n\nTourism has brought jobs and money to the area, but it has also caused problems. Rubbish and oil from boats have polluted the water in some places. To protect the bay, local authorities now limit the number of boats and have banned single-use plastic on tourist boats.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "SentenceCompletion",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ lấy từ bài đọc.",
+     "prompt": "Ha Long Bay has nearly ______ limestone islands.",
+     "answers": [
+      "two thousand",
+      "2000",
+      "2,000"
+     ],
+     "explanation": "\"nearly two thousand limestone islands\".",
+     "evidence": "nearly two thousand limestone islands",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 2,
+     "type": "SentenceCompletion",
+     "groupInstruction": null,
+     "prompt": "The name Sung Sot means \"______\".",
+     "answers": [
+      "Surprise Cave",
+      "surprise cave"
+     ],
+     "explanation": "\"whose name means 'Surprise Cave'\".",
+     "evidence": "whose name means \"Surprise Cave\"",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 3,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": "Câu sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN)?",
+     "prompt": "Ha Long Bay became a World Heritage Site in 1994.",
+     "answers": [
+      "TRUE"
+     ],
+     "explanation": "\"became a UNESCO World Heritage Site in 1994\".",
+     "evidence": "The bay became a UNESCO World Heritage Site in 1994.",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 4,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "Tourists are not allowed to stay overnight on the bay.",
+     "answers": [
+      "FALSE"
+     ],
+     "explanation": "\"many choose to stay overnight on the water\".",
+     "evidence": "many choose to stay overnight on the water",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 5,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What is the main idea of the last paragraph?",
+     "answers": [
+      "A"
+     ],
+     "explanation": "Đoạn cuối nêu lợi ích (việc làm, tiền) và vấn đề (ô nhiễm) cùng giải pháp.",
+     "evidence": "Tourism has brought jobs and money to the area, but it has also caused problems.",
+     "tags": [
+      "reading.main-idea"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Tourism has both benefits and problems."
+      },
+      {
+       "key": "B",
+       "text": "Ha Long Bay has many caves."
+      },
+      {
+       "key": "C",
+       "text": "Boats are too expensive."
+      },
+      {
+       "key": "D",
+       "text": "Tourists should not visit the bay."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

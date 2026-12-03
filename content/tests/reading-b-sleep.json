@@ -1,0 +1,156 @@
+{
+ "slug": "reading-b-sleep",
+ "title": "Simple Article: Why Do We Need Sleep?",
+ "description": "Bài báo đơn giản – hiểu cơ bản.",
+ "category": "Reading",
+ "level": "Beginner",
+ "difficulty": "Easy",
+ "durationMinutes": 10,
+ "topics": [
+  "simple-articles",
+  "health"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Why Do We Need Sleep?",
+   "instructions": "Đọc bài và trả lời câu hỏi.",
+   "passage": "**Why Do We Need Sleep?**\n\nMost adults need between seven and nine hours of sleep every night. Children and teenagers need even more.\n\nWhen we sleep, our body repairs itself and our brain stores new information. This is why students who sleep well often remember their lessons better.\n\nNot getting enough sleep can cause many problems. People who sleep too little may feel tired and angry. They also find it harder to concentrate at work or school.\n\nDoctors give some simple advice: go to bed at the same time every day, avoid coffee in the evening, and stop using your phone one hour before bed.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "How many hours of sleep do most adults need?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"between seven and nine hours\".",
+     "evidence": "Most adults need between seven and nine hours of sleep every night.",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "5–6"
+      },
+      {
+       "key": "B",
+       "text": "6–7"
+      },
+      {
+       "key": "C",
+       "text": "7–9"
+      },
+      {
+       "key": "D",
+       "text": "10–12"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What does the brain do during sleep?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"our brain stores new information\".",
+     "evidence": "our brain stores new information",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "It stops working."
+      },
+      {
+       "key": "B",
+       "text": "It stores new information."
+      },
+      {
+       "key": "C",
+       "text": "It forgets bad memories."
+      },
+      {
+       "key": "D",
+       "text": "It makes us hungry."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "People who sleep too little may",
+     "answers": [
+      "A"
+     ],
+     "explanation": "\"may feel tired and angry\".",
+     "evidence": "may feel tired and angry",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "feel tired and angry"
+      },
+      {
+       "key": "B",
+       "text": "eat less"
+      },
+      {
+       "key": "C",
+       "text": "study better"
+      },
+      {
+       "key": "D",
+       "text": "become taller"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Which is NOT one of the doctors' tips?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Bài không nhắc đến tập thể dục trước khi ngủ.",
+     "evidence": "go to bed at the same time every day, avoid coffee in the evening, and stop using your phone one hour before bed",
+     "tags": [
+      "reading.detail",
+      "reading.inference"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "go to bed at the same time"
+      },
+      {
+       "key": "B",
+       "text": "avoid coffee in the evening"
+      },
+      {
+       "key": "C",
+       "text": "exercise before bed"
+      },
+      {
+       "key": "D",
+       "text": "stop using your phone before bed"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

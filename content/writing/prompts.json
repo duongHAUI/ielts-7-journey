@@ -1,0 +1,365 @@
+[
+ {
+  "slug": "w-b-about-me",
+  "level": "Beginner",
+  "taskType": "Sentences",
+  "title": "5 câu giới thiệu bản thân",
+  "prompt": "Write 5–7 simple sentences about yourself: your name, age, hometown, job or school, and one hobby.",
+  "topic": "personal",
+  "difficulty": "Easy",
+  "minWords": 30,
+  "suggestedMinutes": 10,
+  "guidance": [
+   "Mỗi câu cần có chủ ngữ + động từ (I am…, I live…, I like…).",
+   "Bắt đầu câu bằng chữ in hoa và kết thúc bằng dấu chấm.",
+   "Dùng thì hiện tại đơn."
+  ],
+  "usefulPhrases": [
+   "My name is …",
+   "I am … years old.",
+   "I live in …",
+   "I work as a/an …",
+   "In my free time, I like …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-b-my-family",
+  "level": "Beginner",
+  "taskType": "Sentences",
+  "title": "Gia đình của tôi",
+  "prompt": "Write 6–8 sentences about your family. Who are they? What do they do? What do you do together?",
+  "topic": "family",
+  "difficulty": "Easy",
+  "minWords": 40,
+  "suggestedMinutes": 10,
+  "guidance": [
+   "Dùng is/are đúng với chủ ngữ (My father is…, My parents are…).",
+   "Thêm -s cho động từ với he/she (My mother works…).",
+   "Nối hai ý bằng and / but."
+  ],
+  "usefulPhrases": [
+   "There are … people in my family.",
+   "My father works as …",
+   "We often … together.",
+   "I get along well with …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-b-daily-routine",
+  "level": "Beginner",
+  "taskType": "Paragraph",
+  "title": "Đoạn văn: Một ngày của tôi",
+  "prompt": "Write a short paragraph (50–80 words) describing your typical weekday from morning to evening.",
+  "topic": "daily-life",
+  "difficulty": "Easy",
+  "minWords": 50,
+  "suggestedMinutes": 15,
+  "guidance": [
+   "Câu chủ đề: I have a busy/quiet day on weekdays.",
+   "Kể theo thứ tự thời gian: first, then, after that, finally.",
+   "Câu kết: nói cảm nghĩ của bạn về ngày đó."
+  ],
+  "usefulPhrases": [
+   "I usually get up at …",
+   "After breakfast, I …",
+   "In the afternoon, …",
+   "In the evening, I …",
+   "I go to bed at …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-e-hometown",
+  "level": "Elementary",
+  "taskType": "Paragraph",
+  "title": "Đoạn văn mô tả: Quê hương tôi",
+  "prompt": "Write a paragraph (80–120 words) describing your hometown. Include where it is, what it is famous for, and why you like or dislike it.",
+  "topic": "places",
+  "difficulty": "Easy",
+  "minWords": 80,
+  "suggestedMinutes": 20,
+  "guidance": [
+   "Topic sentence giới thiệu quê hương.",
+   "2–3 câu phát triển: vị trí, đặc điểm nổi bật, ví dụ cụ thể.",
+   "Câu kết: cảm nghĩ.",
+   "Dùng tính từ miêu tả đa dạng (peaceful, crowded, historic…)."
+  ],
+  "usefulPhrases": [
+   "My hometown is located in …",
+   "It is famous for …",
+   "One thing I love about it is …",
+   "However, …",
+   "Overall, …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-e-online-learning",
+  "level": "Elementary",
+  "taskType": "Paragraph",
+  "title": "Đoạn văn nêu quan điểm: Học online",
+  "prompt": "Do you prefer studying online or in a classroom? Write a paragraph (100–130 words) giving your opinion with two reasons and an example.",
+  "topic": "education",
+  "difficulty": "Medium",
+  "minWords": 100,
+  "suggestedMinutes": 20,
+  "guidance": [
+   "Câu đầu nêu rõ quan điểm (I prefer … because …).",
+   "Lý do 1 + giải thích; Lý do 2 + ví dụ.",
+   "Dùng liên từ: firstly, secondly, for example, therefore.",
+   "Câu kết nhắc lại quan điểm."
+  ],
+  "usefulPhrases": [
+   "In my opinion, …",
+   "The main reason is that …",
+   "For example, …",
+   "Another advantage is …",
+   "For these reasons, …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-e-favourite-food",
+  "level": "Elementary",
+  "taskType": "Paragraph",
+  "title": "Đoạn văn: Món ăn yêu thích",
+  "prompt": "Describe your favourite dish in a paragraph (80–120 words): what it is, how it is made or served, and why you like it.",
+  "topic": "food",
+  "difficulty": "Easy",
+  "minWords": 80,
+  "suggestedMinutes": 15,
+  "guidance": [
+   "Giới thiệu món ăn trong câu chủ đề.",
+   "Mô tả nguyên liệu/cách ăn bằng thì hiện tại đơn và bị động đơn giản (is made with…).",
+   "Nêu lý do yêu thích."
+  ],
+  "usefulPhrases": [
+   "My favourite dish is …",
+   "It is made with …",
+   "It is usually served with …",
+   "What I like most about it is …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-t1-internet-users",
+  "level": "IELTS",
+  "taskType": "Task1",
+  "title": "Task 1: Internet users in three countries (line graph)",
+  "prompt": "The line graph shows the percentage of the population using the Internet in Vietnam, Thailand and Indonesia between 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "topic": "technology",
+  "difficulty": "Medium",
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "guidance": [
+   "Mở bài: paraphrase đề (The line graph illustrates…).",
+   "Overview: xu hướng chung (cả 3 nước tăng) + nước cao nhất.",
+   "Thân bài 1: Vietnam & Thailand với số liệu năm đầu/cuối.",
+   "Thân bài 2: Indonesia và so sánh.",
+   "Không đưa ý kiến cá nhân."
+  ],
+  "usefulPhrases": [
+   "The line graph illustrates …",
+   "Overall, … increased significantly, with … having the highest proportion …",
+   "rose steadily from …% to …%",
+   "In contrast, …",
+   "By 2020, …"
+  ],
+  "visual": {
+   "type": "line",
+   "title": "Internet users (% of population)",
+   "unit": "%",
+   "categories": [
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "series": [
+    {
+     "name": "Vietnam",
+     "values": [
+      13,
+      31,
+      47,
+      70
+     ]
+    },
+    {
+     "name": "Thailand",
+     "values": [
+      15,
+      22,
+      39,
+      78
+     ]
+    },
+    {
+     "name": "Indonesia",
+     "values": [
+      4,
+      11,
+      22,
+      54
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "w-t1-transport",
+  "level": "IELTS",
+  "taskType": "Task1",
+  "title": "Task 1: How students travel to university (bar chart)",
+  "prompt": "The bar chart compares the ways students at a university travelled to campus in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "topic": "transport",
+  "difficulty": "Medium",
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "guidance": [
+   "Overview: phương tiện phổ biến nhất mỗi năm và thay đổi lớn nhất.",
+   "Nhóm số liệu: phương tiện tăng vs. phương tiện giảm.",
+   "Dùng cấu trúc so sánh: more popular than, the most common."
+  ],
+  "usefulPhrases": [
+   "The bar chart compares …",
+   "The most popular means of transport was …",
+   "The proportion of students who … fell from … to …",
+   "…, whereas …"
+  ],
+  "visual": {
+   "type": "bar",
+   "title": "Students' main transport (%)",
+   "unit": "%",
+   "categories": [
+    "Motorbike",
+    "Bus",
+    "Bicycle",
+    "Car",
+    "Walking"
+   ],
+   "series": [
+    {
+     "name": "2010",
+     "values": [
+      48,
+      20,
+      15,
+      5,
+      12
+     ]
+    },
+    {
+     "name": "2020",
+     "values": [
+      35,
+      30,
+      8,
+      12,
+      15
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "w-t2-university-free",
+  "level": "IELTS",
+  "taskType": "Task2",
+  "title": "Task 2 (Opinion): Free university education",
+  "prompt": "Some people believe that university education should be free for everyone, while others think students should pay for it.\n\nTo what extent do you agree or disagree?\n\nWrite at least 250 words.",
+  "topic": "education",
+  "difficulty": "Medium",
+  "minWords": 250,
+  "suggestedMinutes": 40,
+  "guidance": [
+   "Mở bài: paraphrase + quan điểm rõ ràng (thesis).",
+   "Mỗi thân bài một ý chính theo P-E-E (Point – Explain – Example).",
+   "Giữ quan điểm nhất quán từ mở bài đến kết bài.",
+   "Kết bài: nhắc lại quan điểm, không thêm ý mới."
+  ],
+  "usefulPhrases": [
+   "It is often argued that …",
+   "I firmly believe that …",
+   "The main reason is that …",
+   "For instance, in Vietnam, …",
+   "In conclusion, …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-t2-city-life",
+  "level": "IELTS",
+  "taskType": "Task2",
+  "title": "Task 2 (Advantages/Disadvantages): Moving to cities",
+  "prompt": "More and more people are moving from the countryside to cities.\n\nDo the advantages of this trend outweigh the disadvantages?\n\nWrite at least 250 words.",
+  "topic": "society",
+  "difficulty": "Medium",
+  "minWords": 250,
+  "suggestedMinutes": 40,
+  "guidance": [
+   "Trả lời câu hỏi “outweigh” ngay trong mở bài.",
+   "Thân bài 1: lợi ích (việc làm, dịch vụ).",
+   "Thân bài 2: bất lợi (ô nhiễm, chi phí) – và vì sao kém quan trọng hơn (nếu bạn cho rằng lợi ích lớn hơn).",
+   "Dùng từ vựng chủ đề: urbanisation, infrastructure, living costs."
+  ],
+  "usefulPhrases": [
+   "This essay will argue that …",
+   "One major benefit is …",
+   "On the other hand, …",
+   "Although …, I believe …",
+   "Overall, the advantages clearly outweigh …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-t2-technology-children",
+  "level": "IELTS",
+  "taskType": "Task2",
+  "title": "Task 2 (Discussion): Children and technology",
+  "prompt": "Some people think children should start using computers and smartphones from a young age, while others believe they should not use them until they are older.\n\nDiscuss both views and give your own opinion.\n\nWrite at least 250 words.",
+  "topic": "technology",
+  "difficulty": "Hard",
+  "minWords": 250,
+  "suggestedMinutes": 40,
+  "guidance": [
+   "Thân bài 1: quan điểm thứ nhất + lý do.",
+   "Thân bài 2: quan điểm thứ hai + lý do.",
+   "Nêu ý kiến của bạn ở mở bài và kết bài (hoặc một đoạn riêng).",
+   "Tránh lặp “technology” – dùng devices, screens, gadgets."
+  ],
+  "usefulPhrases": [
+   "On the one hand, some people argue that …",
+   "On the other hand, others believe …",
+   "From my perspective, …",
+   "This is because …"
+  ],
+  "visual": null
+ },
+ {
+  "slug": "w-t2-traffic",
+  "level": "IELTS",
+  "taskType": "Task2",
+  "title": "Task 2 (Problem/Solution): Traffic congestion",
+  "prompt": "Traffic congestion is becoming a serious problem in many large cities.\n\nWhat are the causes of this problem, and what measures could be taken to solve it?\n\nWrite at least 250 words.",
+  "topic": "environment",
+  "difficulty": "Medium",
+  "minWords": 250,
+  "suggestedMinutes": 40,
+  "guidance": [
+   "Thân bài 1: 2 nguyên nhân chính + giải thích.",
+   "Thân bài 2: giải pháp tương ứng với từng nguyên nhân.",
+   "Ví dụ thực tế (Hà Nội, TP.HCM, Singapore…).",
+   "Dùng cấu trúc nguyên nhân – kết quả: lead to, result in, as a result."
+  ],
+  "usefulPhrases": [
+   "One of the main causes of … is …",
+   "This leads to …",
+   "To tackle this problem, governments should …",
+   "A practical solution would be …"
+  ],
+  "visual": null
+ }
+]

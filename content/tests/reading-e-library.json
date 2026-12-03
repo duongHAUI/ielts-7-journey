@@ -1,0 +1,162 @@
+{
+ "slug": "reading-e-library",
+ "title": "Short Informative Text: A New Library",
+ "description": "Văn bản thông tin – scanning tìm chi tiết.",
+ "category": "Reading",
+ "level": "Elementary",
+ "difficulty": "Medium",
+ "durationMinutes": 12,
+ "topics": [
+  "short-informative-texts"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "A New Library for Bac Ninh",
+   "instructions": "Đọc thông tin và trả lời câu hỏi.",
+   "passage": "**A New Library for Bac Ninh**\n\nLast month, a new public library opened in the centre of Bac Ninh. The building has three floors and space for more than fifty thousand books.\n\nThe ground floor is for children. It has colourful furniture, picture books and a small theatre where volunteers tell stories every Saturday morning. The first floor has newspapers, magazines and a large study area with free Wi-Fi. On the top floor there is a computer room and a meeting room that local groups can book for free.\n\nThe library is open from 8 a.m. to 9 p.m. on weekdays and from 9 a.m. to 5 p.m. at weekends. Membership is free for everyone living in the province. The city hopes the library will encourage young people to read more and spend less time on their phones.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "Where can children listen to stories?",
+     "answers": [
+      "A"
+     ],
+     "explanation": "Tầng trệt có sân khấu nhỏ nơi tình nguyện viên kể chuyện.",
+     "evidence": "a small theatre where volunteers tell stories every Saturday morning",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "on the ground floor"
+      },
+      {
+       "key": "B",
+       "text": "on the first floor"
+      },
+      {
+       "key": "C",
+       "text": "on the top floor"
+      },
+      {
+       "key": "D",
+       "text": "in the park"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What is on the top floor?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"On the top floor there is a computer room\".",
+     "evidence": "On the top floor there is a computer room",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "newspapers"
+      },
+      {
+       "key": "B",
+       "text": "a study area"
+      },
+      {
+       "key": "C",
+       "text": "a computer room"
+      },
+      {
+       "key": "D",
+       "text": "picture books"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "ShortAnswer",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ lấy từ bài đọc.",
+     "prompt": "What time does the library close on Saturdays?",
+     "answers": [
+      "5 p.m.",
+      "5pm",
+      "5 pm",
+      "5"
+     ],
+     "explanation": "Cuối tuần mở 9 giờ sáng – 5 giờ chiều.",
+     "evidence": "from 9 a.m. to 5 p.m. at weekends",
+     "tags": [
+      "reading.skimming-scanning"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 4,
+     "type": "ShortAnswer",
+     "groupInstruction": null,
+     "prompt": "How much does membership cost for local residents?",
+     "answers": [
+      "free",
+      "nothing"
+     ],
+     "explanation": "\"Membership is free for everyone living in the province\".",
+     "evidence": "Membership is free for everyone living in the province.",
+     "tags": [
+      "reading.skimming-scanning"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 5,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What does the city hope the library will do?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Câu cuối nêu mục tiêu.",
+     "evidence": "encourage young people to read more",
+     "tags": [
+      "reading.main-idea"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "make money"
+      },
+      {
+       "key": "B",
+       "text": "encourage young people to read more"
+      },
+      {
+       "key": "C",
+       "text": "replace schools"
+      },
+      {
+       "key": "D",
+       "text": "sell books"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

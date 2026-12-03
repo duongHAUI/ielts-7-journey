@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ielts.Api/Ielts.Api.csproj" />
+    <Project Path="src/Ielts.Application/Ielts.Application.csproj" />
+    <Project Path="src/Ielts.Domain/Ielts.Domain.csproj" />
+    <Project Path="src/Ielts.Infrastructure/Ielts.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ielts.Tests/Ielts.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,1019 @@
+{
+  "slug": "placement-test",
+  "title": "Bài kiểm tra đầu vào",
+  "category": "Placement",
+  "difficulty": "Easy",
+  "durationMinutes": 0,
+  "description": "Xác định trình độ hiện tại để xây dựng lộ trình. Không giới hạn thời gian – hãy làm trung thực, câu nào không biết thì bỏ qua.",
+  "topics": [
+    "placement"
+  ],
+  "scoring": {
+    "levelThreshold": 0.6
+  },
+  "sections": [
+    {
+      "order": 1,
+      "skill": "Vocabulary",
+      "title": "Từ vựng",
+      "instructions": "10 câu – chọn từ phù hợp nhất.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "I wake up at 6 a.m. and have ___ at 6:30.",
+          "options": [
+            {
+              "key": "A",
+              "text": "breakfast"
+            },
+            {
+              "key": "B",
+              "text": "dinner"
+            },
+            {
+              "key": "C",
+              "text": "lunch"
+            },
+            {
+              "key": "D",
+              "text": "supper"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Bữa ăn buổi sáng là breakfast.",
+          "tags": [
+            "level.a1",
+            "vocab.daily-routine"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "My mother's brother is my ___.",
+          "options": [
+            {
+              "key": "A",
+              "text": "cousin"
+            },
+            {
+              "key": "B",
+              "text": "uncle"
+            },
+            {
+              "key": "C",
+              "text": "nephew"
+            },
+            {
+              "key": "D",
+              "text": "grandfather"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "Anh/em trai của mẹ là uncle (cậu).",
+          "tags": [
+            "level.a1",
+            "vocab.family"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "You can borrow books from a ___.",
+          "options": [
+            {
+              "key": "A",
+              "text": "library"
+            },
+            {
+              "key": "B",
+              "text": "bakery"
+            },
+            {
+              "key": "C",
+              "text": "pharmacy"
+            },
+            {
+              "key": "D",
+              "text": "stadium"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Thư viện = library.",
+          "tags": [
+            "level.a1",
+            "vocab.places"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "This shirt is too ___. I need a bigger size.",
+          "options": [
+            {
+              "key": "A",
+              "text": "small"
+            },
+            {
+              "key": "B",
+              "text": "cheap"
+            },
+            {
+              "key": "C",
+              "text": "long"
+            },
+            {
+              "key": "D",
+              "text": "heavy"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Cần cỡ lớn hơn vì áo quá nhỏ.",
+          "tags": [
+            "level.a2",
+            "vocab.shopping"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "I usually ___ my homework after dinner.",
+          "options": [
+            {
+              "key": "A",
+              "text": "make"
+            },
+            {
+              "key": "B",
+              "text": "do"
+            },
+            {
+              "key": "C",
+              "text": "take"
+            },
+            {
+              "key": "D",
+              "text": "have"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "Collocation: do homework.",
+          "tags": [
+            "level.a2",
+            "vocab.collocations"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "She was ___ because she failed the exam.",
+          "options": [
+            {
+              "key": "A",
+              "text": "disappointed"
+            },
+            {
+              "key": "B",
+              "text": "excited"
+            },
+            {
+              "key": "C",
+              "text": "relaxed"
+            },
+            {
+              "key": "D",
+              "text": "proud"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Thi trượt → thất vọng (disappointed).",
+          "tags": [
+            "level.a2",
+            "vocab.word-form"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "Many young people want to ___ a career in technology.",
+          "options": [
+            {
+              "key": "A",
+              "text": "pursue"
+            },
+            {
+              "key": "B",
+              "text": "chase out"
+            },
+            {
+              "key": "C",
+              "text": "follow up"
+            },
+            {
+              "key": "D",
+              "text": "run"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "pursue a career = theo đuổi sự nghiệp.",
+          "tags": [
+            "level.b1",
+            "vocab.work",
+            "vocab.collocations"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "The government should invest more in ___ energy such as solar and wind.",
+          "options": [
+            {
+              "key": "A",
+              "text": "renewable"
+            },
+            {
+              "key": "B",
+              "text": "renewing"
+            },
+            {
+              "key": "C",
+              "text": "renew"
+            },
+            {
+              "key": "D",
+              "text": "renewal"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "renewable energy = năng lượng tái tạo.",
+          "tags": [
+            "level.b1",
+            "vocab.environment"
+          ]
+        },
+        {
+          "number": 9,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "Regular exercise can significantly ___ the risk of heart disease.",
+          "options": [
+            {
+              "key": "A",
+              "text": "reduce"
+            },
+            {
+              "key": "B",
+              "text": "decline"
+            },
+            {
+              "key": "C",
+              "text": "fall"
+            },
+            {
+              "key": "D",
+              "text": "drop"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "reduce là ngoại động từ (reduce the risk); decline/fall/drop thường là nội động từ.",
+          "tags": [
+            "level.b2",
+            "vocab.academic",
+            "vocab.collocations"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "The new policy had a ___ impact on small businesses, many of which closed.",
+          "options": [
+            {
+              "key": "A",
+              "text": "detrimental"
+            },
+            {
+              "key": "B",
+              "text": "beneficial"
+            },
+            {
+              "key": "C",
+              "text": "negligible"
+            },
+            {
+              "key": "D",
+              "text": "favourable"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Nhiều doanh nghiệp đóng cửa → tác động có hại (detrimental).",
+          "tags": [
+            "level.b2",
+            "vocab.academic"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "skill": "Grammar",
+      "title": "Ngữ pháp",
+      "instructions": "11 câu – chọn đáp án đúng.",
+      "questions": [
+        {
+          "number": 11,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "My sister ___ a nurse.",
+          "options": [
+            {
+              "key": "A",
+              "text": "is"
+            },
+            {
+              "key": "B",
+              "text": "are"
+            },
+            {
+              "key": "C",
+              "text": "am"
+            },
+            {
+              "key": "D",
+              "text": "be"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Chủ ngữ số ít → is.",
+          "tags": [
+            "level.a1",
+            "grammar.to-be"
+          ]
+        },
+        {
+          "number": 12,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "They ___ football every Sunday.",
+          "options": [
+            {
+              "key": "A",
+              "text": "plays"
+            },
+            {
+              "key": "B",
+              "text": "play"
+            },
+            {
+              "key": "C",
+              "text": "playing"
+            },
+            {
+              "key": "D",
+              "text": "is play"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "They + động từ nguyên mẫu (hiện tại đơn).",
+          "tags": [
+            "level.a1",
+            "grammar.present-simple"
+          ]
+        },
+        {
+          "number": 13,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "I have ___ apple and a banana.",
+          "options": [
+            {
+              "key": "A",
+              "text": "a"
+            },
+            {
+              "key": "B",
+              "text": "an"
+            },
+            {
+              "key": "C",
+              "text": "the"
+            },
+            {
+              "key": "D",
+              "text": "some"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "apple bắt đầu bằng âm nguyên âm → an.",
+          "tags": [
+            "level.a1",
+            "grammar.articles"
+          ]
+        },
+        {
+          "number": 14,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "Yesterday we ___ to the cinema.",
+          "options": [
+            {
+              "key": "A",
+              "text": "go"
+            },
+            {
+              "key": "B",
+              "text": "goes"
+            },
+            {
+              "key": "C",
+              "text": "went"
+            },
+            {
+              "key": "D",
+              "text": "gone"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "Quá khứ của go là went.",
+          "tags": [
+            "level.a2",
+            "grammar.past-simple"
+          ]
+        },
+        {
+          "number": 15,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "Listen! The baby ___.",
+          "options": [
+            {
+              "key": "A",
+              "text": "cries"
+            },
+            {
+              "key": "B",
+              "text": "is crying"
+            },
+            {
+              "key": "C",
+              "text": "cried"
+            },
+            {
+              "key": "D",
+              "text": "cry"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "'Listen!' → đang xảy ra → hiện tại tiếp diễn.",
+          "tags": [
+            "level.a2",
+            "grammar.present-continuous"
+          ]
+        },
+        {
+          "number": 16,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "This book is ___ than the film.",
+          "options": [
+            {
+              "key": "A",
+              "text": "interesting"
+            },
+            {
+              "key": "B",
+              "text": "more interesting"
+            },
+            {
+              "key": "C",
+              "text": "most interesting"
+            },
+            {
+              "key": "D",
+              "text": "interestinger"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "Tính từ dài: more + adj + than.",
+          "tags": [
+            "level.a2",
+            "grammar.comparatives"
+          ]
+        },
+        {
+          "number": 17,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "I ___ in Hanoi since 2018.",
+          "options": [
+            {
+              "key": "A",
+              "text": "live"
+            },
+            {
+              "key": "B",
+              "text": "lived"
+            },
+            {
+              "key": "C",
+              "text": "have lived"
+            },
+            {
+              "key": "D",
+              "text": "am living"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "'since 2018' → hiện tại hoàn thành.",
+          "tags": [
+            "level.b1",
+            "grammar.present-perfect"
+          ]
+        },
+        {
+          "number": 18,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "If it rains tomorrow, we ___ at home.",
+          "options": [
+            {
+              "key": "A",
+              "text": "stay"
+            },
+            {
+              "key": "B",
+              "text": "will stay"
+            },
+            {
+              "key": "C",
+              "text": "stayed"
+            },
+            {
+              "key": "D",
+              "text": "would stay"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
+          "tags": [
+            "level.b1",
+            "grammar.future"
+          ]
+        },
+        {
+          "number": 19,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "The bridge ___ in 1995.",
+          "options": [
+            {
+              "key": "A",
+              "text": "built"
+            },
+            {
+              "key": "B",
+              "text": "was built"
+            },
+            {
+              "key": "C",
+              "text": "has built"
+            },
+            {
+              "key": "D",
+              "text": "is building"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "Cây cầu được xây → bị động quá khứ.",
+          "tags": [
+            "level.b1",
+            "grammar.passive"
+          ]
+        },
+        {
+          "number": 20,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "The man ___ car was stolen called the police.",
+          "options": [
+            {
+              "key": "A",
+              "text": "who"
+            },
+            {
+              "key": "B",
+              "text": "which"
+            },
+            {
+              "key": "C",
+              "text": "whose"
+            },
+            {
+              "key": "D",
+              "text": "whom"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "Sở hữu (xe của người đàn ông) → whose.",
+          "tags": [
+            "level.b2",
+            "grammar.relative-clauses"
+          ]
+        },
+        {
+          "number": 21,
+          "type": "MultipleChoice",
+          "groupInstruction": "Chọn đáp án đúng nhất.",
+          "prompt": "___ the heavy rain, the match continued.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Although"
+            },
+            {
+              "key": "B",
+              "text": "Despite"
+            },
+            {
+              "key": "C",
+              "text": "Because"
+            },
+            {
+              "key": "D",
+              "text": "However"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "Despite + danh từ; Although + mệnh đề.",
+          "tags": [
+            "level.b2",
+            "grammar.complex-sentences"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "skill": "Reading",
+      "title": "Đọc hiểu",
+      "instructions": "Đọc đoạn văn rồi trả lời 5 câu hỏi.",
+      "passage": "**Learning languages in later life**\n\nMany people believe that children learn languages more easily than adults. It is true that young children often develop better pronunciation, especially if they start before the age of seven. However, recent research suggests that adults have some important advantages.\n\nAdults usually have a larger vocabulary in their first language and better study skills. They can understand grammar rules more quickly and use strategies such as making notes or using apps. In one study, adult learners made faster progress than teenagers during the first six months of a course.\n\nMotivation also plays a key role. Adults who need a language for work or travel tend to study more regularly. The researchers concluded that age alone does not decide success; regular practice and a clear purpose matter more.",
+      "questions": [
+        {
+          "number": 22,
+          "type": "MultipleChoice",
+          "groupInstruction": "Đọc đoạn văn và trả lời câu hỏi.",
+          "prompt": "According to the text, what is a strength of young children?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Larger vocabulary"
+            },
+            {
+              "key": "B",
+              "text": "Better pronunciation"
+            },
+            {
+              "key": "C",
+              "text": "Faster progress in six months"
+            },
+            {
+              "key": "D",
+              "text": "Better study skills"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "\"young children often develop better pronunciation\".",
+          "tags": [
+            "level.a2",
+            "reading.detail"
+          ]
+        },
+        {
+          "number": 23,
+          "type": "MultipleChoice",
+          "groupInstruction": null,
+          "prompt": "Which advantage of adults is mentioned?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have more free time"
+            },
+            {
+              "key": "B",
+              "text": "They understand grammar rules more quickly"
+            },
+            {
+              "key": "C",
+              "text": "They never forget words"
+            },
+            {
+              "key": "D",
+              "text": "They prefer group classes"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "\"They can understand grammar rules more quickly\".",
+          "tags": [
+            "level.a2",
+            "reading.detail"
+          ]
+        },
+        {
+          "number": 24,
+          "type": "MultipleChoice",
+          "groupInstruction": null,
+          "prompt": "In the study, who progressed faster during the first six months?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children under seven"
+            },
+            {
+              "key": "B",
+              "text": "Teenagers"
+            },
+            {
+              "key": "C",
+              "text": "Adult learners"
+            },
+            {
+              "key": "D",
+              "text": "Teachers"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "\"adult learners made faster progress than teenagers during the first six months\".",
+          "tags": [
+            "level.b1",
+            "reading.detail",
+            "reading.paraphrase"
+          ]
+        },
+        {
+          "number": 25,
+          "type": "MultipleChoice",
+          "groupInstruction": null,
+          "prompt": "What is the main conclusion of the researchers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children are always better learners"
+            },
+            {
+              "key": "B",
+              "text": "Age is the most important factor"
+            },
+            {
+              "key": "C",
+              "text": "Practice and purpose matter more than age"
+            },
+            {
+              "key": "D",
+              "text": "Adults should not learn languages"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "\"age alone does not decide success; regular practice and a clear purpose matter more\".",
+          "tags": [
+            "level.b1",
+            "reading.main-idea"
+          ]
+        },
+        {
+          "number": 26,
+          "type": "MultipleChoice",
+          "groupInstruction": null,
+          "prompt": "The word \"key\" in \"plays a key role\" is closest in meaning to:",
+          "options": [
+            {
+              "key": "A",
+              "text": "important"
+            },
+            {
+              "key": "B",
+              "text": "small"
+            },
+            {
+              "key": "C",
+              "text": "secret"
+            },
+            {
+              "key": "D",
+              "text": "difficult"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "a key role = vai trò quan trọng.",
+          "tags": [
+            "level.b2",
+            "reading.inference",
+            "vocab.academic"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "skill": "Listening",
+      "title": "Nghe hiểu",
+      "instructions": "Bấm nút phát để nghe đoạn hội thoại. Âm thanh được đọc bằng giọng máy của trình duyệt.",
+      "transcript": "Woman: Good morning, City Language Centre. How can I help you?\nMan: Hi, I'd like some information about your evening English courses.\nWoman: Of course. We have classes on Tuesdays and Thursdays, from six to eight p.m.\nMan: And how much does the course cost?\nWoman: It's two hundred and fifty pounds for ten weeks. That includes all the books.\nMan: That sounds good. When does the next course start?\nWoman: On the third of October. But the class is almost full, so I'd recommend booking soon.\nMan: OK. Can I book now? My name is Peter Wong. That's W-O-N-G.\nWoman: Thank you, Mr Wong. Could I have your phone number?\nMan: Yes, it's oh-seven-nine-five, four-four-one, two-six-eight.",
+      "questions": [
+        {
+          "number": 27,
+          "type": "ShortAnswer",
+          "groupInstruction": "Nghe đoạn hội thoại (tối đa 2 lần) và trả lời. Viết KHÔNG QUÁ HAI TỪ VÀ/HOẶC MỘT SỐ.",
+          "prompt": "Classes are on Tuesdays and ______.",
+          "options": [],
+          "answers": [
+            "Thursdays",
+            "Thursday"
+          ],
+          "explanation": "\"We have classes on Tuesdays and Thursdays\".",
+          "tags": [
+            "level.a1",
+            "listening.detail"
+          ],
+          "meta": {
+            "maxWords": 2
+          }
+        },
+        {
+          "number": 28,
+          "type": "ShortAnswer",
+          "groupInstruction": null,
+          "prompt": "The course costs £______ for ten weeks.",
+          "options": [],
+          "answers": [
+            "250",
+            "two hundred and fifty"
+          ],
+          "explanation": "\"two hundred and fifty pounds for ten weeks\".",
+          "tags": [
+            "level.a2",
+            "listening.numbers"
+          ],
+          "meta": {
+            "maxWords": 2
+          }
+        },
+        {
+          "number": 29,
+          "type": "ShortAnswer",
+          "groupInstruction": null,
+          "prompt": "The next course starts on ______ October.",
+          "options": [],
+          "answers": [
+            "3rd",
+            "3",
+            "third",
+            "the third",
+            "3rd of"
+          ],
+          "explanation": "\"On the third of October\".",
+          "tags": [
+            "level.a2",
+            "listening.numbers"
+          ],
+          "meta": {
+            "maxWords": 2
+          }
+        },
+        {
+          "number": 30,
+          "type": "ShortAnswer",
+          "groupInstruction": null,
+          "prompt": "The man's surname is ______.",
+          "options": [],
+          "answers": [
+            "Wong"
+          ],
+          "explanation": "Được đánh vần W-O-N-G.",
+          "tags": [
+            "level.b1",
+            "listening.form-completion"
+          ],
+          "meta": {
+            "maxWords": 2
+          }
+        },
+        {
+          "number": 31,
+          "type": "MultipleChoice",
+          "groupInstruction": null,
+          "prompt": "Why does the woman suggest booking soon?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The price will increase"
+            },
+            {
+              "key": "B",
+              "text": "The class is almost full"
+            },
+            {
+              "key": "C",
+              "text": "The course starts tomorrow"
+            },
+            {
+              "key": "D",
+              "text": "Books are limited"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "\"the class is almost full, so I'd recommend booking soon\".",
+          "tags": [
+            "level.b1",
+            "listening.detail"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "skill": "Writing",
+      "title": "Viết (không bắt buộc)",
+      "instructions": "Phần này không bắt buộc và không ảnh hưởng đến kết quả xếp lớp.",
+      "questions": [
+        {
+          "number": 32,
+          "type": "WritingTask",
+          "prompt": "(Không bắt buộc) Viết 50–100 từ giới thiệu bản thân: bạn là ai, bạn làm gì, vì sao bạn học IELTS.",
+          "options": [],
+          "answers": [],
+          "explanation": "Phần Writing không được chấm tự động. Bài viết sẽ được đánh giá khi AI Writing Coach được cấu hình.",
+          "tags": [
+            "writing.paragraph"
+          ],
+          "meta": {
+            "minWords": 50,
+            "optional": true
+          }
+        }
+      ]
+    }
+  ]
+}

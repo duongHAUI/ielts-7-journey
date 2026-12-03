@@ -1,0 +1,154 @@
+{
+ "slug": "listening-b-cafe",
+ "title": "Basic Conversation: At a café",
+ "description": "Hội thoại gọi đồ uống đơn giản, nghe chi tiết.",
+ "category": "Listening",
+ "level": "Beginner",
+ "difficulty": "Easy",
+ "durationMinutes": 8,
+ "topics": [
+  "basic-conversations"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Ordering at a café",
+   "instructions": "Nghe đoạn hội thoại và chọn đáp án đúng.",
+   "passage": null,
+   "transcript": "Waiter: Good morning. What would you like?\nCustomer: Can I have a cup of tea, please?\nWaiter: Of course. Small or large?\nCustomer: Large, please. And a chocolate cake.\nWaiter: Sorry, we don't have any chocolate cake today. We have lemon cake.\nCustomer: OK, lemon cake then.\nWaiter: That's five pounds twenty, please.\nCustomer: Here you are.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What drink does the customer order?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"Can I have a cup of tea\".",
+     "evidence": "Can I have a cup of tea, please?",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "coffee"
+      },
+      {
+       "key": "B",
+       "text": "tea"
+      },
+      {
+       "key": "C",
+       "text": "orange juice"
+      },
+      {
+       "key": "D",
+       "text": "water"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What size is the drink?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"Large, please.\"",
+     "evidence": "Large, please.",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "small"
+      },
+      {
+       "key": "B",
+       "text": "medium"
+      },
+      {
+       "key": "C",
+       "text": "large"
+      },
+      {
+       "key": "D",
+       "text": "extra large"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What cake does the customer get?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Quán hết bánh sô-cô-la nên khách đổi sang bánh chanh – thông tin bị thay đổi.",
+     "evidence": "OK, lemon cake then.",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "chocolate cake"
+      },
+      {
+       "key": "B",
+       "text": "lemon cake"
+      },
+      {
+       "key": "C",
+       "text": "carrot cake"
+      },
+      {
+       "key": "D",
+       "text": "no cake"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "How much does the customer pay?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"five pounds twenty\" = £5.20.",
+     "evidence": "That's five pounds twenty, please.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "£2.50"
+      },
+      {
+       "key": "B",
+       "text": "£5.20"
+      },
+      {
+       "key": "C",
+       "text": "£5.50"
+      },
+      {
+       "key": "D",
+       "text": "£2.20"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

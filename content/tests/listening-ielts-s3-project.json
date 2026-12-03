@@ -1,0 +1,239 @@
+{
+ "slug": "listening-ielts-s3-project",
+ "title": "IELTS Section 3: Planning a research project",
+ "description": "Thảo luận học thuật giữa hai sinh viên và giảng viên – Multiple choice và Matching.",
+ "category": "Listening",
+ "level": "IELTS",
+ "difficulty": "Hard",
+ "durationMinutes": 10,
+ "topics": [
+  "section-3"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Section 3 – Research project on food waste",
+   "instructions": "Nghe hai sinh viên Emma và Jack thảo luận với giảng viên.",
+   "passage": null,
+   "transcript": "Tutor: So, Emma and Jack, how is your project on food waste in the university canteen going?\nEmma: Quite well. At first we wanted to do an online survey, but we realised students might not answer honestly.\nJack: So instead we're going to weigh the food that's thrown away every day for two weeks.\nTutor: That's a much more reliable method. Have you got permission from the canteen manager?\nJack: Yes, she was very helpful. She even offered to give us data from last year.\nTutor: Excellent. Now, who's doing what?\nEmma: I'll be responsible for collecting the data, because I have more free time in the mornings.\nJack: And I'll do the statistical analysis. I took a statistics course last semester.\nEmma: We thought we'd both write the final report together.\nTutor: Good. What do you expect to find?\nJack: Our guess is that most waste comes from vegetables, not meat.\nEmma: I'm not so sure. I think it might be bread, actually, because portions are very large.\nTutor: Well, that's what the research will show. One more thing – remember to compare your results with the national figures.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "Why did the students change their research method?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"students might not answer honestly\" → đổi sang cân thức ăn.",
+     "evidence": "we realised students might not answer honestly",
+     "tags": [
+      "listening.multiple-choice",
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "the survey was too expensive"
+      },
+      {
+       "key": "B",
+       "text": "students might not be honest"
+      },
+      {
+       "key": "C",
+       "text": "the tutor did not like surveys"
+      },
+      {
+       "key": "D",
+       "text": "they had too little time"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What will the students do for two weeks?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"weigh the food that's thrown away every day for two weeks\".",
+     "evidence": "weigh the food that's thrown away every day for two weeks",
+     "tags": [
+      "listening.multiple-choice"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "interview canteen staff"
+      },
+      {
+       "key": "B",
+       "text": "weigh food that is thrown away"
+      },
+      {
+       "key": "C",
+       "text": "count the number of students"
+      },
+      {
+       "key": "D",
+       "text": "cook meals"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "The canteen manager offered to",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"offered to give us data from last year\".",
+     "evidence": "She even offered to give us data from last year.",
+     "tags": [
+      "listening.multiple-choice"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "reduce portion sizes"
+      },
+      {
+       "key": "B",
+       "text": "provide last year's data"
+      },
+      {
+       "key": "C",
+       "text": "join the project"
+      },
+      {
+       "key": "D",
+       "text": "pay for equipment"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "Matching",
+     "groupInstruction": "Ai sẽ làm mỗi việc? Chọn A, B hoặc C.",
+     "prompt": "Collecting the data",
+     "answers": [
+      "A"
+     ],
+     "explanation": "Emma thu thập dữ liệu vì có nhiều thời gian buổi sáng.",
+     "evidence": "I'll be responsible for collecting the data",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Emma"
+      },
+      {
+       "key": "B",
+       "text": "Jack"
+      },
+      {
+       "key": "C",
+       "text": "Both Emma and Jack"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "Matching",
+     "groupInstruction": null,
+     "prompt": "Statistical analysis",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Jack phân tích thống kê vì đã học môn thống kê.",
+     "evidence": "And I'll do the statistical analysis.",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Emma"
+      },
+      {
+       "key": "B",
+       "text": "Jack"
+      },
+      {
+       "key": "C",
+       "text": "Both Emma and Jack"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "type": "Matching",
+     "groupInstruction": null,
+     "prompt": "Writing the final report",
+     "answers": [
+      "C"
+     ],
+     "explanation": "\"We thought we'd both write the final report together\".",
+     "evidence": "We thought we'd both write the final report together.",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Emma"
+      },
+      {
+       "key": "B",
+       "text": "Jack"
+      },
+      {
+       "key": "C",
+       "text": "Both Emma and Jack"
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What does Emma think is the main source of waste?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Jack đoán rau (bẫy), Emma nghĩ là bánh mì.",
+     "evidence": "I think it might be bread, actually",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "vegetables"
+      },
+      {
+       "key": "B",
+       "text": "meat"
+      },
+      {
+       "key": "C",
+       "text": "bread"
+      },
+      {
+       "key": "D",
+       "text": "fruit"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

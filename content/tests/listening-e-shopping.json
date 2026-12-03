@@ -1,0 +1,136 @@
+{
+ "slug": "listening-e-shopping",
+ "title": "Shopping: Returning a product",
+ "description": "Hội thoại tại cửa hàng điện tử: lý do đổi trả, ngày mua, cách hoàn tiền.",
+ "category": "Listening",
+ "level": "Elementary",
+ "difficulty": "Easy",
+ "durationMinutes": 10,
+ "topics": [
+  "shopping"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "At an electronics shop",
+   "instructions": "Nghe hội thoại và hoàn thành ghi chú.",
+   "passage": null,
+   "transcript": "Assistant: Hello, can I help you?\nCustomer: Yes, I bought these headphones here last week, but the left side doesn't work.\nAssistant: I'm sorry about that. When exactly did you buy them?\nCustomer: On the twelfth of May. Here's the receipt.\nAssistant: Thank you. They were forty-nine ninety-nine. Would you like a new pair or your money back?\nCustomer: I'd like a new pair at first... but actually, I'd prefer a refund, please.\nAssistant: No problem. The money will go back onto your card in three to five days.\nCustomer: Great, thanks.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "NoteCompletion",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "Problem: the ______ side does not work",
+     "answers": [
+      "left"
+     ],
+     "explanation": "\"the left side doesn't work\".",
+     "evidence": "the left side doesn't work",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 2,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Date of purchase: ______ May",
+     "answers": [
+      "12th",
+      "12",
+      "twelfth",
+      "the twelfth"
+     ],
+     "explanation": "\"On the twelfth of May\".",
+     "evidence": "On the twelfth of May.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 3,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Price: £______",
+     "answers": [
+      "49.99",
+      "49,99"
+     ],
+     "explanation": "\"forty-nine ninety-nine\" = £49.99.",
+     "evidence": "They were forty-nine ninety-nine.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "What does the customer finally choose?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Ban đầu muốn đổi sản phẩm mới nhưng đổi ý: \"I'd prefer a refund\".",
+     "evidence": "I'd prefer a refund, please.",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "a new pair"
+      },
+      {
+       "key": "B",
+       "text": "a refund"
+      },
+      {
+       "key": "C",
+       "text": "a different product"
+      },
+      {
+       "key": "D",
+       "text": "a repair"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "NoteCompletion",
+     "groupInstruction": null,
+     "prompt": "Money returned to card in ______ days",
+     "answers": [
+      "3 to 5",
+      "three to five",
+      "3-5"
+     ],
+     "explanation": "\"in three to five days\".",
+     "evidence": "in three to five days",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 3
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1183 @@
+{
+  "code": "foundation",
+  "order": 1,
+  "title": "Foundation",
+  "subtitle": "Nền tảng",
+  "description": "Bắt đầu từ con số 0: phát âm, từ vựng thông dụng, ngữ pháp nền tảng và câu đơn.",
+  "bandLabel": "0 – 3.0",
+  "estimatedHours": 60,
+  "goals": [
+    "Nắm bảng chữ cái và các âm cơ bản",
+    "Biết ~500 từ vựng thông dụng",
+    "Dùng được động từ to be, hiện tại đơn",
+    "Viết và hiểu câu đơn"
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "title": "Phát âm & bảng chữ cái",
+      "description": "Làm quen âm tiếng Anh để nghe – nói chuẩn ngay từ đầu.",
+      "skill": "Pronunciation",
+      "lessons": [
+        {
+          "slug": "f-alphabet",
+          "title": "Bảng chữ cái & cách đánh vần",
+          "summary": "Đọc đúng 26 chữ cái và đánh vần tên, email – kỹ năng cần ngay trong IELTS Listening.",
+          "skill": "Pronunciation",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "pron.alphabet",
+            "listening.numbers"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Vì sao cần học bảng chữ cái?\nTrong IELTS Listening Part 1, bạn thường phải **nghe người nói đánh vần** tên riêng, tên đường hoặc email. Nhầm một chữ là mất điểm.\n\n## Các cặp chữ hay nhầm với người Việt\n| Chữ | Cách đọc | Dễ nhầm với |\n|---|---|---|\n| **A** | /eɪ/ (\"ây\") | E |\n| **E** | /iː/ (\"i\") | I |\n| **I** | /aɪ/ (\"ai\") | E |\n| **G** | /dʒiː/ (\"đji\") | J |\n| **J** | /dʒeɪ/ (\"đjây\") | G |\n| **R** | /ɑːr/ (\"a\") | — |\n| **W** | /ˈdʌbəljuː/ (\"đấp-bồ-liu\") | — |\n| **Y** | /waɪ/ (\"oai\") | — |"
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": "Ví dụ trong thực tế",
+                "items": [
+                  {
+                    "en": "My name is Lan. That's L-A-N.",
+                    "vi": "Tên tôi là Lan. Đánh vần L-A-N."
+                  },
+                  {
+                    "en": "Double L",
+                    "vi": "Hai chữ L liền nhau (ví dụ: Hall = H-A-double L)",
+                    "note": "Người bản xứ hay nói 'double' thay vì đọc 2 lần."
+                  },
+                  {
+                    "en": "My email is nam dot tran at gmail dot com",
+                    "vi": "Email: nam.tran@gmail.com",
+                    "note": "dot = dấu chấm, at = @"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Tip",
+              "body": {
+                "markdown": "**Mẹo:** Khi nghe đánh vần, hãy viết ra giấy ngay từng chữ, đừng cố nhớ cả từ."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Chữ cái nào được đọc là /iː/ (giống 'i' trong tiếng Việt)?",
+                    "options": [
+                      "A",
+                      "E",
+                      "I",
+                      "Y"
+                    ],
+                    "answer": "E",
+                    "explanation": "Chữ E đọc là /iː/. Chữ I đọc là /aɪ/ ('ai') – đây là cặp người Việt hay nhầm nhất.",
+                    "tag": "pron.alphabet"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Bạn nghe: \"G-R-E-E-N\". Từ được đánh vần là gì?",
+                    "options": [
+                      "GREEN",
+                      "JREEN",
+                      "GRIIN",
+                      "GRAAN"
+                    ],
+                    "answer": "GREEN",
+                    "explanation": "G đọc /dʒiː/, E đọc /iː/. Hai chữ E liền nhau có thể nghe là 'double E'.",
+                    "tag": "pron.alphabet"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "\"Double S\" có nghĩa là gì?",
+                    "options": [
+                      "Hai chữ S liền nhau",
+                      "Chữ S viết hoa",
+                      "Chữ S và chữ Z",
+                      "Đọc chữ S hai lần ở hai vị trí khác nhau"
+                    ],
+                    "answer": "Hai chữ S liền nhau",
+                    "explanation": "Double + chữ cái = chữ đó lặp lại liền nhau, ví dụ 'Ross' = R-O-double S.",
+                    "tag": "pron.alphabet"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "text",
+                    "prompt": "Viết email sau bằng ký tự: \"hoa dot le at gmail dot com\"",
+                    "answer": [
+                      "hoa.le@gmail.com"
+                    ],
+                    "explanation": "'dot' là dấu chấm (.), 'at' là ký tự @.",
+                    "tag": "listening.numbers"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "f-vowels",
+          "title": "Nguyên âm ngắn và dài",
+          "summary": "Phân biệt ship/sheep, full/fool – lỗi phát âm phổ biến nhất của người Việt.",
+          "skill": "Pronunciation",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "pron.vowels"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Nguyên âm ngắn vs. dài\nTiếng Anh phân biệt **độ dài** nguyên âm – đổi độ dài là đổi nghĩa từ.\n\n| Âm ngắn | Ví dụ | Âm dài | Ví dụ |\n|---|---|---|---|\n| /ɪ/ | ship (tàu) | /iː/ | sheep (con cừu) |\n| /ʊ/ | full (đầy) | /uː/ | fool (kẻ ngốc) |\n| /ɒ/ | pot (cái nồi) | /ɔː/ | port (cảng) |\n| /æ/ | bad (tệ) | /ɑː/ | bard (thi sĩ) |\n\n**Cách luyện:** âm dài kéo dài gấp đôi và căng miệng hơn; âm ngắn bật nhanh, miệng thả lỏng."
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": null,
+                "items": [
+                  {
+                    "en": "I live in a big city.",
+                    "vi": "Tôi sống ở một thành phố lớn.",
+                    "note": "live /lɪv/ – âm ngắn"
+                  },
+                  {
+                    "en": "Please leave the room.",
+                    "vi": "Vui lòng rời khỏi phòng.",
+                    "note": "leave /liːv/ – âm dài"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Từ nào chứa nguyên âm DÀI /iː/?",
+                    "options": [
+                      "ship",
+                      "sit",
+                      "seat",
+                      "bit"
+                    ],
+                    "answer": "seat",
+                    "explanation": "seat /siːt/ có âm dài. ship, sit, bit đều có âm ngắn /ɪ/.",
+                    "tag": "pron.vowels"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "\"live\" (sống) và \"leave\" (rời đi) khác nhau ở điểm nào?",
+                    "options": [
+                      "Độ dài nguyên âm",
+                      "Phụ âm đầu",
+                      "Trọng âm",
+                      "Không khác nhau"
+                    ],
+                    "answer": "Độ dài nguyên âm",
+                    "explanation": "live /lɪv/ âm ngắn, leave /liːv/ âm dài – sai độ dài sẽ đổi nghĩa.",
+                    "tag": "pron.vowels"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Từ nào có âm /uː/ dài?",
+                    "options": [
+                      "book",
+                      "food",
+                      "good",
+                      "put"
+                    ],
+                    "answer": "food",
+                    "explanation": "food /fuːd/ dài. book, good, put dùng âm ngắn /ʊ/.",
+                    "tag": "pron.vowels"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Ngữ pháp nền tảng",
+      "description": "Những cấu trúc bạn sẽ dùng trong mọi câu nói và câu viết.",
+      "skill": "Grammar",
+      "lessons": [
+        {
+          "slug": "f-to-be",
+          "title": "Động từ to be: am / is / are",
+          "summary": "Cách dùng am/is/are để giới thiệu bản thân, mô tả người và vật.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "grammar.to-be"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## To be là gì?\n\"To be\" nghĩa là **là, thì, ở**. Ở hiện tại có 3 dạng:\n\n| Chủ ngữ | To be | Ví dụ |\n|---|---|---|\n| I | **am** | I **am** a student. |\n| He / She / It / danh từ số ít | **is** | She **is** a teacher. |\n| You / We / They / danh từ số nhiều | **are** | They **are** my friends. |\n\n## Phủ định & câu hỏi\n- Phủ định: thêm **not** sau to be → *I am **not** tired. He **isn't** at home.*\n- Câu hỏi: đảo to be lên đầu → ***Are** you a student? — Yes, I am.*\n\n## Lỗi người Việt hay mắc\n❌ *I student.* → ✅ *I **am** a student.* (Tiếng Việt có thể bỏ \"là\", tiếng Anh **không được**.)\n❌ *She very beautiful.* → ✅ *She **is** very beautiful.*"
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": null,
+                "items": [
+                  {
+                    "en": "I am 20 years old.",
+                    "vi": "Tôi 20 tuổi.",
+                    "note": "Tiếng Anh dùng 'be' cho tuổi, không dùng 'have'."
+                  },
+                  {
+                    "en": "My parents are farmers.",
+                    "vi": "Bố mẹ tôi là nông dân."
+                  },
+                  {
+                    "en": "Is it cold today?",
+                    "vi": "Hôm nay có lạnh không?"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "My brother ___ a doctor.",
+                    "options": [
+                      "am",
+                      "is",
+                      "are",
+                      "be"
+                    ],
+                    "answer": "is",
+                    "explanation": "'My brother' là danh từ số ít (= he) → dùng is.",
+                    "tag": "grammar.to-be"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "We ___ from Vietnam.",
+                    "options": [
+                      "am",
+                      "is",
+                      "are",
+                      "be"
+                    ],
+                    "answer": "are",
+                    "explanation": "'We' luôn đi với are.",
+                    "tag": "grammar.to-be"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Câu nào ĐÚNG?",
+                    "options": [
+                      "I student.",
+                      "I am student.",
+                      "I am a student.",
+                      "I is a student."
+                    ],
+                    "answer": "I am a student.",
+                    "explanation": "Cần to be (am) và mạo từ 'a' trước danh từ đếm được số ít.",
+                    "tag": "grammar.to-be"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "___ they at school now?",
+                    "options": [
+                      "Is",
+                      "Are",
+                      "Am",
+                      "Do"
+                    ],
+                    "answer": "Are",
+                    "explanation": "Câu hỏi với to be: đảo 'are' lên trước 'they'.",
+                    "tag": "grammar.to-be"
+                  },
+                  {
+                    "id": "q5",
+                    "type": "text",
+                    "prompt": "Điền dạng rút gọn phủ định: She ___ (is not) at home.",
+                    "answer": [
+                      "isn't",
+                      "is not"
+                    ],
+                    "explanation": "is not → isn't.",
+                    "tag": "grammar.to-be"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "f-present-simple",
+          "title": "Thì hiện tại đơn",
+          "summary": "Nói về thói quen, sự thật và lịch trình – thì được dùng nhiều nhất trong IELTS Speaking Part 1.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "grammar.present-simple",
+            "grammar.subject-verb-agreement"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Khi nào dùng?\n- **Thói quen**: *I **get up** at 6 a.m.*\n- **Sự thật**: *Water **boils** at 100°C.*\n- **Sở thích, cảm xúc**: *She **likes** music.*\n\n## Cấu trúc\n| | I / You / We / They | He / She / It |\n|---|---|---|\n| Khẳng định | I **work** | She **works** |\n| Phủ định | I **don't work** | She **doesn't work** |\n| Câu hỏi | **Do** you **work**? | **Does** she **work**? |\n\n## Quy tắc thêm -s/-es (he/she/it)\n- Thường: work → work**s**\n- Tận cùng -s, -sh, -ch, -x, -o: watch → watch**es**, go → go**es**\n- Phụ âm + y: study → stud**ies**\n- Đặc biệt: have → **has**\n\n⚠️ Sau *doesn't / does* động từ **không thêm -s**: *She doesn't **like** coffee.*"
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": null,
+                "items": [
+                  {
+                    "en": "My father reads the newspaper every morning.",
+                    "vi": "Bố tôi đọc báo mỗi sáng."
+                  },
+                  {
+                    "en": "I don't usually eat breakfast.",
+                    "vi": "Tôi thường không ăn sáng."
+                  },
+                  {
+                    "en": "What do you do in your free time?",
+                    "vi": "Bạn làm gì lúc rảnh?",
+                    "note": "Câu hỏi rất hay gặp trong Speaking Part 1."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "She ___ English every day.",
+                    "options": [
+                      "study",
+                      "studys",
+                      "studies",
+                      "studying"
+                    ],
+                    "answer": "studies",
+                    "explanation": "Phụ âm + y → bỏ y thêm ies: study → studies.",
+                    "tag": "grammar.present-simple"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "My parents ___ in Hanoi.",
+                    "options": [
+                      "lives",
+                      "live",
+                      "living",
+                      "is live"
+                    ],
+                    "answer": "live",
+                    "explanation": "'My parents' số nhiều → động từ nguyên mẫu.",
+                    "tag": "grammar.subject-verb-agreement"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "He doesn't ___ coffee.",
+                    "options": [
+                      "likes",
+                      "like",
+                      "liking",
+                      "liked"
+                    ],
+                    "answer": "like",
+                    "explanation": "Sau doesn't dùng động từ nguyên mẫu.",
+                    "tag": "grammar.present-simple"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "___ your sister work in a bank?",
+                    "options": [
+                      "Do",
+                      "Does",
+                      "Is",
+                      "Are"
+                    ],
+                    "answer": "Does",
+                    "explanation": "Chủ ngữ 'your sister' số ít → Does.",
+                    "tag": "grammar.present-simple"
+                  },
+                  {
+                    "id": "q5",
+                    "type": "text",
+                    "prompt": "Chia động từ: He ___ (watch) TV after dinner.",
+                    "answer": [
+                      "watches"
+                    ],
+                    "explanation": "watch tận cùng -ch → thêm -es.",
+                    "tag": "grammar.present-simple"
+                  },
+                  {
+                    "id": "q6",
+                    "type": "text",
+                    "prompt": "Chia động từ: My mother ___ (have) two sisters.",
+                    "answer": [
+                      "has"
+                    ],
+                    "explanation": "have → has với he/she/it.",
+                    "tag": "grammar.present-simple"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "f-articles-plurals",
+          "title": "Mạo từ a / an / the và danh từ số nhiều",
+          "summary": "Dùng đúng a/an/the và số nhiều – lỗi ngữ pháp phổ biến nhất trong Writing của người Việt.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "grammar.articles",
+            "grammar.plurals"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## A / An – \"một\" (danh từ đếm được, số ít, nhắc lần đầu)\n- **a** + âm phụ âm: *a book, a university* (/juː/ là âm phụ âm)\n- **an** + âm nguyên âm: *an apple, an hour* (h câm)\n\n## The – \"cái/người đó\" (đã xác định)\n- Đã nhắc trước đó: *I bought **a** car. **The** car is red.*\n- Duy nhất: ***the** sun, **the** Internet*\n\n## Không dùng mạo từ\n- Danh từ số nhiều/không đếm được nói chung: *I like **dogs**. **Water** is important.*\n\n## Danh từ số nhiều\n- Thường: book → book**s**; box → box**es**; city → cit**ies**\n- Bất quy tắc: man → **men**, child → **children**, person → **people**\n- Không đếm được (không có -s): *information, advice, furniture, equipment*\n  ❌ *informations* → ✅ *information*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "She is ___ engineer.",
+                    "options": [
+                      "a",
+                      "an",
+                      "the",
+                      "(không có)"
+                    ],
+                    "answer": "an",
+                    "explanation": "'engineer' bắt đầu bằng âm nguyên âm /e/ → an.",
+                    "tag": "grammar.articles"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "He studies at ___ university in Hanoi.",
+                    "options": [
+                      "a",
+                      "an",
+                      "the",
+                      "(không có)"
+                    ],
+                    "answer": "a",
+                    "explanation": "'university' bắt đầu bằng âm /juː/ (phụ âm) → a.",
+                    "tag": "grammar.articles"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Từ nào ĐÚNG?",
+                    "options": [
+                      "informations",
+                      "advices",
+                      "childrens",
+                      "people"
+                    ],
+                    "answer": "people",
+                    "explanation": "information/advice không đếm được; children đã là số nhiều. 'people' là số nhiều của person.",
+                    "tag": "grammar.plurals"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "I saw a dog in the park. ___ dog was very big.",
+                    "options": [
+                      "A",
+                      "An",
+                      "The",
+                      "(không có)"
+                    ],
+                    "answer": "The",
+                    "explanation": "Con chó đã được nhắc ở câu trước → the.",
+                    "tag": "grammar.articles"
+                  },
+                  {
+                    "id": "q5",
+                    "type": "text",
+                    "prompt": "Viết số nhiều của 'city':",
+                    "answer": [
+                      "cities"
+                    ],
+                    "explanation": "Phụ âm + y → ies.",
+                    "tag": "grammar.plurals"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "f-pronouns",
+          "title": "Đại từ và tính từ sở hữu",
+          "summary": "I/me/my/mine – nói về bản thân và người khác không nhầm lẫn.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "grammar.pronouns"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Chủ ngữ | Tân ngữ | Tính từ sở hữu | Đại từ sở hữu |\n|---|---|---|---|\n| I | me | my | mine |\n| you | you | your | yours |\n| he | him | his | his |\n| she | her | her | hers |\n| it | it | its | — |\n| we | us | our | ours |\n| they | them | their | theirs |\n\n- **Tính từ sở hữu** đứng trước danh từ: ***my** book, **her** name*\n- **Tân ngữ** đứng sau động từ/giới từ: *Call **me**. I live with **them**.*\n\n⚠️ *its* (của nó) ≠ *it's* (= it is)."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "This is my sister. ___ name is Mai.",
+                    "options": [
+                      "She",
+                      "Her",
+                      "Hers",
+                      "His"
+                    ],
+                    "answer": "Her",
+                    "explanation": "Đứng trước danh từ 'name' → tính từ sở hữu 'her'.",
+                    "tag": "grammar.pronouns"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Can you help ___?",
+                    "options": [
+                      "I",
+                      "my",
+                      "me",
+                      "mine"
+                    ],
+                    "answer": "me",
+                    "explanation": "Sau động từ 'help' dùng tân ngữ 'me'.",
+                    "tag": "grammar.pronouns"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "The dog is eating ___ food.",
+                    "options": [
+                      "it's",
+                      "its",
+                      "it",
+                      "their"
+                    ],
+                    "answer": "its",
+                    "explanation": "its = của nó. it's = it is.",
+                    "tag": "grammar.pronouns"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "My parents love ___ jobs.",
+                    "options": [
+                      "they",
+                      "them",
+                      "their",
+                      "theirs"
+                    ],
+                    "answer": "their",
+                    "explanation": "Trước danh từ 'jobs' → their.",
+                    "tag": "grammar.pronouns"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Từ vựng thông dụng",
+      "description": "Những từ bạn cần để nói về bản thân và cuộc sống hằng ngày.",
+      "skill": "Vocabulary",
+      "lessons": [
+        {
+          "slug": "f-vocab-family",
+          "title": "Gia đình và bản thân",
+          "summary": "Từ vựng để giới thiệu bản thân và gia đình – chủ đề mở đầu của Speaking Part 1.",
+          "skill": "Vocabulary",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "vocab.family"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Vocabulary",
+              "body": {
+                "items": [
+                  {
+                    "word": "family",
+                    "phonetic": "/ˈfæməli/",
+                    "pos": "n",
+                    "vi": "gia đình",
+                    "example": "I live with my family."
+                  },
+                  {
+                    "word": "parents",
+                    "phonetic": "/ˈpeərənts/",
+                    "pos": "n",
+                    "vi": "bố mẹ",
+                    "example": "My parents are teachers."
+                  },
+                  {
+                    "word": "sibling",
+                    "phonetic": "/ˈsɪblɪŋ/",
+                    "pos": "n",
+                    "vi": "anh chị em ruột",
+                    "example": "Do you have any siblings?"
+                  },
+                  {
+                    "word": "relative",
+                    "phonetic": "/ˈrelətɪv/",
+                    "pos": "n",
+                    "vi": "họ hàng",
+                    "example": "We visit our relatives at Tet."
+                  },
+                  {
+                    "word": "hometown",
+                    "phonetic": "/ˈhəʊmtaʊn/",
+                    "pos": "n",
+                    "vi": "quê nhà",
+                    "example": "My hometown is Hue."
+                  },
+                  {
+                    "word": "get along with",
+                    "phonetic": "/ɡet əˈlɒŋ wɪð/",
+                    "pos": "phr v",
+                    "vi": "hòa thuộc với",
+                    "example": "I get along with my brother."
+                  },
+                  {
+                    "word": "look after",
+                    "phonetic": "/lʊk ˈɑːftər/",
+                    "pos": "phr v",
+                    "vi": "chăm sóc",
+                    "example": "My grandmother looks after me."
+                  },
+                  {
+                    "word": "close-knit",
+                    "phonetic": "/ˌkləʊs ˈnɪt/",
+                    "pos": "adj",
+                    "vi": "gắn bó",
+                    "example": "We are a close-knit family."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Tip",
+              "body": {
+                "markdown": "Trong Speaking Part 1, thay vì chỉ nói *\"I have 4 people in my family\"*, hãy thêm 1 chi tiết: *\"…and we're quite close-knit, so we often have dinner together.\"*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "\"Anh chị em ruột\" trong tiếng Anh là:",
+                    "options": [
+                      "relative",
+                      "sibling",
+                      "cousin",
+                      "parent"
+                    ],
+                    "answer": "sibling",
+                    "explanation": "sibling = anh chị em ruột; relative = họ hàng nói chung; cousin = anh chị em họ.",
+                    "tag": "vocab.family"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "I ___ well with my sister. We rarely argue.",
+                    "options": [
+                      "get along",
+                      "look after",
+                      "take care",
+                      "grow up"
+                    ],
+                    "answer": "get along",
+                    "explanation": "get along (well) with = hòa thuộc với ai.",
+                    "tag": "vocab.family"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "\"My ___ is Da Nang\" – nơi bạn sinh ra và lớn lên.",
+                    "options": [
+                      "family",
+                      "hometown",
+                      "relative",
+                      "country"
+                    ],
+                    "answer": "hometown",
+                    "explanation": "hometown = quê nhà.",
+                    "tag": "vocab.family"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "f-vocab-routine",
+          "title": "Hoạt động hằng ngày",
+          "summary": "Mô tả một ngày của bạn bằng các cụm động từ tự nhiên.",
+          "skill": "Vocabulary",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "vocab.daily-routine",
+            "vocab.collocations"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Vocabulary",
+              "body": {
+                "items": [
+                  {
+                    "word": "wake up",
+                    "phonetic": "/weɪk ʌp/",
+                    "pos": "phr v",
+                    "vi": "thức dậy",
+                    "example": "I wake up at 6."
+                  },
+                  {
+                    "word": "have breakfast",
+                    "phonetic": "/hæv ˈbrekfəst/",
+                    "pos": "collocation",
+                    "vi": "ăn sáng",
+                    "example": "I usually have breakfast at home."
+                  },
+                  {
+                    "word": "commute",
+                    "phonetic": "/kəˈmjuːt/",
+                    "pos": "v",
+                    "vi": "đi lại (đi làm/đi học)",
+                    "example": "I commute by motorbike."
+                  },
+                  {
+                    "word": "do the housework",
+                    "phonetic": "/duː ðə ˈhaʊswɜːk/",
+                    "pos": "collocation",
+                    "vi": "làm việc nhà",
+                    "example": "We do the housework on Sunday."
+                  },
+                  {
+                    "word": "take a nap",
+                    "phonetic": "/teɪk ə næp/",
+                    "pos": "collocation",
+                    "vi": "ngủ trưa",
+                    "example": "I often take a nap after lunch."
+                  },
+                  {
+                    "word": "go to bed",
+                    "phonetic": "/ɡəʊ tə bed/",
+                    "pos": "phr",
+                    "vi": "đi ngủ",
+                    "example": "I go to bed at 11 p.m."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Tip",
+              "body": {
+                "markdown": "**Collocation** là những từ hay đi cùng nhau. Nói *do the housework* (không phải ~~make the housework~~), *have breakfast* (không phải ~~eat the breakfast~~ trong ngữ cảnh thói quen)."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "I ___ the housework every weekend.",
+                    "options": [
+                      "make",
+                      "do",
+                      "take",
+                      "have"
+                    ],
+                    "answer": "do",
+                    "explanation": "Collocation: do the housework.",
+                    "tag": "vocab.collocations"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "\"Ngủ trưa\" là:",
+                    "options": [
+                      "take a nap",
+                      "go to bed",
+                      "wake up",
+                      "have a sleep"
+                    ],
+                    "answer": "take a nap",
+                    "explanation": "take a nap = chợp mắt, ngủ trưa.",
+                    "tag": "vocab.daily-routine"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "I ___ to work by bus. It takes 30 minutes.",
+                    "options": [
+                      "commute",
+                      "travel around",
+                      "drive",
+                      "walk"
+                    ],
+                    "answer": "commute",
+                    "explanation": "commute = đi lại hằng ngày giữa nhà và nơi làm việc/học.",
+                    "tag": "vocab.daily-routine"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Câu đơn",
+      "description": "Viết câu đúng cấu trúc – nền móng cho Writing.",
+      "skill": "Writing",
+      "lessons": [
+        {
+          "slug": "f-sentence-structure",
+          "title": "Cấu trúc câu S + V + O",
+          "summary": "Biết một câu tiếng Anh cần những thành phần nào để viết câu đúng ngay từ đầu.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "grammar.sentence-structure"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Mỗi câu cần ít nhất: Chủ ngữ (S) + Động từ (V)\n- *She **sleeps**.* (S + V)\n- *I **like** music.* (S + V + O)\n- *My room **is** small.* (S + be + tính từ)\n\n## Trật tự từ cơ bản\n**S + V + O + nơi chốn + thời gian**\n→ *I study English at home every evening.*\n\n## Lỗi hay gặp\n❌ *Every evening I English study.* (sai trật tự)\n❌ *Is very hot today.* (thiếu chủ ngữ) → ✅ ***It** is very hot today.*\n❌ *Because I like it.* (mệnh đề phụ đứng một mình) → ✅ *I study English because I like it.*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Câu nào đúng trật tự?",
+                    "options": [
+                      "I every day coffee drink.",
+                      "I drink coffee every day.",
+                      "Every day drink I coffee.",
+                      "Drink I coffee every day."
+                    ],
+                    "answer": "I drink coffee every day.",
+                    "explanation": "S (I) + V (drink) + O (coffee) + thời gian (every day).",
+                    "tag": "grammar.sentence-structure"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Câu nào thiếu chủ ngữ?",
+                    "options": [
+                      "It is raining.",
+                      "Is raining now.",
+                      "The rain is heavy.",
+                      "It rains a lot here."
+                    ],
+                    "answer": "Is raining now.",
+                    "explanation": "Tiếng Anh cần chủ ngữ giả 'It' khi nói về thời tiết.",
+                    "tag": "grammar.sentence-structure"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "text",
+                    "prompt": "Sắp xếp thành câu: (at / I / work / a bank / in)",
+                    "answer": [
+                      "I work in a bank",
+                      "I work at a bank"
+                    ],
+                    "explanation": "S + V + nơi chốn: I work in/at a bank.",
+                    "tag": "grammar.sentence-structure"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Nghe & đọc câu đơn giản",
+      "description": "Làm quen với tiếng Anh tốc độ chậm, nội dung quen thuộc.",
+      "skill": "Listening",
+      "lessons": [
+        {
+          "slug": "f-listen-intro",
+          "title": "Nghe: Giới thiệu bản thân",
+          "summary": "Nghe một người giới thiệu ngắn và bắt thông tin chính: tên, tuổi, quê, công việc.",
+          "skill": "Listening",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "listening.detail",
+            "listening.numbers"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "Nghe đoạn giới thiệu (bấm **Nghe**). Bạn có thể nghe lại tối đa 3 lần, sau đó trả lời câu hỏi."
+              }
+            },
+            {
+              "kind": "Audio",
+              "body": {
+                "title": "Introducing myself",
+                "script": "Hi, my name is Linh. That's L-I-N-H. I'm twenty-three years old and I come from Hai Phong.\nI work as a nurse in a hospital in Hanoi. I live with two friends in a small flat.\nIn my free time, I like cooking and watching films. I'm learning English because I want to work abroad.",
+                "audioUrl": null,
+                "note": "Âm thanh được đọc bằng giọng máy của trình duyệt (chưa có file ghi âm thật)."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "text",
+                    "prompt": "Linh bao nhiêu tuổi? (viết số)",
+                    "answer": [
+                      "23",
+                      "twenty-three",
+                      "twenty three"
+                    ],
+                    "explanation": "\"I'm twenty-three years old.\"",
+                    "tag": "listening.numbers"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Linh đến từ đâu?",
+                    "options": [
+                      "Hanoi",
+                      "Hai Phong",
+                      "Hue",
+                      "Da Nang"
+                    ],
+                    "answer": "Hai Phong",
+                    "explanation": "\"I come from Hai Phong\" – Hà Nội là nơi cô ấy làm việc (bẫy thông tin).",
+                    "tag": "listening.detail"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Công việc của Linh là gì?",
+                    "options": [
+                      "teacher",
+                      "doctor",
+                      "nurse",
+                      "cook"
+                    ],
+                    "answer": "nurse",
+                    "explanation": "\"I work as a nurse\". Cooking là sở thích, không phải công việc.",
+                    "tag": "listening.detail"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "Vì sao Linh học tiếng Anh?",
+                    "options": [
+                      "Để đi du lịch",
+                      "Để làm việc ở nước ngoài",
+                      "Để xem phim",
+                      "Để thi đại học"
+                    ],
+                    "answer": "Để làm việc ở nước ngoài",
+                    "explanation": "\"…because I want to work abroad.\"",
+                    "tag": "listening.detail"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "f-read-day",
+          "title": "Đọc: Một ngày của Minh",
+          "summary": "Đọc đoạn văn ngắn, tìm thông tin chi tiết.",
+          "skill": "Reading",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "reading.detail"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Passage",
+              "body": {
+                "title": "Minh's day",
+                "markdown": "Minh is a university student in Ho Chi Minh City. He gets up at half past five every morning and goes jogging in the park near his house. After that, he has a quick breakfast and rides his bike to university.\n\nHis classes start at seven and finish at eleven thirty. In the afternoon, Minh works part-time in a coffee shop. He doesn't like the job very much, but it helps him pay his rent.\n\nIn the evening, he studies English for an hour. He wants to get IELTS 6.5 next year because he plans to do a master's degree in Australia."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Minh dậy lúc mấy giờ?",
+                    "options": [
+                      "5:00",
+                      "5:30",
+                      "7:00",
+                      "11:30"
+                    ],
+                    "answer": "5:30",
+                    "explanation": "\"half past five\" = 5 giờ 30.",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Minh đến trường bằng gì?",
+                    "options": [
+                      "Đi bộ",
+                      "Xe máy",
+                      "Xe đạp",
+                      "Xe buýt"
+                    ],
+                    "answer": "Xe đạp",
+                    "explanation": "\"rides his bike\" – bike = xe đạp.",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Vì sao Minh làm thêm ở quán cà phê?",
+                    "options": [
+                      "Vì anh ấy thích công việc",
+                      "Để trả tiền thuê nhà",
+                      "Để luyện tiếng Anh",
+                      "Để gặp bạn bè"
+                    ],
+                    "answer": "Để trả tiền thuê nhà",
+                    "explanation": "\"it helps him pay his rent\" – và đoạn văn nói anh ấy không thích công việc lắm.",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "Mục tiêu của Minh là gì?",
+                    "options": [
+                      "IELTS 6.5 để học thạc sĩ ở Úc",
+                      "IELTS 7.0 để đi làm",
+                      "Tốt nghiệp đại học sớm",
+                      "Mở quán cà phê"
+                    ],
+                    "answer": "IELTS 6.5 để học thạc sĩ ở Úc",
+                    "explanation": "Câu cuối nêu rõ mục tiêu.",
+                    "tag": "reading.detail"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

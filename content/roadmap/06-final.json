@@ -1,0 +1,126 @@
+{
+  "code": "final",
+  "order": 6,
+  "title": "Final Preparation",
+  "subtitle": "Về đích",
+  "description": "Full mock tests, phân tích điểm yếu, ôn kiến thức còn thiếu và chiến lược thi.",
+  "bandLabel": "6.5 – 7.0",
+  "estimatedHours": 100,
+  "goals": [
+    "Làm full mock test định kỳ",
+    "Khắc phục điểm yếu còn lại",
+    "Chiến lược phân bổ thời gian",
+    "Đánh giá mức sẵn sàng cho mục tiêu 7.0"
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "title": "Chiến lược thi",
+      "description": "Chuẩn bị tâm lý và chiến thuật cho ngày thi.",
+      "skill": "Strategy",
+      "lessons": [
+        {
+          "slug": "x-exam-strategy",
+          "title": "Chiến lược tổng thể cho ngày thi",
+          "summary": "Phân bổ thời gian Writing, kiểm tra bài, và xử lý áp lực.",
+          "skill": "Strategy",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "strategy.time-management",
+            "strategy.exam-format"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Writing: làm Task 2 trước?\nTask 2 chiếm **gấp đôi** trọng số Task 1. Nhiều thí sinh làm Task 2 trước (40 phút) để đảm bảo đủ thời gian, sau đó Task 1 (20 phút).\n\n## 5 phút cuối Writing: checklist\n- [ ] Đủ số từ (150 / 250)?\n- [ ] Có Overview (Task 1) / quan điểm rõ ràng (Task 2)?\n- [ ] Chia động từ ngôi 3, số nhiều, mạo từ?\n- [ ] Không lặp một từ quá nhiều lần?\n\n## Listening\nCó ~30 giây đọc trước mỗi phần – dùng để **gạch từ khóa** và đoán loại từ cần điền.\n\n## Speaking\nKhông hiểu câu hỏi? Bạn được phép hỏi lại: *\"Sorry, could you repeat the question, please?\"* (Part 1, 3)."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Vì sao nhiều người làm Writing Task 2 trước?",
+                    "options": [
+                      "Vì Task 2 dễ hơn",
+                      "Vì Task 2 có trọng số cao hơn",
+                      "Vì quy định bắt buộc",
+                      "Vì Task 1 ngắn hơn nên để sau sẽ quên"
+                    ],
+                    "answer": "Vì Task 2 có trọng số cao hơn",
+                    "explanation": "Task 2 đóng góp nhiều điểm hơn Task 1.",
+                    "tag": "strategy.time-management"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Trong Speaking, nếu không hiểu câu hỏi, bạn có thể:",
+                    "options": [
+                      "Im lặng",
+                      "Xin giám khảo nhắc lại câu hỏi",
+                      "Trả lời câu khác",
+                      "Nói bằng tiếng Việt"
+                    ],
+                    "answer": "Xin giám khảo nhắc lại câu hỏi",
+                    "explanation": "Được phép đề nghị nhắc lại – không bị trừ điểm nếu không lạm dụng.",
+                    "tag": "strategy.exam-format"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "x-readiness",
+          "title": "Tự đánh giá mức sẵn sàng cho IELTS 7.0",
+          "summary": "Cách đọc kết quả mock test và quyết định thời điểm đăng ký thi.",
+          "skill": "Strategy",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 10,
+          "tags": [
+            "strategy.exam-format"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Khi nào bạn đã sẵn sàng?\nMột dấu hiệu tốt là **3 bài full mock test gần nhất** đều đạt mục tiêu hoặc chỉ thiếu 0.5 ở một kỹ năng.\n\n| Kỹ năng | Mục tiêu tham khảo cho overall 7.0 |\n|---|---|\n| Listening | ≥ 30/40 câu đúng |\n| Reading (Academic) | ≥ 30/40 câu đúng |\n| Writing | ≥ 6.5 ổn định ở cả 4 tiêu chí |\n| Speaking | ≥ 6.5–7.0 |\n\n## Lưu ý\n- Band ước tính trong ứng dụng là **tham khảo** – điểm thi thật có thể chênh lệch.\n- Theo dõi **xu hướng** qua nhiều lần, đừng dựa vào một bài duy nhất.\n- Mục **Thống kê** cho bạn thấy kỹ năng nào cần thêm thời gian trước ngày thi."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Căn cứ đáng tin cậy nhất để quyết định đăng ký thi là:",
+                    "options": [
+                      "Một bài mock test điểm cao",
+                      "Xu hướng ổn định qua nhiều bài mock test",
+                      "Cảm giác tự tin",
+                      "Số giờ đã học"
+                    ],
+                    "answer": "Xu hướng ổn định qua nhiều bài mock test",
+                    "explanation": "Kết quả ổn định qua nhiều lần làm bài phản ánh trình độ chính xác hơn.",
+                    "tag": "strategy.exam-format"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

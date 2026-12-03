@@ -1,0 +1,108 @@
+{
+ "slug": "reading-e-street-food",
+ "title": "Everyday Topics: Street Food in Hanoi",
+ "description": "Văn bản thông tin ngắn – True/False/Not Given và hoàn thành câu.",
+ "category": "Reading",
+ "level": "Elementary",
+ "difficulty": "Medium",
+ "durationMinutes": 12,
+ "topics": [
+  "everyday-topics",
+  "culture"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Street Food in Hanoi",
+   "instructions": "Đọc bài và trả lời câu hỏi.",
+   "passage": "**Street Food in Hanoi**\n\nHanoi is famous around the world for its street food. Every morning, thousands of people sit on small plastic chairs on the pavement to eat a quick breakfast before work.\n\nThe most popular dish is pho, a noodle soup with beef or chicken. Many visitors are surprised that Hanoians eat hot soup even in summer, when temperatures can reach forty degrees. Another favourite is bun cha – grilled pork served with rice noodles and fresh herbs. It became even more famous after a former US president ate it in a small restaurant in 2016.\n\nStreet food is popular because it is cheap, fast and delicious. A bowl of pho usually costs between thirty and fifty thousand dong. However, some people worry about food hygiene. In recent years, the city has started training street vendors in food safety.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": "Câu sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN)?",
+     "prompt": "People in Hanoi only eat pho in winter.",
+     "answers": [
+      "FALSE"
+     ],
+     "explanation": "Bài viết nói người Hà Nội ăn phở cả mùa hè.",
+     "evidence": "Hanoians eat hot soup even in summer",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 2,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "Bun cha is served with rice noodles.",
+     "answers": [
+      "TRUE"
+     ],
+     "explanation": "\"grilled pork served with rice noodles\".",
+     "evidence": "grilled pork served with rice noodles and fresh herbs",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 3,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "Most street food vendors have a food safety certificate.",
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "explanation": "Bài chỉ nói thành phố bắt đầu đào tạo, không nói đa số đã có chứng chỉ.",
+     "evidence": null,
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 4,
+     "type": "SentenceCompletion",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ lấy từ bài đọc.",
+     "prompt": "Bun cha became more famous after a former US president ate it in ______.",
+     "answers": [
+      "2016"
+     ],
+     "explanation": "\"in a small restaurant in 2016\".",
+     "evidence": "ate it in a small restaurant in 2016",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 5,
+     "type": "SentenceCompletion",
+     "groupInstruction": null,
+     "prompt": "Street food is popular because it is cheap, fast and ______.",
+     "answers": [
+      "delicious"
+     ],
+     "explanation": "\"cheap, fast and delicious\".",
+     "evidence": "Street food is popular because it is cheap, fast and delicious.",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}

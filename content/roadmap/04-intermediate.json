@@ -1,0 +1,555 @@
+{
+  "code": "intermediate",
+  "order": 4,
+  "title": "Intermediate",
+  "subtitle": "Trung cấp",
+  "description": "Phát triển kỹ năng lên khoảng 5.0–6.0: từ vựng học thuật, cấu trúc Writing, Speaking Part 2–3.",
+  "bandLabel": "5.0 – 6.0",
+  "estimatedHours": 140,
+  "goals": [
+    "Từ vựng học thuật theo chủ đề",
+    "Cấu trúc bài Writing rõ ràng",
+    "Nói 2 phút cho Part 2",
+    "Luyện đề theo từng kỹ năng"
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "title": "Từ vựng học thuật",
+      "description": "Từ vựng theo chủ đề IELTS thường gặp.",
+      "skill": "Vocabulary",
+      "lessons": [
+        {
+          "slug": "i-vocab-education",
+          "title": "Từ vựng chủ đề Giáo dục",
+          "summary": "Collocation học thuật về giáo dục dùng được cho cả Writing và Speaking.",
+          "skill": "Vocabulary",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "vocab.education",
+            "vocab.academic",
+            "vocab.collocations"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Vocabulary",
+              "body": {
+                "items": [
+                  {
+                    "word": "compulsory education",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "giáo dục bắt buộc"
+                  },
+                  {
+                    "word": "tuition fees",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "học phí"
+                  },
+                  {
+                    "word": "academic performance",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "kết quả học tập"
+                  },
+                  {
+                    "word": "vocational training",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "đào tạo nghề"
+                  },
+                  {
+                    "word": "critical thinking",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "tư duy phản biện"
+                  },
+                  {
+                    "word": "rote learning",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "học vẹt"
+                  },
+                  {
+                    "word": "acquire knowledge",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "tiếp thu kiến thức"
+                  },
+                  {
+                    "word": "well-rounded",
+                    "phonetic": "",
+                    "pos": "adj",
+                    "vi": "phát triển toàn diện"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": null,
+                "items": [
+                  {
+                    "en": "Many universities have raised tuition fees, which prevents students from poorer families from enrolling.",
+                    "vi": "Nhiều trường đại học tăng học phí, khiến sinh viên từ gia đình khó khăn không thể nhập học."
+                  },
+                  {
+                    "en": "Rote learning may help students pass exams, but it does little to develop critical thinking.",
+                    "vi": "Học vẹt có thể giúp qua kỳ thi nhưng ít giúp phát triển tư duy phản biện."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "\"Đào tạo nghề\" là:",
+                    "options": [
+                      "vocational training",
+                      "compulsory education",
+                      "higher education",
+                      "rote learning"
+                    ],
+                    "answer": "vocational training",
+                    "explanation": "vocational = liên quan đến nghề nghiệp.",
+                    "tag": "vocab.education"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Schools should encourage ___ rather than memorising facts.",
+                    "options": [
+                      "critical thinking",
+                      "tuition fees",
+                      "rote learning",
+                      "academic fees"
+                    ],
+                    "answer": "critical thinking",
+                    "explanation": "Đối lập với 'memorising facts' là tư duy phản biện.",
+                    "tag": "vocab.collocations"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Từ nào đúng collocation? \"to ___ knowledge\"",
+                    "options": [
+                      "acquire",
+                      "make",
+                      "do",
+                      "take"
+                    ],
+                    "answer": "acquire",
+                    "explanation": "acquire knowledge = tiếp thu kiến thức.",
+                    "tag": "vocab.collocations"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "i-vocab-environment",
+          "title": "Từ vựng chủ đề Môi trường",
+          "summary": "Diễn đạt các vấn đề môi trường bằng từ vựng chính xác.",
+          "skill": "Vocabulary",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "vocab.environment",
+            "vocab.academic"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Vocabulary",
+              "body": {
+                "items": [
+                  {
+                    "word": "carbon emissions",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "khí thải carbon"
+                  },
+                  {
+                    "word": "renewable energy",
+                    "phonetic": "",
+                    "pos": "collocation",
+                    "vi": "năng lượng tái tạo"
+                  },
+                  {
+                    "word": "deforestation",
+                    "phonetic": "/diːˌfɒrɪˈsteɪʃn/",
+                    "pos": "n",
+                    "vi": "phá rừng"
+                  },
+                  {
+                    "word": "tackle",
+                    "phonetic": "/ˈtækl/",
+                    "pos": "v",
+                    "vi": "giải quyết (vấn đề)"
+                  },
+                  {
+                    "word": "sustainable",
+                    "phonetic": "/səˈsteɪnəbl/",
+                    "pos": "adj",
+                    "vi": "bền vững"
+                  },
+                  {
+                    "word": "exacerbate",
+                    "phonetic": "/ɪɡˈzæsəbeɪt/",
+                    "pos": "v",
+                    "vi": "làm trầm trọng thêm"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Governments must take action to ___ climate change.",
+                    "options": [
+                      "tackle",
+                      "make",
+                      "exacerbate",
+                      "grow"
+                    ],
+                    "answer": "tackle",
+                    "explanation": "tackle a problem = giải quyết một vấn đề.",
+                    "tag": "vocab.environment"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "\"exacerbate\" gần nghĩa nhất với:",
+                    "options": [
+                      "make worse",
+                      "make better",
+                      "reduce",
+                      "prevent"
+                    ],
+                    "answer": "make worse",
+                    "explanation": "exacerbate = làm tồi tệ hơn.",
+                    "tag": "vocab.academic"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Reading nâng cao",
+      "description": "Các dạng câu hỏi đòi hỏi hiểu ý chính của đoạn.",
+      "skill": "Reading",
+      "lessons": [
+        {
+          "slug": "i-matching-headings",
+          "title": "Reading: Matching headings",
+          "summary": "Chọn tiêu đề phù hợp cho mỗi đoạn dựa trên ý chính.",
+          "skill": "Reading",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 18,
+          "tags": [
+            "reading.matching-headings",
+            "reading.main-idea"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Chiến lược\n1. Đọc danh sách heading trước, gạch chân từ khóa.\n2. Với mỗi đoạn, đọc **câu đầu và câu cuối** – ý chính thường ở đây.\n3. Hỏi: *Đoạn này chủ yếu nói về điều gì?* (không phải một chi tiết nhỏ).\n4. Cẩn thận heading chứa từ xuất hiện trong đoạn nhưng **không phải ý chính** (bẫy từ khóa)."
+              }
+            },
+            {
+              "kind": "Passage",
+              "body": {
+                "title": "Working from home",
+                "markdown": "**A.** Before 2020, only a small proportion of employees worked from home regularly. Most companies believed that staff needed to be in the office to be productive and to communicate effectively.\n\n**B.** Research since then has shown mixed results. Some studies found that remote workers complete more tasks, as they are interrupted less often. Others suggest that creativity suffers when colleagues cannot exchange ideas face to face.\n\n**C.** For employees, the biggest advantage is often the time saved on commuting. In large cities, workers can save up to two hours a day, which many use for exercise or family."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Đoạn A:",
+                    "options": [
+                      "Traditional attitudes towards office work",
+                      "Time saved by not travelling",
+                      "Conflicting evidence about productivity",
+                      "How to work from home effectively"
+                    ],
+                    "answer": "Traditional attitudes towards office work",
+                    "explanation": "Đoạn A mô tả quan niệm trước 2020: cần có mặt ở văn phòng.",
+                    "tag": "reading.matching-headings"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Đoạn B:",
+                    "options": [
+                      "Traditional attitudes towards office work",
+                      "Time saved by not travelling",
+                      "Conflicting evidence about productivity",
+                      "The benefits of exercise"
+                    ],
+                    "answer": "Conflicting evidence about productivity",
+                    "explanation": "'mixed results' – một số nghiên cứu nói tốt hơn, số khác nói kém sáng tạo hơn.",
+                    "tag": "reading.matching-headings"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Đoạn C:",
+                    "options": [
+                      "Traditional attitudes towards office work",
+                      "Time saved by not travelling",
+                      "Conflicting evidence about productivity",
+                      "Family problems of remote workers"
+                    ],
+                    "answer": "Time saved by not travelling",
+                    "explanation": "Ý chính: tiết kiệm thời gian đi lại (commuting = travelling). 'family' chỉ là chi tiết.",
+                    "tag": "reading.matching-headings"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Writing có cấu trúc",
+      "description": "Ngôn ngữ mô tả số liệu và lập luận rõ ràng.",
+      "skill": "Writing",
+      "lessons": [
+        {
+          "slug": "i-task1-trends",
+          "title": "Task 1: Ngôn ngữ mô tả xu hướng",
+          "summary": "Động từ, danh từ, trạng từ mô tả tăng – giảm – dao động.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "writing.task1-trends",
+            "vocab.academic"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Xu hướng | Động từ | Danh từ |\n|---|---|---|\n| Tăng | rise, increase, grow, climb | a rise, an increase, growth |\n| Giảm | fall, decrease, decline, drop | a fall, a decrease, a decline |\n| Ổn định | remain stable, level off | — |\n| Dao động | fluctuate | a fluctuation |\n| Đạt đỉnh | peak at, reach a peak of | a peak |\n\n**Mức độ:** dramatically / sharply / significantly (mạnh) – steadily / gradually (đều) – slightly (nhẹ)\n\n**Hai cấu trúc:**\n- *The number of visitors **rose sharply** from 2 million to 5 million.*\n- *There was **a sharp rise** in the number of visitors.*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Sales ___ significantly from 200 to 450 units.",
+                    "options": [
+                      "rose",
+                      "rise",
+                      "were rise",
+                      "risen"
+                    ],
+                    "answer": "rose",
+                    "explanation": "Quá khứ đơn của rise là rose.",
+                    "tag": "writing.task1-trends"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "There was a ___ decline in unemployment.",
+                    "options": [
+                      "gradual",
+                      "gradually",
+                      "graduate",
+                      "gradualness"
+                    ],
+                    "answer": "gradual",
+                    "explanation": "Trước danh từ (decline) dùng tính từ gradual.",
+                    "tag": "vocab.word-form"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Số liệu: 10% → 12% → 9% → 11%. Từ mô tả phù hợp:",
+                    "options": [
+                      "fluctuated",
+                      "peaked",
+                      "levelled off",
+                      "soared"
+                    ],
+                    "answer": "fluctuated",
+                    "explanation": "Lên xuống liên tục → fluctuate.",
+                    "tag": "writing.task1-trends"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "i-task2-opinion",
+          "title": "Task 2: Bài luận Opinion (Agree/Disagree)",
+          "summary": "Cách nêu quan điểm rõ ràng và giữ nhất quán trong toàn bài.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 18,
+          "tags": [
+            "writing.task2-opinion",
+            "writing.task2-structure"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Dạng đề\n*\"Some people believe that university education should be free for everyone. To what extent do you agree or disagree?\"*\n\n## Hai hướng viết an toàn\n1. **Hoàn toàn đồng ý / phản đối**: 2 thân bài đều ủng hộ quan điểm.\n2. **Đồng ý một phần**: Body 1 – mặt đồng ý, Body 2 – mặt không đồng ý; mở bài và kết bài phải nói rõ \"partly agree\".\n\n## Thesis statement mẫu\n- *I completely agree that university education should be free, as it promotes equal opportunities and benefits society as a whole.*\n- *While free tuition would help poorer students, I believe it would place too great a burden on taxpayers.*\n\n⚠️ Lỗi phổ biến: mở bài nói *agree* nhưng kết bài lại *disagree* → mất điểm Task Response."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Thesis statement nào rõ ràng nhất?",
+                    "options": [
+                      "There are many opinions about this topic.",
+                      "I strongly agree that public transport should be free because it reduces traffic and pollution.",
+                      "This essay will talk about transport.",
+                      "Some people agree and some people disagree."
+                    ],
+                    "answer": "I strongly agree that public transport should be free because it reduces traffic and pollution.",
+                    "explanation": "Nêu rõ quan điểm và lý do chính.",
+                    "tag": "writing.task2-opinion"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Nếu mở bài viết \"I partly agree\", thân bài nên:",
+                    "options": [
+                      "Chỉ viết mặt đồng ý",
+                      "Trình bày cả mặt đồng ý và không đồng ý",
+                      "Chỉ viết mặt không đồng ý",
+                      "Không cần nhất quán"
+                    ],
+                    "answer": "Trình bày cả mặt đồng ý và không đồng ý",
+                    "explanation": "Đồng ý một phần → thể hiện cả hai mặt.",
+                    "tag": "writing.task2-opinion"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Speaking Part 2 & 3",
+      "description": "Nói liên tục 2 phút và thảo luận sâu.",
+      "skill": "Speaking",
+      "lessons": [
+        {
+          "slug": "i-speaking-part2",
+          "title": "Speaking Part 2: Chuẩn bị cue card trong 1 phút",
+          "summary": "Cách ghi chú nhanh và nói đủ 2 phút.",
+          "skill": "Speaking",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "speaking.part2",
+            "speaking.fluency"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Part 2 diễn ra thế nào?\nBạn nhận **cue card**, có **1 phút chuẩn bị**, sau đó nói **1–2 phút** không bị ngắt.\n\n## Ghi chú trong 1 phút\n- Không viết câu. Viết **từ khóa** cho mỗi gạch đầu dòng.\n- Dùng khung **5W1H**: Who, What, When, Where, Why, How.\n\n## Kéo dài thời gian nói tự nhiên\n- Kể theo **trình tự thời gian**: *At first… Then… In the end…*\n- Thêm **cảm xúc**: *I remember feeling really nervous because…*\n- Dành điểm nhấn cho câu **\"explain why…\"** ở cuối cue card."
+              }
+            },
+            {
+              "kind": "Tip",
+              "body": {
+                "markdown": "Luyện thử với **IELTS Speaking Simulator** (Part 2) trong mục Speaking – có đồng hồ đếm chuẩn bị và thời gian nói."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Thời gian chuẩn bị trong Part 2 là:",
+                    "options": [
+                      "30 giây",
+                      "1 phút",
+                      "2 phút",
+                      "Không có"
+                    ],
+                    "answer": "1 phút",
+                    "explanation": "Bạn có 1 phút chuẩn bị và ghi chú.",
+                    "tag": "speaking.part2"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Nên ghi chú thế nào trong 1 phút?",
+                    "options": [
+                      "Viết đầy đủ câu",
+                      "Ghi từ khóa cho từng ý",
+                      "Không ghi gì",
+                      "Viết bằng tiếng Việt cả đoạn"
+                    ],
+                    "answer": "Ghi từ khóa cho từng ý",
+                    "explanation": "Từ khóa giúp nhớ ý mà vẫn nói tự nhiên.",
+                    "tag": "speaking.part2"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "listening-ielts-s1-library",
+ "title": "IELTS Section 1: Library membership",
+ "description": "Dạng Form completion – hội thoại xã hội giữa hai người.",
+ "category": "Listening",
+ "level": "IELTS",
+ "difficulty": "Medium",
+ "durationMinutes": 10,
+ "topics": [
+  "section-1"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Section 1 – Library membership",
+   "instructions": "Hoàn thành biểu mẫu bên dưới.",
+   "passage": "**CITY LIBRARY – NEW MEMBER FORM**\n\n| | |\n|---|---|\n| Name | Sarah **(1)** ______ |\n| Address | **(2)** ______ Street, Northfield |\n| Postcode | **(3)** ______ |\n| Membership type | **(4)** ______ |\n| Preferred contact | **(5)** ______ |\n| Interested in | Book club on **(6)** ______ evenings |",
+   "transcript": "Librarian: Good morning. Are you here to join the library?\nWoman: Yes, I've just moved to the area.\nLibrarian: Welcome. Can I have your full name?\nWoman: Sarah Whitfield. That's W-H-I-T-F-I-E-L-D.\nLibrarian: Thank you. And your address?\nWoman: Twenty-three Maple Street. Maple, like the tree. In Northfield.\nLibrarian: And the postcode?\nWoman: N F 7, 4 R T.\nLibrarian: Lovely. Now, we have standard membership, which is free, or premium, which is twelve pounds a year and lets you borrow DVDs and use the study rooms.\nWoman: I'll just take the standard one for now. I mainly want books.\nLibrarian: How would you like us to contact you – by phone or email?\nWoman: Email is best. I'm not always able to answer the phone at work.\nLibrarian: Fine. We also run a book club. It used to meet on Tuesdays, but it's now on Wednesday evenings.\nWoman: That sounds great. Please put me down as interested.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "FormCompletion",
+     "groupInstruction": "Viết MỘT TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "Name: Sarah ______",
+     "answers": [
+      "Whitfield"
+     ],
+     "explanation": "Họ được đánh vần W-H-I-T-F-I-E-L-D – kiểm tra chính tả cẩn thận.",
+     "evidence": "Sarah Whitfield. That's W-H-I-T-F-I-E-L-D.",
+     "tags": [
+      "listening.form-completion",
+      "pron.alphabet"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 2,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Address: ______ Street",
+     "answers": [
+      "23 Maple",
+      "Twenty-three Maple"
+     ],
+     "explanation": "\"Twenty-three Maple Street\" – cần cả số nhà và tên đường (hai từ/số).",
+     "evidence": "Twenty-three Maple Street.",
+     "tags": [
+      "listening.form-completion",
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 3,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Postcode",
+     "answers": [
+      "NF7 4RT",
+      "NF74RT"
+     ],
+     "explanation": "Mã bưu chính đọc từng ký tự: N F 7, 4 R T.",
+     "evidence": "N F 7, 4 R T.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 4,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Membership type",
+     "answers": [
+      "standard"
+     ],
+     "explanation": "Thư viện giới thiệu cả hai loại, nhưng người phụ nữ chọn standard – premium là bẫy.",
+     "evidence": "I'll just take the standard one for now.",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 5,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Preferred contact",
+     "answers": [
+      "email"
+     ],
+     "explanation": "\"Email is best\".",
+     "evidence": "Email is best.",
+     "tags": [
+      "listening.form-completion"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 6,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Book club on ______ evenings",
+     "answers": [
+      "Wednesday",
+      "Wednesdays"
+     ],
+     "explanation": "Câu lạc bộ từng họp thứ Ba nhưng nay là thứ Tư – thông tin cũ là bẫy.",
+     "evidence": "it's now on Wednesday evenings",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}

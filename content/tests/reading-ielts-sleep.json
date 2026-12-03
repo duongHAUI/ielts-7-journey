@@ -1,0 +1,330 @@
+{
+ "slug": "reading-ielts-sleep",
+ "title": "IELTS Academic: The Secret Life of Sleep",
+ "description": "Science – Matching headings, TFNG, summary completion.",
+ "category": "Reading",
+ "level": "IELTS",
+ "difficulty": "Hard",
+ "durationMinutes": 20,
+ "topics": [
+  "science",
+  "health"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Passage – The Secret Life of Sleep",
+   "instructions": "Đọc bài và trả lời các câu hỏi 1–10.",
+   "passage": "**The Secret Life of Sleep**\n\n**A** For centuries, sleep was considered a passive state in which the brain simply switched off. It was only in the 1950s, when researchers began recording electrical activity in the brains of sleeping volunteers, that scientists discovered sleep is highly active. They identified a stage called rapid eye movement (REM) sleep, during which the brain is almost as active as when awake.\n\n**B** We now know that sleep consists of several cycles, each lasting roughly ninety minutes. Early in the night, deep sleep dominates, while REM periods become longer towards the morning. Deep sleep appears to be essential for physical recovery: it is when growth hormone is released and damaged tissue is repaired.\n\n**C** Sleep also plays a crucial role in memory. In one well-known experiment, participants learned a list of word pairs in the evening. Those who were allowed a full night's sleep recalled significantly more pairs the following day than those who were kept awake. Researchers believe that during sleep the brain replays recent experiences, transferring them from short-term to long-term storage.\n\n**D** Despite this evidence, sleep is often sacrificed in modern societies. Surveys suggest that around a third of adults regularly sleep less than the recommended seven hours. The causes include long working hours, shift work and, increasingly, the use of electronic devices late at night. The blue light emitted by screens is thought to delay the release of melatonin, the hormone that signals to the body that it is time to sleep.\n\n**E** The consequences of chronic sleep loss extend beyond tiredness. Studies have linked insufficient sleep to obesity, heart disease and weakened immunity. Some economists have even estimated the cost of lost productivity due to poor sleep, although such figures are difficult to calculate precisely.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MatchingHeadings",
+     "groupInstruction": "Chọn tiêu đề đúng (i–vii) cho mỗi đoạn. Có tiêu đề không được dùng.",
+     "prompt": "Paragraph A",
+     "answers": [
+      "iii"
+     ],
+     "explanation": "Đoạn A kể việc khoa học thay đổi quan niệm: từ 'tắt hẳn' sang 'hoạt động mạnh'.",
+     "evidence": "scientists discovered sleep is highly active",
+     "tags": [
+      "reading.matching-headings"
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "The hidden costs of not sleeping enough"
+      },
+      {
+       "key": "ii",
+       "text": "How sleep helps us remember"
+      },
+      {
+       "key": "iii",
+       "text": "A change in scientific understanding"
+      },
+      {
+       "key": "iv",
+       "text": "Why people sleep less today"
+      },
+      {
+       "key": "v",
+       "text": "The structure of a night's sleep"
+      },
+      {
+       "key": "vi",
+       "text": "Dreams and their meaning"
+      },
+      {
+       "key": "vii",
+       "text": "Treatments for sleep disorders"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MatchingHeadings",
+     "groupInstruction": null,
+     "prompt": "Paragraph B",
+     "answers": [
+      "v"
+     ],
+     "explanation": "Đoạn B mô tả các chu kỳ 90 phút và giai đoạn ngủ sâu/REM – cấu trúc giấc ngủ.",
+     "evidence": "sleep consists of several cycles, each lasting roughly ninety minutes",
+     "tags": [
+      "reading.matching-headings"
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "The hidden costs of not sleeping enough"
+      },
+      {
+       "key": "ii",
+       "text": "How sleep helps us remember"
+      },
+      {
+       "key": "iii",
+       "text": "A change in scientific understanding"
+      },
+      {
+       "key": "iv",
+       "text": "Why people sleep less today"
+      },
+      {
+       "key": "v",
+       "text": "The structure of a night's sleep"
+      },
+      {
+       "key": "vi",
+       "text": "Dreams and their meaning"
+      },
+      {
+       "key": "vii",
+       "text": "Treatments for sleep disorders"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MatchingHeadings",
+     "groupInstruction": null,
+     "prompt": "Paragraph C",
+     "answers": [
+      "ii"
+     ],
+     "explanation": "Đoạn C nói về vai trò của giấc ngủ với trí nhớ.",
+     "evidence": "Sleep also plays a crucial role in memory.",
+     "tags": [
+      "reading.matching-headings"
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "The hidden costs of not sleeping enough"
+      },
+      {
+       "key": "ii",
+       "text": "How sleep helps us remember"
+      },
+      {
+       "key": "iii",
+       "text": "A change in scientific understanding"
+      },
+      {
+       "key": "iv",
+       "text": "Why people sleep less today"
+      },
+      {
+       "key": "v",
+       "text": "The structure of a night's sleep"
+      },
+      {
+       "key": "vi",
+       "text": "Dreams and their meaning"
+      },
+      {
+       "key": "vii",
+       "text": "Treatments for sleep disorders"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MatchingHeadings",
+     "groupInstruction": null,
+     "prompt": "Paragraph D",
+     "answers": [
+      "iv"
+     ],
+     "explanation": "Đoạn D nêu nguyên nhân khiến con người ngủ ít hơn (làm việc nhiều, thiết bị điện tử). 'Dreams' (vi) không được nhắc – bẫy.",
+     "evidence": "The causes include long working hours, shift work",
+     "tags": [
+      "reading.matching-headings"
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "The hidden costs of not sleeping enough"
+      },
+      {
+       "key": "ii",
+       "text": "How sleep helps us remember"
+      },
+      {
+       "key": "iii",
+       "text": "A change in scientific understanding"
+      },
+      {
+       "key": "iv",
+       "text": "Why people sleep less today"
+      },
+      {
+       "key": "v",
+       "text": "The structure of a night's sleep"
+      },
+      {
+       "key": "vi",
+       "text": "Dreams and their meaning"
+      },
+      {
+       "key": "vii",
+       "text": "Treatments for sleep disorders"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "MatchingHeadings",
+     "groupInstruction": null,
+     "prompt": "Paragraph E",
+     "answers": [
+      "i"
+     ],
+     "explanation": "Đoạn E nêu hậu quả về sức khỏe và chi phí năng suất.",
+     "evidence": "The consequences of chronic sleep loss extend beyond tiredness.",
+     "tags": [
+      "reading.matching-headings"
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "The hidden costs of not sleeping enough"
+      },
+      {
+       "key": "ii",
+       "text": "How sleep helps us remember"
+      },
+      {
+       "key": "iii",
+       "text": "A change in scientific understanding"
+      },
+      {
+       "key": "iv",
+       "text": "Why people sleep less today"
+      },
+      {
+       "key": "v",
+       "text": "The structure of a night's sleep"
+      },
+      {
+       "key": "vi",
+       "text": "Dreams and their meaning"
+      },
+      {
+       "key": "vii",
+       "text": "Treatments for sleep disorders"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": "Câu sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN)?",
+     "prompt": "REM sleep was discovered in the 1950s.",
+     "answers": [
+      "TRUE"
+     ],
+     "explanation": "Từ thập niên 1950 các nhà nghiên cứu ghi hoạt động não và xác định giai đoạn REM.",
+     "evidence": "It was only in the 1950s, when researchers began recording electrical activity",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 7,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "REM periods are longest at the beginning of the night.",
+     "answers": [
+      "FALSE"
+     ],
+     "explanation": "REM dài hơn về phía buổi sáng; đầu đêm chủ yếu là ngủ sâu.",
+     "evidence": "REM periods become longer towards the morning",
+     "tags": [
+      "reading.tfng"
+     ],
+     "options": []
+    },
+    {
+     "number": 8,
+     "type": "TrueFalseNotGiven",
+     "groupInstruction": null,
+     "prompt": "Most people who work night shifts develop heart disease.",
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "explanation": "Bài nhắc shift work là nguyên nhân ngủ ít và thiếu ngủ liên quan bệnh tim, nhưng không nói đa số người làm ca đêm mắc bệnh tim.",
+     "evidence": null,
+     "tags": [
+      "reading.tfng",
+      "reading.inference"
+     ],
+     "options": []
+    },
+    {
+     "number": 9,
+     "type": "SummaryCompletion",
+     "groupInstruction": "Hoàn thành tóm tắt. Viết MỘT TỪ lấy từ bài đọc.",
+     "prompt": "Screens emit blue light, which may delay the release of a hormone called ______.",
+     "answers": [
+      "melatonin"
+     ],
+     "explanation": "\"delay the release of melatonin\".",
+     "evidence": "delay the release of melatonin",
+     "tags": [
+      "reading.detail",
+      "reading.paraphrase"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 10,
+     "type": "SummaryCompletion",
+     "groupInstruction": null,
+     "prompt": "Lack of sleep has been linked to obesity, heart disease and weaker ______.",
+     "answers": [
+      "immunity"
+     ],
+     "explanation": "\"weakened immunity\".",
+     "evidence": "obesity, heart disease and weakened immunity",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}

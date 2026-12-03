@@ -1,0 +1,163 @@
+{
+ "slug": "listening-e-work-study",
+ "title": "Work and Study: Choosing a course",
+ "description": "Hội thoại giữa sinh viên và nhân viên tư vấn về khóa học buổi tối.",
+ "category": "Listening",
+ "level": "Elementary",
+ "difficulty": "Medium",
+ "durationMinutes": 10,
+ "topics": [
+  "work-study"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Evening course enquiry",
+   "instructions": "Nghe và trả lời câu hỏi.",
+   "passage": null,
+   "transcript": "Adviser: So, you work during the day and want to study in the evening?\nStudent: Yes. I work in a hotel, and I'd like to improve my computer skills.\nAdviser: We have two courses. Basic Computing is on Monday evenings, and Web Design is on Thursday evenings.\nStudent: I already know the basics, so Web Design sounds better.\nAdviser: It lasts ten weeks and costs one hundred and twenty pounds. Students who work in tourism get a fifteen percent discount.\nStudent: Oh, I work in a hotel, so that's me!\nAdviser: Exactly. You'll also need your own laptop.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Where does the student work?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"I work in a hotel\".",
+     "evidence": "I work in a hotel",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "in a school"
+      },
+      {
+       "key": "B",
+       "text": "in a hotel"
+      },
+      {
+       "key": "C",
+       "text": "in a shop"
+      },
+      {
+       "key": "D",
+       "text": "in a hospital"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Which course does the student choose?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Đã biết kiến thức cơ bản nên chọn Web Design.",
+     "evidence": "so Web Design sounds better",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Basic Computing"
+      },
+      {
+       "key": "B",
+       "text": "Web Design"
+      },
+      {
+       "key": "C",
+       "text": "Both courses"
+      },
+      {
+       "key": "D",
+       "text": "Neither"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "When is the chosen course?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"Web Design is on Thursday evenings\".",
+     "evidence": "Web Design is on Thursday evenings",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Monday evenings"
+      },
+      {
+       "key": "B",
+       "text": "Thursday evenings"
+      },
+      {
+       "key": "C",
+       "text": "Saturday mornings"
+      },
+      {
+       "key": "D",
+       "text": "every evening"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "ShortAnswer",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "How long does the course last?",
+     "answers": [
+      "10 weeks",
+      "ten weeks"
+     ],
+     "explanation": "\"It lasts ten weeks\".",
+     "evidence": "It lasts ten weeks",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 5,
+     "type": "ShortAnswer",
+     "groupInstruction": null,
+     "prompt": "What discount does the student get? (percent)",
+     "answers": [
+      "15",
+      "15%",
+      "fifteen",
+      "fifteen percent",
+      "15 percent"
+     ],
+     "explanation": "Người làm ngành du lịch được giảm 15%.",
+     "evidence": "get a fifteen percent discount",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    }
+   ]
+  }
+ ]
+}

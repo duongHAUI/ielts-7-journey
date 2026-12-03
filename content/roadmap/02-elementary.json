@@ -1,0 +1,1081 @@
+{
+  "code": "elementary",
+  "order": 2,
+  "title": "Elementary",
+  "subtitle": "Cơ bản",
+  "description": "Mở rộng từ vựng, các thì cơ bản, nghe hội thoại thường ngày và viết đoạn văn ngắn.",
+  "bandLabel": "3.0 – 4.0",
+  "estimatedHours": 80,
+  "goals": [
+    "Dùng đúng các thì cơ bản",
+    "Hiểu hội thoại thường ngày",
+    "Đọc đoạn văn ngắn",
+    "Nói về bản thân và chủ đề quen thuộc"
+  ],
+  "modules": [
+    {
+      "order": 1,
+      "title": "Các thì cơ bản",
+      "description": "Nói về quá khứ, hiện tại và tương lai một cách chính xác.",
+      "skill": "Grammar",
+      "lessons": [
+        {
+          "slug": "e-past-simple",
+          "title": "Thì quá khứ đơn",
+          "summary": "Kể lại sự việc đã xảy ra – cần cho Speaking Part 2 và mọi câu chuyện.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "grammar.past-simple",
+            "pron.ending-sounds"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Khi nào dùng?\nHành động **đã xảy ra và kết thúc** trong quá khứ, thường có mốc thời gian: *yesterday, last week, in 2020, two years ago*.\n\n## Cấu trúc\n| | Ví dụ |\n|---|---|\n| Khẳng định | I **visited** my grandparents last weekend. |\n| Phủ định | I **didn't visit** them last month. |\n| Câu hỏi | **Did** you **visit** them? |\n\n⚠️ Sau **didn't / did** dùng động từ **nguyên mẫu**: ❌ *I didn't went* → ✅ *I didn't **go***\n\n## Động từ có quy tắc: thêm -ed\nwork → work**ed**, study → stud**ied**, stop → stop**ped**\n\n**Cách đọc -ed:** /t/ sau âm vô thanh (worked), /d/ sau âm hữu thanh (played), /ɪd/ sau t, d (wanted, needed).\n\n## Động từ bất quy tắc thường gặp\ngo → **went**, have → **had**, see → **saw**, buy → **bought**, eat → **ate**, take → **took**, make → **made**, get → **got**, come → **came**, be → **was/were**"
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": null,
+                "items": [
+                  {
+                    "en": "I moved to Hanoi three years ago.",
+                    "vi": "Tôi chuyển đến Hà Nội 3 năm trước."
+                  },
+                  {
+                    "en": "We didn't have a car when I was a child.",
+                    "vi": "Hồi tôi còn nhỏ, nhà tôi không có ô tô."
+                  },
+                  {
+                    "en": "Where did you go last summer?",
+                    "vi": "Hè năm ngoái bạn đi đâu?"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Last year I ___ to Da Lat with my family.",
+                    "options": [
+                      "go",
+                      "goes",
+                      "went",
+                      "gone"
+                    ],
+                    "answer": "went",
+                    "explanation": "go → went (bất quy tắc). 'Last year' là mốc quá khứ.",
+                    "tag": "grammar.past-simple"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "She didn't ___ breakfast this morning.",
+                    "options": [
+                      "had",
+                      "has",
+                      "have",
+                      "having"
+                    ],
+                    "answer": "have",
+                    "explanation": "Sau didn't dùng nguyên mẫu.",
+                    "tag": "grammar.past-simple"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "___ you watch the football match yesterday?",
+                    "options": [
+                      "Do",
+                      "Did",
+                      "Were",
+                      "Are"
+                    ],
+                    "answer": "Did",
+                    "explanation": "Câu hỏi quá khứ đơn với động từ thường: Did + S + V nguyên mẫu.",
+                    "tag": "grammar.past-simple"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "text",
+                    "prompt": "Chia động từ: They ___ (study) all night for the exam.",
+                    "answer": [
+                      "studied"
+                    ],
+                    "explanation": "Phụ âm + y → ied.",
+                    "tag": "grammar.past-simple"
+                  },
+                  {
+                    "id": "q5",
+                    "type": "text",
+                    "prompt": "Chia động từ: I ___ (buy) a new phone last week.",
+                    "answer": [
+                      "bought"
+                    ],
+                    "explanation": "buy → bought (bất quy tắc).",
+                    "tag": "grammar.past-simple"
+                  },
+                  {
+                    "id": "q6",
+                    "type": "choice",
+                    "prompt": "Đuôi -ed trong 'wanted' được đọc là:",
+                    "options": [
+                      "/t/",
+                      "/d/",
+                      "/ɪd/",
+                      "không đọc"
+                    ],
+                    "answer": "/ɪd/",
+                    "explanation": "Sau âm /t/ hoặc /d/, -ed đọc là /ɪd/.",
+                    "tag": "pron.ending-sounds"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-present-continuous",
+          "title": "Thì hiện tại tiếp diễn",
+          "summary": "Nói về việc đang diễn ra và kế hoạch sắp tới.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "grammar.present-continuous"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Cấu trúc: S + am/is/are + V-ing\n- Đang xảy ra lúc nói: *I **am studying** now.*\n- Tạm thời: *She **is living** with her aunt this month.*\n- Kế hoạch đã sắp xếp: *We **are meeting** our teacher tomorrow.*\n\n## Hiện tại đơn vs. Hiện tại tiếp diễn\n- *I **work** in a bank.* (công việc lâu dài)\n- *I **am working** from home this week.* (tạm thời)\n\n⚠️ Động từ chỉ trạng thái thường **không** dùng -ing: *know, like, want, need, believe* → ❌ *I am knowing* → ✅ *I know*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Look! It ___.",
+                    "options": [
+                      "rains",
+                      "is raining",
+                      "rained",
+                      "rain"
+                    ],
+                    "answer": "is raining",
+                    "explanation": "'Look!' cho thấy việc đang xảy ra → hiện tại tiếp diễn.",
+                    "tag": "grammar.present-continuous"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "I ___ the answer.",
+                    "options": [
+                      "am knowing",
+                      "know",
+                      "knowing",
+                      "am know"
+                    ],
+                    "answer": "know",
+                    "explanation": "know là động từ trạng thái → không dùng -ing.",
+                    "tag": "grammar.present-continuous"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "She usually ___ to work, but today she ___ the bus.",
+                    "options": [
+                      "walks / is taking",
+                      "is walking / takes",
+                      "walks / takes",
+                      "is walking / is taking"
+                    ],
+                    "answer": "walks / is taking",
+                    "explanation": "usually → thói quen (hiện tại đơn); today → tạm thời (tiếp diễn).",
+                    "tag": "grammar.present-continuous"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-future",
+          "title": "Tương lai: will và be going to",
+          "summary": "Nói về dự định, dự đoán và quyết định.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "grammar.future"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| | Dùng khi | Ví dụ |\n|---|---|---|\n| **will + V** | Quyết định ngay lúc nói, dự đoán, lời hứa | *I'm thirsty. I **will get** some water.* |\n| **be going to + V** | Dự định đã có từ trước, dự đoán có căn cứ | *I'**m going to take** IELTS in June.* |\n\nTrong IELTS Speaking, khi được hỏi về kế hoạch, dùng **be going to** hoặc **plan to / hope to** nghe tự nhiên hơn:\n*I'm planning to study abroad after I graduate.*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "I've already bought the tickets. We ___ visit Hue next month.",
+                    "options": [
+                      "will",
+                      "are going to",
+                      "go",
+                      "went"
+                    ],
+                    "answer": "are going to",
+                    "explanation": "Dự định đã chuẩn bị trước (đã mua vé) → be going to.",
+                    "tag": "grammar.future"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "The phone is ringing. — OK, I ___ answer it.",
+                    "options": [
+                      "am going to",
+                      "will",
+                      "answer",
+                      "answered"
+                    ],
+                    "answer": "will",
+                    "explanation": "Quyết định ngay lúc nói → will.",
+                    "tag": "grammar.future"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Look at those dark clouds! It ___ rain.",
+                    "options": [
+                      "is going to",
+                      "will to",
+                      "is",
+                      "rains"
+                    ],
+                    "answer": "is going to",
+                    "explanation": "Dự đoán dựa trên dấu hiệu hiện tại → be going to.",
+                    "tag": "grammar.future"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-comparatives",
+          "title": "So sánh hơn và so sánh nhất",
+          "summary": "So sánh người, vật, nơi chốn – rất cần cho Writing Task 1.",
+          "skill": "Grammar",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "grammar.comparatives"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Tính từ | So sánh hơn | So sánh nhất |\n|---|---|---|\n| Ngắn (1 âm tiết): cheap | cheap**er** than | the cheap**est** |\n| Tận cùng -y: busy | bus**ier** than | the bus**iest** |\n| Dài: expensive | **more** expensive than | **the most** expensive |\n| Bất quy tắc: good / bad | **better / worse** | **the best / the worst** |\n\n❌ *more cheaper* → ✅ *cheaper* (không dùng 'more' với tính từ ngắn đã thêm -er)\n\nTrong Writing Task 1: *The number of tourists in 2020 was **significantly lower than** in 2019.*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Hanoi is ___ than Hai Phong.",
+                    "options": [
+                      "big",
+                      "bigger",
+                      "more big",
+                      "biggest"
+                    ],
+                    "answer": "bigger",
+                    "explanation": "big → bigger (gấp đôi phụ âm cuối).",
+                    "tag": "grammar.comparatives"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "This is ___ restaurant in town.",
+                    "options": [
+                      "the most expensive",
+                      "more expensive",
+                      "the expensivest",
+                      "most expensive than"
+                    ],
+                    "answer": "the most expensive",
+                    "explanation": "Tính từ dài + so sánh nhất: the most + adj.",
+                    "tag": "grammar.comparatives"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "My English is ___ now than last year.",
+                    "options": [
+                      "gooder",
+                      "better",
+                      "more good",
+                      "best"
+                    ],
+                    "answer": "better",
+                    "explanation": "good → better → the best.",
+                    "tag": "grammar.comparatives"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Nghe hội thoại thường ngày",
+      "description": "Hiểu hội thoại tốc độ vừa về mua sắm, hỏi đường.",
+      "skill": "Listening",
+      "lessons": [
+        {
+          "slug": "e-listen-shopping",
+          "title": "Nghe: Mua sắm tại cửa hàng",
+          "summary": "Nghe giá tiền, kích cỡ, màu sắc – dạng thông tin hay xuất hiện trong IELTS Listening Part 1.",
+          "skill": "Listening",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "listening.numbers",
+            "listening.distractors",
+            "vocab.shopping"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "Nghe đoạn hội thoại giữa khách hàng và nhân viên bán hàng. Chú ý: người nói có thể **thay đổi ý** – đáp án là thông tin cuối cùng."
+              }
+            },
+            {
+              "kind": "Audio",
+              "body": {
+                "title": "At a clothes shop",
+                "script": "Assistant: Good morning. Can I help you?\nCustomer: Yes, I'm looking for a jacket. Something warm for winter.\nAssistant: This one is very popular. It's forty-five pounds.\nCustomer: Hmm, it's a bit expensive. Do you have anything cheaper?\nAssistant: This grey one is thirty-two pounds.\nCustomer: That's better. Do you have it in medium?\nAssistant: Let me check... Sorry, we only have small and large in grey. But we have medium in dark blue.\nCustomer: OK, I'll take the dark blue one in medium, then.\nAssistant: Great. Would you like to pay by card or cash?\nCustomer: By card, please.",
+                "audioUrl": null,
+                "note": "Âm thanh được đọc bằng giọng máy của trình duyệt."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "text",
+                    "prompt": "Chiếc áo khách mua giá bao nhiêu bảng? (viết số)",
+                    "answer": [
+                      "32",
+                      "thirty-two",
+                      "thirty two"
+                    ],
+                    "explanation": "Chiếc 45 bảng bị chê đắt; áo xám giá 32 bảng. Áo xanh đậm cùng mẫu với áo xám nên vẫn 32 bảng.",
+                    "tag": "listening.numbers"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Khách mua áo màu gì?",
+                    "options": [
+                      "grey",
+                      "dark blue",
+                      "black",
+                      "light blue"
+                    ],
+                    "answer": "dark blue",
+                    "explanation": "Ban đầu chọn màu xám nhưng không có cỡ M → đổi sang xanh đậm (bẫy thông tin thay đổi).",
+                    "tag": "listening.distractors"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Khách mua cỡ nào?",
+                    "options": [
+                      "small",
+                      "medium",
+                      "large",
+                      "extra large"
+                    ],
+                    "answer": "medium",
+                    "explanation": "\"I'll take the dark blue one in medium\".",
+                    "tag": "listening.detail"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "Khách thanh toán bằng gì?",
+                    "options": [
+                      "cash",
+                      "card",
+                      "phone",
+                      "voucher"
+                    ],
+                    "answer": "card",
+                    "explanation": "\"By card, please.\"",
+                    "tag": "listening.detail"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-listen-directions",
+          "title": "Nghe: Hỏi đường",
+          "summary": "Hiểu chỉ dẫn đường đi – nền tảng cho dạng Map labelling.",
+          "skill": "Listening",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "listening.detail",
+            "grammar.prepositions",
+            "vocab.places"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Vocabulary",
+              "body": {
+                "items": [
+                  {
+                    "word": "go straight",
+                    "phonetic": "",
+                    "pos": "phr",
+                    "vi": "đi thẳng"
+                  },
+                  {
+                    "word": "turn left / right",
+                    "phonetic": "",
+                    "pos": "phr",
+                    "vi": "rẽ trái / phải"
+                  },
+                  {
+                    "word": "opposite",
+                    "phonetic": "/ˈɒpəzɪt/",
+                    "pos": "prep",
+                    "vi": "đối diện"
+                  },
+                  {
+                    "word": "next to",
+                    "phonetic": "",
+                    "pos": "prep",
+                    "vi": "bên cạnh"
+                  },
+                  {
+                    "word": "between",
+                    "phonetic": "/bɪˈtwiːn/",
+                    "pos": "prep",
+                    "vi": "ở giữa"
+                  },
+                  {
+                    "word": "at the end of",
+                    "phonetic": "",
+                    "pos": "prep",
+                    "vi": "ở cuối"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Audio",
+              "body": {
+                "title": "Asking for directions",
+                "script": "Tourist: Excuse me, how do I get to the post office?\nLocal: Go straight along this street until you reach the traffic lights. Then turn left onto Park Road.\nThe post office is on the right, next to the bank and opposite the library.\nTourist: Is it far?\nLocal: No, it's about five minutes on foot.",
+                "audioUrl": null,
+                "note": "Âm thanh được đọc bằng giọng máy của trình duyệt."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Đến đèn giao thông thì rẽ hướng nào?",
+                    "options": [
+                      "Trái",
+                      "Phải",
+                      "Đi thẳng",
+                      "Quay lại"
+                    ],
+                    "answer": "Trái",
+                    "explanation": "\"Then turn left onto Park Road.\"",
+                    "tag": "listening.detail"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Bưu điện nằm bên cạnh:",
+                    "options": [
+                      "thư viện",
+                      "ngân hàng",
+                      "đèn giao thông",
+                      "công viên"
+                    ],
+                    "answer": "ngân hàng",
+                    "explanation": "\"next to the bank and opposite the library\" – thư viện ở đối diện.",
+                    "tag": "grammar.prepositions"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "text",
+                    "prompt": "Đi bộ mất bao nhiêu phút? (viết số)",
+                    "answer": [
+                      "5",
+                      "five"
+                    ],
+                    "explanation": "\"about five minutes on foot\".",
+                    "tag": "listening.numbers"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Đọc đoạn văn ngắn",
+      "description": "Đọc hiểu email, thông báo, đoạn văn ngắn.",
+      "skill": "Reading",
+      "lessons": [
+        {
+          "slug": "e-read-email",
+          "title": "Đọc: Email từ một người bạn",
+          "summary": "Hiểu mục đích email và tìm thông tin chi tiết.",
+          "skill": "Reading",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "reading.detail",
+            "reading.main-idea"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Passage",
+              "body": {
+                "title": "An email from Sarah",
+                "markdown": "Hi Huong,\n\nThanks for your email! I'm so glad you're coming to London in July. You can stay with us – we have a spare room now because my brother moved to Manchester last month.\n\nThe best way to get to our house from Heathrow Airport is by the Underground. Take the Piccadilly line to King's Cross and then change to the Northern line. It takes about an hour. A taxi is faster but it costs around £70, which is quite expensive.\n\nWhile you're here, we could visit the British Museum – it's free! I'll be at work on weekdays, but I'm free at the weekends.\n\nSee you soon,\nSarah"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Mục đích chính của email là gì?",
+                    "options": [
+                      "Mời Hương ở nhà Sarah và hướng dẫn đường đi",
+                      "Kể về anh trai của Sarah",
+                      "Giới thiệu công việc của Sarah",
+                      "Than phiền về giá taxi"
+                    ],
+                    "answer": "Mời Hương ở nhà Sarah và hướng dẫn đường đi",
+                    "explanation": "Toàn bộ email xoay quanh chuyến thăm của Hương: chỗ ở, đường đi, kế hoạch.",
+                    "tag": "reading.main-idea"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Vì sao nhà Sarah có phòng trống?",
+                    "options": [
+                      "Họ mới chuyển nhà",
+                      "Anh trai Sarah đã chuyển đến Manchester",
+                      "Sarah sống một mình",
+                      "Họ vừa xây thêm phòng"
+                    ],
+                    "answer": "Anh trai Sarah đã chuyển đến Manchester",
+                    "explanation": "\"…because my brother moved to Manchester last month.\"",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Theo Sarah, đi taxi thì:",
+                    "options": [
+                      "Rẻ hơn tàu điện ngầm",
+                      "Nhanh hơn nhưng đắt",
+                      "Mất khoảng một giờ",
+                      "Không có từ sân bay"
+                    ],
+                    "answer": "Nhanh hơn nhưng đắt",
+                    "explanation": "\"A taxi is faster but it costs around £70, which is quite expensive.\"",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "Sarah rảnh khi nào?",
+                    "options": [
+                      "Các ngày trong tuần",
+                      "Cuối tuần",
+                      "Cả tháng 7",
+                      "Buổi tối"
+                    ],
+                    "answer": "Cuối tuần",
+                    "explanation": "\"I'll be at work on weekdays, but I'm free at the weekends.\"",
+                    "tag": "reading.detail"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-read-scanning",
+          "title": "Kỹ thuật scanning: tìm thông tin nhanh",
+          "summary": "Tìm tên, số, ngày tháng trong văn bản mà không cần đọc hết.",
+          "skill": "Reading",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "reading.skimming-scanning",
+            "reading.detail"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Scanning là gì?\nĐọc lướt để **tìm một thông tin cụ thể** (số, tên, ngày) – giống như tìm tên mình trong danh sách.\n\n## Cách làm\n1. Đọc câu hỏi, gạch chân **từ khóa** (đặc biệt là tên riêng, số, năm).\n2. Lướt mắt tìm từ khóa đó (hoặc từ đồng nghĩa) trong bài.\n3. Chỉ đọc kỹ 1–2 câu xung quanh từ khóa."
+              }
+            },
+            {
+              "kind": "Passage",
+              "body": {
+                "title": "City Library – Opening times",
+                "markdown": "**City Library** is open from Monday to Saturday. On weekdays, opening hours are 8:30 a.m. to 8 p.m. On Saturdays, the library closes earlier, at 5 p.m. It is closed on Sundays and public holidays.\n\nMembership is free for students and people over 65. For other adults, an annual membership costs £15. Members can borrow up to 8 books at a time for three weeks. DVDs can be borrowed for one week only.\n\nThe children's section is on the ground floor. Computers with free Internet access are available on the second floor."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "text",
+                    "prompt": "Thứ Bảy thư viện đóng cửa lúc mấy giờ? (ví dụ: 5 p.m.)",
+                    "answer": [
+                      "5 p.m.",
+                      "5pm",
+                      "5 pm",
+                      "5"
+                    ],
+                    "explanation": "\"On Saturdays, the library closes earlier, at 5 p.m.\"",
+                    "tag": "reading.skimming-scanning"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "text",
+                    "prompt": "Phí thành viên hằng năm cho người lớn (không phải sinh viên) là bao nhiêu bảng? (viết số)",
+                    "answer": [
+                      "15",
+                      "£15"
+                    ],
+                    "explanation": "\"an annual membership costs £15\".",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "text",
+                    "prompt": "Thành viên mượn tối đa bao nhiêu cuốn sách? (viết số)",
+                    "answer": [
+                      "8",
+                      "eight"
+                    ],
+                    "explanation": "\"borrow up to 8 books at a time\".",
+                    "tag": "reading.detail"
+                  },
+                  {
+                    "id": "q4",
+                    "type": "choice",
+                    "prompt": "Máy tính có Internet nằm ở tầng nào?",
+                    "options": [
+                      "Tầng trệt",
+                      "Tầng 1",
+                      "Tầng 2",
+                      "Tầng 3"
+                    ],
+                    "answer": "Tầng 2",
+                    "explanation": "\"available on the second floor\".",
+                    "tag": "reading.detail"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Viết câu và đoạn văn",
+      "description": "Nối ý bằng liên từ và viết đoạn văn hoàn chỉnh.",
+      "skill": "Writing",
+      "lessons": [
+        {
+          "slug": "e-conjunctions",
+          "title": "Liên từ: and, but, because, so",
+          "summary": "Nối các câu đơn thành câu ghép tự nhiên – bước đầu của Coherence & Cohesion.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "grammar.conjunctions",
+            "writing.cohesion"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "| Liên từ | Ý nghĩa | Ví dụ |\n|---|---|---|\n| **and** | thêm ý | I like reading **and** I often go to the library. |\n| **but** | đối lập | The flat is small **but** it is cheap. |\n| **because** | nguyên nhân | I study English **because** I want to work abroad. |\n| **so** | kết quả | It was raining, **so** we stayed at home. |\n\n⚠️ **because** và **so** không dùng cùng nhau trong một câu:\n❌ *Because it rained, so we stayed home.* → ✅ *Because it rained, we stayed home.*"
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "I was very tired, ___ I went to bed early.",
+                    "options": [
+                      "because",
+                      "but",
+                      "so",
+                      "and so because"
+                    ],
+                    "answer": "so",
+                    "explanation": "Mệt → đi ngủ sớm (kết quả) → so.",
+                    "tag": "grammar.conjunctions"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "She is clever ___ she is lazy.",
+                    "options": [
+                      "but",
+                      "so",
+                      "because",
+                      "or"
+                    ],
+                    "answer": "but",
+                    "explanation": "Hai ý đối lập: thông minh – lười → but.",
+                    "tag": "grammar.conjunctions"
+                  },
+                  {
+                    "id": "q3",
+                    "type": "choice",
+                    "prompt": "Câu nào ĐÚNG?",
+                    "options": [
+                      "Because I was sick, so I didn't go to school.",
+                      "Because I was sick, I didn't go to school.",
+                      "I was sick, because I didn't go to school.",
+                      "So I was sick, I didn't go to school."
+                    ],
+                    "answer": "Because I was sick, I didn't go to school.",
+                    "explanation": "Không dùng because và so cùng lúc.",
+                    "tag": "grammar.conjunctions"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-paragraph",
+          "title": "Viết đoạn văn giới thiệu bản thân",
+          "summary": "Cấu trúc đoạn văn: câu chủ đề – câu phát triển – câu kết.",
+          "skill": "Writing",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 15,
+          "tags": [
+            "writing.paragraph",
+            "writing.cohesion"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Cấu trúc đoạn văn\n1. **Câu chủ đề (topic sentence):** nêu ý chính.\n2. **Câu phát triển (supporting sentences):** giải thích, ví dụ (2–4 câu).\n3. **Câu kết (concluding sentence):** tóm lại.\n\n## Đoạn văn mẫu\n> **I would like to introduce myself.** My name is Nam and I am a third-year student at Hanoi University of Science. I study computer science because I have loved technology since I was a child. In my free time, I enjoy playing badminton and reading books about history. **I am learning English now because I hope to study for a master's degree abroad.**\n\nChú ý cách dùng **because, and, since** để nối ý thay vì viết nhiều câu ngắn rời rạc."
+              }
+            },
+            {
+              "kind": "Tip",
+              "body": {
+                "markdown": "Sau bài học này, hãy thử viết đoạn văn của riêng bạn (60–80 từ) trong **AI Writing Coach** để nhận nhận xét chi tiết."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Câu chủ đề (topic sentence) có vai trò gì?",
+                    "options": [
+                      "Nêu ý chính của đoạn",
+                      "Đưa ra ví dụ cụ thể",
+                      "Kết thúc đoạn văn",
+                      "Đặt câu hỏi cho người đọc"
+                    ],
+                    "answer": "Nêu ý chính của đoạn",
+                    "explanation": "Topic sentence giới thiệu ý chính, thường là câu đầu tiên.",
+                    "tag": "writing.paragraph"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Câu nào phù hợp làm câu phát triển cho topic sentence \"My hometown is a great place to live.\"?",
+                    "options": [
+                      "It has clean air and friendly people.",
+                      "I like football.",
+                      "London is very big.",
+                      "I want to study abroad."
+                    ],
+                    "answer": "It has clean air and friendly people.",
+                    "explanation": "Câu phát triển phải giải thích/chứng minh cho ý chính.",
+                    "tag": "writing.paragraph"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Nói về bản thân và chủ đề quen thuộc",
+      "description": "Tự tin trả lời các câu hỏi đơn giản bằng câu hoàn chỉnh.",
+      "skill": "Speaking",
+      "lessons": [
+        {
+          "slug": "e-speak-intro",
+          "title": "Nói: Giới thiệu bản thân & quê hương",
+          "summary": "Trả lời câu hỏi về bản thân với công thức Answer – Reason – Example.",
+          "skill": "Speaking",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "speaking.part1",
+            "speaking.fluency"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Text",
+              "body": {
+                "markdown": "## Công thức A-R-E cho câu trả lời ngắn\n- **A**nswer: trả lời trực tiếp\n- **R**eason: giải thích vì sao\n- **E**xample: ví dụ / chi tiết\n\n**Q:** *Where are you from?*\n**A:** *I'm from Nam Dinh, a small city in the north of Vietnam.* **R:** *It's a peaceful place, and people there are really friendly.* **E:** *For example, my neighbours often bring us fruit from their gardens.*\n\n## Câu bắt đầu hữu ích\n- *Well, I'd say…*\n- *To be honest, …*\n- *The main reason is that…*"
+              }
+            },
+            {
+              "kind": "Tip",
+              "body": {
+                "markdown": "Không cần nói dài trong Part 1 – khoảng **2–3 câu** là đủ. Quan trọng là trả lời trực tiếp và có thêm chi tiết."
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "Câu trả lời nào tốt nhất cho \"Do you like your hometown?\"",
+                    "options": [
+                      "Yes.",
+                      "Yes, I do. It's quiet and the food is amazing, especially the local noodle soup.",
+                      "My hometown is Hue. Hue is in Vietnam. Vietnam is in Asia.",
+                      "I don't know."
+                    ],
+                    "answer": "Yes, I do. It's quiet and the food is amazing, especially the local noodle soup.",
+                    "explanation": "Có câu trả lời trực tiếp + lý do + chi tiết cụ thể (A-R-E).",
+                    "tag": "speaking.part1"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Cụm nào giúp bạn có thời gian suy nghĩ một cách tự nhiên?",
+                    "options": [
+                      "Well, I'd say…",
+                      "Repeat please.",
+                      "Ummmmm…",
+                      "I have no idea."
+                    ],
+                    "answer": "Well, I'd say…",
+                    "explanation": "Các cụm như 'Well, I'd say…' giúp mở đầu tự nhiên và giữ độ trôi chảy.",
+                    "tag": "speaking.fluency"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "slug": "e-speak-hobbies",
+          "title": "Nói: Sở thích và thời gian rảnh",
+          "summary": "Từ vựng và cấu trúc để nói về sở thích một cách tự nhiên.",
+          "skill": "Speaking",
+          "type": "Practice",
+          "difficulty": "Easy",
+          "estimatedMinutes": 12,
+          "tags": [
+            "speaking.part1",
+            "vocab.collocations"
+          ],
+          "passScore": 70,
+          "contents": [
+            {
+              "kind": "Vocabulary",
+              "body": {
+                "items": [
+                  {
+                    "word": "be into",
+                    "phonetic": "",
+                    "pos": "phr",
+                    "vi": "rất thích",
+                    "example": "I'm really into photography."
+                  },
+                  {
+                    "word": "in my spare time",
+                    "phonetic": "",
+                    "pos": "phr",
+                    "vi": "lúc rảnh rỗi"
+                  },
+                  {
+                    "word": "unwind",
+                    "phonetic": "/ʌnˈwaɪnd/",
+                    "pos": "v",
+                    "vi": "thư giãn",
+                    "example": "Reading helps me unwind after work."
+                  },
+                  {
+                    "word": "take up",
+                    "phonetic": "",
+                    "pos": "phr v",
+                    "vi": "bắt đầu (một sở thích)",
+                    "example": "I took up yoga last year."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Example",
+              "body": {
+                "title": null,
+                "items": [
+                  {
+                    "en": "I'm really into cooking. I find it relaxing after a long day.",
+                    "vi": "Mình rất mê nấu ăn. Mình thấy nó giúp thư giãn sau một ngày dài."
+                  },
+                  {
+                    "en": "I took up running about two years ago because I wanted to get fit.",
+                    "vi": "Mình bắt đầu chạy bộ khoảng hai năm trước vì muốn khỏe hơn."
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "Quiz",
+              "body": {
+                "title": "Luyện tập",
+                "items": [
+                  {
+                    "id": "q1",
+                    "type": "choice",
+                    "prompt": "\"I ___ swimming last summer and now I swim three times a week.\"",
+                    "options": [
+                      "took up",
+                      "took off",
+                      "got up",
+                      "looked up"
+                    ],
+                    "answer": "took up",
+                    "explanation": "take up = bắt đầu một sở thích/hoạt động mới.",
+                    "tag": "vocab.collocations"
+                  },
+                  {
+                    "id": "q2",
+                    "type": "choice",
+                    "prompt": "Cách nói nào tự nhiên hơn \"I like very much reading\"?",
+                    "options": [
+                      "I'm really into reading.",
+                      "I like reading very much much.",
+                      "Reading is like by me.",
+                      "I very like reading."
+                    ],
+                    "answer": "I'm really into reading.",
+                    "explanation": "'be into' là cách nói tự nhiên. Trật tự đúng là 'I like reading very much', không phải 'like very much reading'.",
+                    "tag": "speaking.part1"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

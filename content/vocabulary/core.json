@@ -1,0 +1,3540 @@
+[
+ {
+  "word": "family",
+  "phonetic": "/ˈfæməli/",
+  "pos": "noun",
+  "meaningVi": "gia đình",
+  "meaningEn": "a group of people related to each other",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "I live with my family in Hanoi.",
+    "vi": "Tôi sống cùng gia đình ở Hà Nội."
+   }
+  ],
+  "synonyms": [
+   "relatives"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "close family",
+   "family member",
+   "start a family"
+  ],
+  "academic": false
+ },
+ {
+  "word": "breakfast",
+  "phonetic": "/ˈbrekfəst/",
+  "pos": "noun",
+  "meaningVi": "bữa sáng",
+  "meaningEn": "the first meal of the day",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "I usually have breakfast at seven.",
+    "vi": "Tôi thường ăn sáng lúc bảy giờ."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "have breakfast",
+   "skip breakfast"
+  ],
+  "academic": false
+ },
+ {
+  "word": "weekend",
+  "phonetic": "/ˌwiːkˈend/",
+  "pos": "noun",
+  "meaningVi": "cuối tuần",
+  "meaningEn": "Saturday and Sunday",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "We often visit my grandparents at the weekend.",
+    "vi": "Chúng tôi thường thăm ông bà vào cuối tuần."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "weekday"
+  ],
+  "collocations": [
+   "at the weekend",
+   "spend the weekend"
+  ],
+  "academic": false
+ },
+ {
+  "word": "hobby",
+  "phonetic": "/ˈhɒbi/",
+  "pos": "noun",
+  "meaningVi": "sở thích",
+  "meaningEn": "an activity you enjoy in your free time",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "My favourite hobby is reading comics.",
+    "vi": "Sở thích yêu thích của tôi là đọc truyện tranh."
+   }
+  ],
+  "synonyms": [
+   "pastime",
+   "interest"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "take up a hobby"
+  ],
+  "academic": false
+ },
+ {
+  "word": "friend",
+  "phonetic": "/frend/",
+  "pos": "noun",
+  "meaningVi": "bạn bè",
+  "meaningEn": "a person you know well and like",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "She is my best friend from school.",
+    "vi": "Cô ấy là bạn thân nhất của tôi từ thời đi học."
+   }
+  ],
+  "synonyms": [
+   "mate"
+  ],
+  "antonyms": [
+   "enemy"
+  ],
+  "collocations": [
+   "best friend",
+   "make friends"
+  ],
+  "academic": false
+ },
+ {
+  "word": "cook",
+  "phonetic": "/kʊk/",
+  "pos": "verb",
+  "meaningVi": "nấu ăn",
+  "meaningEn": "to prepare food by heating it",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "My father likes to cook on Sundays.",
+    "vi": "Bố tôi thích nấu ăn vào Chủ nhật."
+   }
+  ],
+  "synonyms": [
+   "prepare"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "cook dinner",
+   "cook a meal"
+  ],
+  "academic": false
+ },
+ {
+  "word": "busy",
+  "phonetic": "/ˈbɪzi/",
+  "pos": "adjective",
+  "meaningVi": "bận rộn",
+  "meaningEn": "having a lot to do",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "I am very busy this week.",
+    "vi": "Tuần này tôi rất bận."
+   }
+  ],
+  "synonyms": [
+   "occupied"
+  ],
+  "antonyms": [
+   "free",
+   "idle"
+  ],
+  "collocations": [
+   "busy schedule",
+   "busy street"
+  ],
+  "academic": false
+ },
+ {
+  "word": "happy",
+  "phonetic": "/ˈhæpi/",
+  "pos": "adjective",
+  "meaningVi": "vui vẻ, hạnh phúc",
+  "meaningEn": "feeling pleased",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "The children look happy today.",
+    "vi": "Hôm nay bọn trẻ trông rất vui."
+   }
+  ],
+  "synonyms": [
+   "glad",
+   "cheerful"
+  ],
+  "antonyms": [
+   "sad",
+   "unhappy"
+  ],
+  "collocations": [
+   "happy ending",
+   "feel happy"
+  ],
+  "academic": false
+ },
+ {
+  "word": "house",
+  "phonetic": "/haʊs/",
+  "pos": "noun",
+  "meaningVi": "ngôi nhà",
+  "meaningEn": "a building where people live",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "Their house has a small garden.",
+    "vi": "Nhà họ có một khu vườn nhỏ."
+   }
+  ],
+  "synonyms": [
+   "home"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "move house",
+   "big house"
+  ],
+  "academic": false
+ },
+ {
+  "word": "morning",
+  "phonetic": "/ˈmɔːnɪŋ/",
+  "pos": "noun",
+  "meaningVi": "buổi sáng",
+  "meaningEn": "the early part of the day",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "I go jogging every morning.",
+    "vi": "Tôi chạy bộ mỗi sáng."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "evening"
+  ],
+  "collocations": [
+   "in the morning",
+   "early morning"
+  ],
+  "academic": false
+ },
+ {
+  "word": "teacher",
+  "phonetic": "/ˈtiːtʃər/",
+  "pos": "noun",
+  "meaningVi": "giáo viên",
+  "meaningEn": "a person who teaches",
+  "level": "A1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "Our English teacher is very kind.",
+    "vi": "Giáo viên tiếng Anh của chúng tôi rất tốt bụng."
+   }
+  ],
+  "synonyms": [
+   "tutor",
+   "instructor"
+  ],
+  "antonyms": [
+   "student"
+  ],
+  "collocations": [
+   "English teacher"
+  ],
+  "academic": false
+ },
+ {
+  "word": "school",
+  "phonetic": "/skuːl/",
+  "pos": "noun",
+  "meaningVi": "trường học",
+  "meaningEn": "a place where children learn",
+  "level": "A1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "My brother goes to school by bike.",
+    "vi": "Em trai tôi đi học bằng xe đạp."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "go to school",
+   "primary school"
+  ],
+  "academic": false
+ },
+ {
+  "word": "cheap",
+  "phonetic": "/tʃiːp/",
+  "pos": "adjective",
+  "meaningVi": "rẻ",
+  "meaningEn": "low in price",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "Street food in Vietnam is cheap and tasty.",
+    "vi": "Đồ ăn đường phố ở Việt Nam rẻ và ngon."
+   }
+  ],
+  "synonyms": [
+   "inexpensive"
+  ],
+  "antonyms": [
+   "expensive"
+  ],
+  "collocations": [
+   "cheap price",
+   "dirt cheap"
+  ],
+  "academic": false
+ },
+ {
+  "word": "expensive",
+  "phonetic": "/ɪkˈspensɪv/",
+  "pos": "adjective",
+  "meaningVi": "đắt",
+  "meaningEn": "costing a lot of money",
+  "level": "A1",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "Living in the city centre is expensive.",
+    "vi": "Sống ở trung tâm thành phố rất đắt đỏ."
+   }
+  ],
+  "synonyms": [
+   "costly",
+   "pricey"
+  ],
+  "antonyms": [
+   "cheap"
+  ],
+  "collocations": [
+   "expensive restaurant"
+  ],
+  "academic": false
+ },
+ {
+  "word": "tired",
+  "phonetic": "/taɪəd/",
+  "pos": "adjective",
+  "meaningVi": "mệt",
+  "meaningEn": "needing rest",
+  "level": "A1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "I feel tired after work.",
+    "vi": "Tôi thấy mệt sau giờ làm."
+   }
+  ],
+  "synonyms": [
+   "exhausted"
+  ],
+  "antonyms": [
+   "energetic"
+  ],
+  "collocations": [
+   "feel tired",
+   "tired of"
+  ],
+  "academic": false
+ },
+ {
+  "word": "doctor",
+  "phonetic": "/ˈdɒktər/",
+  "pos": "noun",
+  "meaningVi": "bác sĩ",
+  "meaningEn": "a person who treats sick people",
+  "level": "A1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "You should see a doctor.",
+    "vi": "Bạn nên đi khám bác sĩ."
+   }
+  ],
+  "synonyms": [
+   "physician"
+  ],
+  "antonyms": [
+   "patient"
+  ],
+  "collocations": [
+   "see a doctor",
+   "family doctor"
+  ],
+  "academic": false
+ },
+ {
+  "word": "bus",
+  "phonetic": "/bʌs/",
+  "pos": "noun",
+  "meaningVi": "xe buýt",
+  "meaningEn": "a large vehicle that carries passengers",
+  "level": "A1",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "I take the bus to work.",
+    "vi": "Tôi đi xe buýt đi làm."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "take the bus",
+   "bus stop"
+  ],
+  "academic": false
+ },
+ {
+  "word": "ticket",
+  "phonetic": "/ˈtɪkɪt/",
+  "pos": "noun",
+  "meaningVi": "vé",
+  "meaningEn": "a paper that allows you to travel or enter",
+  "level": "A1",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "How much is a ticket to Da Lat?",
+    "vi": "Vé đi Đà Lạt bao nhiêu tiền?"
+   }
+  ],
+  "synonyms": [
+   "pass"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "buy a ticket",
+   "return ticket"
+  ],
+  "academic": false
+ },
+ {
+  "word": "job",
+  "phonetic": "/dʒɒb/",
+  "pos": "noun",
+  "meaningVi": "công việc",
+  "meaningEn": "work that you are paid for",
+  "level": "A1",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "She has a new job in a bank.",
+    "vi": "Cô ấy có công việc mới ở ngân hàng."
+   }
+  ],
+  "synonyms": [
+   "work",
+   "occupation"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "get a job",
+   "full-time job",
+   "part-time job"
+  ],
+  "academic": false
+ },
+ {
+  "word": "phone",
+  "phonetic": "/fəʊn/",
+  "pos": "noun",
+  "meaningVi": "điện thoại",
+  "meaningEn": "a device for talking to people far away",
+  "level": "A1",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Can I use your phone?",
+    "vi": "Tôi có thể dùng điện thoại của bạn không?"
+   }
+  ],
+  "synonyms": [
+   "mobile"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "phone call",
+   "mobile phone"
+  ],
+  "academic": false
+ },
+ {
+  "word": "neighbour",
+  "phonetic": "/ˈneɪbər/",
+  "pos": "noun",
+  "meaningVi": "hàng xóm",
+  "meaningEn": "a person who lives near you",
+  "level": "A2",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "Our neighbours are very friendly.",
+    "vi": "Hàng xóm của chúng tôi rất thân thiện."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "next-door neighbour"
+  ],
+  "academic": false
+ },
+ {
+  "word": "relax",
+  "phonetic": "/rɪˈlæks/",
+  "pos": "verb",
+  "meaningVi": "thư giãn",
+  "meaningEn": "to rest and become calm",
+  "level": "A2",
+  "topic": "daily-life",
+  "examples": [
+   {
+    "sentence": "I listen to music to relax.",
+    "vi": "Tôi nghe nhạc để thư giãn."
+   }
+  ],
+  "synonyms": [
+   "unwind",
+   "rest"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "relax at home"
+  ],
+  "academic": false
+ },
+ {
+  "word": "journey",
+  "phonetic": "/ˈdʒɜːni/",
+  "pos": "noun",
+  "meaningVi": "chuyến đi, hành trình",
+  "meaningEn": "travelling from one place to another",
+  "level": "A2",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "The journey to Sapa takes six hours.",
+    "vi": "Chuyến đi đến Sa Pa mất sáu tiếng."
+   }
+  ],
+  "synonyms": [
+   "trip",
+   "voyage"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "long journey",
+   "make a journey"
+  ],
+  "academic": false
+ },
+ {
+  "word": "luggage",
+  "phonetic": "/ˈlʌɡɪdʒ/",
+  "pos": "noun",
+  "meaningVi": "hành lý",
+  "meaningEn": "bags and cases you take when travelling",
+  "level": "A2",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "Please don't leave your luggage unattended.",
+    "vi": "Vui lòng không để hành lý không có người trông."
+   }
+  ],
+  "synonyms": [
+   "baggage"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "carry luggage",
+   "hand luggage"
+  ],
+  "academic": false
+ },
+ {
+  "word": "delay",
+  "phonetic": "/dɪˈleɪ/",
+  "pos": "noun",
+  "meaningVi": "sự chậm trễ",
+  "meaningEn": "a situation in which something happens later than expected",
+  "level": "A2",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "There was a two-hour delay at the airport.",
+    "vi": "Có một sự chậm trễ hai tiếng ở sân bay."
+   }
+  ],
+  "synonyms": [
+   "hold-up"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "flight delay",
+   "cause a delay"
+  ],
+  "academic": false
+ },
+ {
+  "word": "abroad",
+  "phonetic": "/əˈbrɔːd/",
+  "pos": "adverb",
+  "meaningVi": "ở nước ngoài",
+  "meaningEn": "in or to a foreign country",
+  "level": "A2",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "Many students want to study abroad.",
+    "vi": "Nhiều sinh viên muốn đi du học."
+   }
+  ],
+  "synonyms": [
+   "overseas"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "study abroad",
+   "travel abroad"
+  ],
+  "academic": false
+ },
+ {
+  "word": "salary",
+  "phonetic": "/ˈsæləri/",
+  "pos": "noun",
+  "meaningVi": "lương",
+  "meaningEn": "money paid every month for work",
+  "level": "A2",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "He earns a good salary.",
+    "vi": "Anh ấy có mức lương tốt."
+   }
+  ],
+  "synonyms": [
+   "wage",
+   "income"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "high salary",
+   "earn a salary"
+  ],
+  "academic": false
+ },
+ {
+  "word": "colleague",
+  "phonetic": "/ˈkɒliːɡ/",
+  "pos": "noun",
+  "meaningVi": "đồng nghiệp",
+  "meaningEn": "a person you work with",
+  "level": "A2",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "My colleagues helped me a lot.",
+    "vi": "Đồng nghiệp đã giúp tôi rất nhiều."
+   }
+  ],
+  "synonyms": [
+   "co-worker"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "work colleague"
+  ],
+  "academic": false
+ },
+ {
+  "word": "interview",
+  "phonetic": "/ˈɪntəvjuː/",
+  "pos": "noun",
+  "meaningVi": "buổi phỏng vấn",
+  "meaningEn": "a formal meeting to assess a candidate",
+  "level": "A2",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "I have a job interview tomorrow.",
+    "vi": "Tôi có buổi phỏng vấn xin việc vào ngày mai."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "job interview",
+   "attend an interview"
+  ],
+  "academic": false
+ },
+ {
+  "word": "homework",
+  "phonetic": "/ˈhəʊmwɜːk/",
+  "pos": "noun",
+  "meaningVi": "bài tập về nhà",
+  "meaningEn": "school work done at home",
+  "level": "A2",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "Have you finished your homework?",
+    "vi": "Bạn đã làm xong bài tập về nhà chưa?"
+   }
+  ],
+  "synonyms": [
+   "assignment"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "do homework"
+  ],
+  "academic": false
+ },
+ {
+  "word": "exam",
+  "phonetic": "/ɪɡˈzæm/",
+  "pos": "noun",
+  "meaningVi": "kỳ thi",
+  "meaningEn": "a formal test of knowledge",
+  "level": "A2",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "She passed the exam with high marks.",
+    "vi": "Cô ấy đã đỗ kỳ thi với điểm cao."
+   }
+  ],
+  "synonyms": [
+   "test"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "pass an exam",
+   "fail an exam",
+   "take an exam"
+  ],
+  "academic": false
+ },
+ {
+  "word": "healthy",
+  "phonetic": "/ˈhelθi/",
+  "pos": "adjective",
+  "meaningVi": "khỏe mạnh, lành mạnh",
+  "meaningEn": "good for your health",
+  "level": "A2",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Vegetables are part of a healthy diet.",
+    "vi": "Rau là một phần của chế độ ăn lành mạnh."
+   }
+  ],
+  "synonyms": [
+   "wholesome",
+   "fit"
+  ],
+  "antonyms": [
+   "unhealthy"
+  ],
+  "collocations": [
+   "healthy diet",
+   "healthy lifestyle"
+  ],
+  "academic": false
+ },
+ {
+  "word": "exercise",
+  "phonetic": "/ˈeksəsaɪz/",
+  "pos": "noun",
+  "meaningVi": "sự tập thể dục",
+  "meaningEn": "physical activity to stay healthy",
+  "level": "A2",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Regular exercise improves your mood.",
+    "vi": "Tập thể dục thường xuyên cải thiện tâm trạng."
+   }
+  ],
+  "synonyms": [
+   "workout"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "do exercise",
+   "regular exercise"
+  ],
+  "academic": false
+ },
+ {
+  "word": "pollution",
+  "phonetic": "/pəˈluːʃn/",
+  "pos": "noun",
+  "meaningVi": "sự ô nhiễm",
+  "meaningEn": "damage to air, water or land by harmful substances",
+  "level": "A2",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Air pollution is a big problem in big cities.",
+    "vi": "Ô nhiễm không khí là vấn đề lớn ở các thành phố lớn."
+   }
+  ],
+  "synonyms": [
+   "contamination"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "air pollution",
+   "reduce pollution"
+  ],
+  "academic": false
+ },
+ {
+  "word": "recycle",
+  "phonetic": "/ˌriːˈsaɪkl/",
+  "pos": "verb",
+  "meaningVi": "tái chế",
+  "meaningEn": "to process used things so they can be used again",
+  "level": "A2",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "We recycle plastic bottles at home.",
+    "vi": "Chúng tôi tái chế chai nhựa ở nhà."
+   }
+  ],
+  "synonyms": [
+   "reuse"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "recycle waste",
+   "recycle paper"
+  ],
+  "academic": false
+ },
+ {
+  "word": "festival",
+  "phonetic": "/ˈfestɪvl/",
+  "pos": "noun",
+  "meaningVi": "lễ hội",
+  "meaningEn": "a special time of celebration",
+  "level": "A2",
+  "topic": "culture",
+  "examples": [
+   {
+    "sentence": "Tet is the most important festival in Vietnam.",
+    "vi": "Tết là lễ hội quan trọng nhất ở Việt Nam."
+   }
+  ],
+  "synonyms": [
+   "celebration"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "music festival",
+   "traditional festival"
+  ],
+  "academic": false
+ },
+ {
+  "word": "tradition",
+  "phonetic": "/trəˈdɪʃn/",
+  "pos": "noun",
+  "meaningVi": "truyền thống",
+  "meaningEn": "a custom passed down through generations",
+  "level": "A2",
+  "topic": "culture",
+  "examples": [
+   {
+    "sentence": "It is a tradition to give lucky money at Tet.",
+    "vi": "Lì xì vào dịp Tết là một truyền thống."
+   }
+  ],
+  "synonyms": [
+   "custom"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "family tradition",
+   "keep a tradition"
+  ],
+  "academic": false
+ },
+ {
+  "word": "download",
+  "phonetic": "/ˌdaʊnˈləʊd/",
+  "pos": "verb",
+  "meaningVi": "tải xuống",
+  "meaningEn": "to copy data from the internet to a device",
+  "level": "A2",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "You can download the app for free.",
+    "vi": "Bạn có thể tải ứng dụng miễn phí."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "upload"
+  ],
+  "collocations": [
+   "download a file",
+   "download an app"
+  ],
+  "academic": false
+ },
+ {
+  "word": "customer",
+  "phonetic": "/ˈkʌstəmər/",
+  "pos": "noun",
+  "meaningVi": "khách hàng",
+  "meaningEn": "a person who buys goods or services",
+  "level": "A2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "The shop has many regular customers.",
+    "vi": "Cửa hàng có nhiều khách quen."
+   }
+  ],
+  "synonyms": [
+   "client",
+   "buyer"
+  ],
+  "antonyms": [
+   "seller"
+  ],
+  "collocations": [
+   "regular customer",
+   "customer service"
+  ],
+  "academic": false
+ },
+ {
+  "word": "price",
+  "phonetic": "/praɪs/",
+  "pos": "noun",
+  "meaningVi": "giá cả",
+  "meaningEn": "the amount of money needed to buy something",
+  "level": "A2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Prices have gone up this year.",
+    "vi": "Giá cả đã tăng trong năm nay."
+   }
+  ],
+  "synonyms": [
+   "cost"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "high price",
+   "price rise"
+  ],
+  "academic": false
+ },
+ {
+  "word": "police",
+  "phonetic": "/pəˈliːs/",
+  "pos": "noun",
+  "meaningVi": "cảnh sát",
+  "meaningEn": "the official organisation that keeps law and order",
+  "level": "A2",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Someone called the police.",
+    "vi": "Có người đã gọi cảnh sát."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "call the police",
+   "police officer"
+  ],
+  "academic": false
+ },
+ {
+  "word": "steal",
+  "phonetic": "/stiːl/",
+  "pos": "verb",
+  "meaningVi": "ăn trộm",
+  "meaningEn": "to take something that is not yours",
+  "level": "A2",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Someone stole my bike last night.",
+    "vi": "Ai đó đã trộm xe đạp của tôi tối qua."
+   }
+  ],
+  "synonyms": [
+   "rob",
+   "take"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "steal money"
+  ],
+  "academic": false
+ },
+ {
+  "word": "curriculum",
+  "phonetic": "/kəˈrɪkjələm/",
+  "pos": "noun",
+  "meaningVi": "chương trình học",
+  "meaningEn": "the subjects studied in a school or course",
+  "level": "B1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "The school has updated its curriculum.",
+    "vi": "Nhà trường đã cập nhật chương trình học."
+   }
+  ],
+  "synonyms": [
+   "syllabus"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "school curriculum",
+   "national curriculum"
+  ],
+  "academic": false
+ },
+ {
+  "word": "tuition fees",
+  "phonetic": "/tjuˈɪʃn fiːz/",
+  "pos": "noun",
+  "meaningVi": "học phí",
+  "meaningEn": "money paid for teaching at a school or university",
+  "level": "B1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "Tuition fees have risen sharply.",
+    "vi": "Học phí đã tăng mạnh."
+   }
+  ],
+  "synonyms": [
+   "school fees"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "pay tuition fees",
+   "high tuition fees"
+  ],
+  "academic": false
+ },
+ {
+  "word": "graduate",
+  "phonetic": "/ˈɡrædʒueɪt/",
+  "pos": "verb",
+  "meaningVi": "tốt nghiệp",
+  "meaningEn": "to complete a university degree",
+  "level": "B1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "She graduated from university in 2022.",
+    "vi": "Cô ấy tốt nghiệp đại học năm 2022."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "graduate from university"
+  ],
+  "academic": false
+ },
+ {
+  "word": "knowledge",
+  "phonetic": "/ˈnɒlɪdʒ/",
+  "pos": "noun",
+  "meaningVi": "kiến thức",
+  "meaningEn": "information and understanding gained through learning",
+  "level": "B1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "Reading widens your knowledge.",
+    "vi": "Đọc sách mở rộng kiến thức của bạn."
+   }
+  ],
+  "synonyms": [
+   "understanding"
+  ],
+  "antonyms": [
+   "ignorance"
+  ],
+  "collocations": [
+   "gain knowledge",
+   "general knowledge"
+  ],
+  "academic": false
+ },
+ {
+  "word": "environment",
+  "phonetic": "/ɪnˈvaɪrənmənt/",
+  "pos": "noun",
+  "meaningVi": "môi trường",
+  "meaningEn": "the natural world",
+  "level": "B1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "We must protect the environment.",
+    "vi": "Chúng ta phải bảo vệ môi trường."
+   }
+  ],
+  "synonyms": [
+   "nature"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "protect the environment",
+   "natural environment"
+  ],
+  "academic": false
+ },
+ {
+  "word": "climate change",
+  "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+  "pos": "noun",
+  "meaningVi": "biến đổi khí hậu",
+  "meaningEn": "long-term changes in the Earth's temperature and weather",
+  "level": "B1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Climate change affects farmers in the Mekong Delta.",
+    "vi": "Biến đổi khí hậu ảnh hưởng đến nông dân ở Đồng bằng sông Cửu Long."
+   }
+  ],
+  "synonyms": [
+   "global warming"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "tackle climate change",
+   "effects of climate change"
+  ],
+  "academic": false
+ },
+ {
+  "word": "waste",
+  "phonetic": "/weɪst/",
+  "pos": "noun",
+  "meaningVi": "rác thải; sự lãng phí",
+  "meaningEn": "unwanted material; using something badly",
+  "level": "B1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Plastic waste pollutes the ocean.",
+    "vi": "Rác thải nhựa làm ô nhiễm đại dương."
+   }
+  ],
+  "synonyms": [
+   "rubbish",
+   "garbage"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "plastic waste",
+   "a waste of time",
+   "reduce waste"
+  ],
+  "academic": false
+ },
+ {
+  "word": "energy",
+  "phonetic": "/ˈenədʒi/",
+  "pos": "noun",
+  "meaningVi": "năng lượng",
+  "meaningEn": "power used to provide heat or electricity",
+  "level": "B1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Solar energy is becoming cheaper.",
+    "vi": "Năng lượng mặt trời ngày càng rẻ hơn."
+   }
+  ],
+  "synonyms": [
+   "power"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "solar energy",
+   "save energy",
+   "renewable energy"
+  ],
+  "academic": false
+ },
+ {
+  "word": "device",
+  "phonetic": "/dɪˈvaɪs/",
+  "pos": "noun",
+  "meaningVi": "thiết bị",
+  "meaningEn": "a machine or tool for a particular purpose",
+  "level": "B1",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Children spend hours on electronic devices.",
+    "vi": "Trẻ em dành hàng giờ cho các thiết bị điện tử."
+   }
+  ],
+  "synonyms": [
+   "gadget"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "electronic device",
+   "mobile device"
+  ],
+  "academic": false
+ },
+ {
+  "word": "online",
+  "phonetic": "/ˌɒnˈlaɪn/",
+  "pos": "adjective",
+  "meaningVi": "trực tuyến",
+  "meaningEn": "connected to or available on the internet",
+  "level": "B1",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Online shopping is very convenient.",
+    "vi": "Mua sắm trực tuyến rất tiện lợi."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "offline"
+  ],
+  "collocations": [
+   "online course",
+   "go online"
+  ],
+  "academic": false
+ },
+ {
+  "word": "social media",
+  "phonetic": "/ˌsəʊʃl ˈmiːdiə/",
+  "pos": "noun",
+  "meaningVi": "mạng xã hội",
+  "meaningEn": "websites and apps for sharing content",
+  "level": "B1",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Teenagers spend a lot of time on social media.",
+    "vi": "Thanh thiếu niên dành nhiều thời gian trên mạng xã hội."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "use social media",
+   "social media platform"
+  ],
+  "academic": false
+ },
+ {
+  "word": "convenient",
+  "phonetic": "/kənˈviːniənt/",
+  "pos": "adjective",
+  "meaningVi": "tiện lợi",
+  "meaningEn": "easy to use or suitable",
+  "level": "B1",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Mobile banking is very convenient.",
+    "vi": "Ngân hàng di động rất tiện lợi."
+   }
+  ],
+  "synonyms": [
+   "handy"
+  ],
+  "antonyms": [
+   "inconvenient"
+  ],
+  "collocations": [
+   "convenient for",
+   "convenient location"
+  ],
+  "academic": false
+ },
+ {
+  "word": "disease",
+  "phonetic": "/dɪˈziːz/",
+  "pos": "noun",
+  "meaningVi": "bệnh tật",
+  "meaningEn": "an illness affecting people, animals or plants",
+  "level": "B1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Heart disease is a common cause of death.",
+    "vi": "Bệnh tim là nguyên nhân tử vong phổ biến."
+   }
+  ],
+  "synonyms": [
+   "illness"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "heart disease",
+   "prevent disease"
+  ],
+  "academic": false
+ },
+ {
+  "word": "diet",
+  "phonetic": "/ˈdaɪət/",
+  "pos": "noun",
+  "meaningVi": "chế độ ăn",
+  "meaningEn": "the food a person usually eats",
+  "level": "B1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "A balanced diet includes fruit and vegetables.",
+    "vi": "Chế độ ăn cân bằng gồm trái cây và rau."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "balanced diet",
+   "go on a diet"
+  ],
+  "academic": false
+ },
+ {
+  "word": "stress",
+  "phonetic": "/stres/",
+  "pos": "noun",
+  "meaningVi": "căng thẳng",
+  "meaningEn": "worry caused by difficult situations",
+  "level": "B1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Exams can cause a lot of stress.",
+    "vi": "Các kỳ thi có thể gây rất nhiều căng thẳng."
+   }
+  ],
+  "synonyms": [
+   "pressure",
+   "tension"
+  ],
+  "antonyms": [
+   "relaxation"
+  ],
+  "collocations": [
+   "reduce stress",
+   "under stress"
+  ],
+  "academic": false
+ },
+ {
+  "word": "obesity",
+  "phonetic": "/əʊˈbiːsəti/",
+  "pos": "noun",
+  "meaningVi": "béo phì",
+  "meaningEn": "the condition of being very overweight",
+  "level": "B1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Childhood obesity is increasing.",
+    "vi": "Béo phì ở trẻ em đang gia tăng."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "childhood obesity",
+   "rates of obesity"
+  ],
+  "academic": false
+ },
+ {
+  "word": "community",
+  "phonetic": "/kəˈmjuːnəti/",
+  "pos": "noun",
+  "meaningVi": "cộng đồng",
+  "meaningEn": "people living in one area or sharing interests",
+  "level": "B1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Volunteers help the local community.",
+    "vi": "Tình nguyện viên giúp đỡ cộng đồng địa phương."
+   }
+  ],
+  "synonyms": [
+   "society"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "local community",
+   "sense of community"
+  ],
+  "academic": false
+ },
+ {
+  "word": "elderly",
+  "phonetic": "/ˈeldəli/",
+  "pos": "adjective",
+  "meaningVi": "cao tuổi",
+  "meaningEn": "old (polite)",
+  "level": "B1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Many elderly people live alone.",
+    "vi": "Nhiều người cao tuổi sống một mình."
+   }
+  ],
+  "synonyms": [
+   "aged",
+   "senior"
+  ],
+  "antonyms": [
+   "young"
+  ],
+  "collocations": [
+   "elderly people",
+   "care for the elderly"
+  ],
+  "academic": false
+ },
+ {
+  "word": "unemployment",
+  "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+  "pos": "noun",
+  "meaningVi": "thất nghiệp",
+  "meaningEn": "the state of not having a job",
+  "level": "B1",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "Youth unemployment is a serious issue.",
+    "vi": "Thất nghiệp ở giới trẻ là vấn đề nghiêm trọng."
+   }
+  ],
+  "synonyms": [
+   "joblessness"
+  ],
+  "antonyms": [
+   "employment"
+  ],
+  "collocations": [
+   "high unemployment",
+   "unemployment rate"
+  ],
+  "academic": false
+ },
+ {
+  "word": "career",
+  "phonetic": "/kəˈrɪər/",
+  "pos": "noun",
+  "meaningVi": "sự nghiệp",
+  "meaningEn": "the series of jobs in a person's working life",
+  "level": "B1",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "She wants a career in medicine.",
+    "vi": "Cô ấy muốn theo sự nghiệp y khoa."
+   }
+  ],
+  "synonyms": [
+   "profession"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "pursue a career",
+   "career path"
+  ],
+  "academic": false
+ },
+ {
+  "word": "skill",
+  "phonetic": "/skɪl/",
+  "pos": "noun",
+  "meaningVi": "kỹ năng",
+  "meaningEn": "an ability to do something well",
+  "level": "B1",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "Communication is an important skill.",
+    "vi": "Giao tiếp là một kỹ năng quan trọng."
+   }
+  ],
+  "synonyms": [
+   "ability"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "develop skills",
+   "soft skills"
+  ],
+  "academic": false
+ },
+ {
+  "word": "profit",
+  "phonetic": "/ˈprɒfɪt/",
+  "pos": "noun",
+  "meaningVi": "lợi nhuận",
+  "meaningEn": "money earned after costs are paid",
+  "level": "B1",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "The company made a large profit.",
+    "vi": "Công ty đã thu lợi nhuận lớn."
+   }
+  ],
+  "synonyms": [
+   "gain"
+  ],
+  "antonyms": [
+   "loss"
+  ],
+  "collocations": [
+   "make a profit",
+   "profit margin"
+  ],
+  "academic": false
+ },
+ {
+  "word": "advertisement",
+  "phonetic": "/ədˈvɜːtɪsmənt/",
+  "pos": "noun",
+  "meaningVi": "quảng cáo",
+  "meaningEn": "a notice or video that promotes a product",
+  "level": "B1",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Advertisements influence children's choices.",
+    "vi": "Quảng cáo ảnh hưởng đến lựa chọn của trẻ em."
+   }
+  ],
+  "synonyms": [
+   "advert",
+   "commercial"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "TV advertisement",
+   "online advertisement"
+  ],
+  "academic": false
+ },
+ {
+  "word": "tourism",
+  "phonetic": "/ˈtʊərɪzəm/",
+  "pos": "noun",
+  "meaningVi": "du lịch (ngành)",
+  "meaningEn": "the business of providing services for tourists",
+  "level": "B1",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "Tourism brings jobs to Ha Long Bay.",
+    "vi": "Du lịch mang lại việc làm cho Vịnh Hạ Long."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "mass tourism",
+   "tourism industry"
+  ],
+  "academic": false
+ },
+ {
+  "word": "destination",
+  "phonetic": "/ˌdestɪˈneɪʃn/",
+  "pos": "noun",
+  "meaningVi": "điểm đến",
+  "meaningEn": "the place someone is going to",
+  "level": "B1",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "Hoi An is a popular tourist destination.",
+    "vi": "Hội An là điểm đến du lịch nổi tiếng."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "holiday destination",
+   "tourist destination"
+  ],
+  "academic": false
+ },
+ {
+  "word": "heritage",
+  "phonetic": "/ˈherɪtɪdʒ/",
+  "pos": "noun",
+  "meaningVi": "di sản",
+  "meaningEn": "history and traditions passed down",
+  "level": "B1",
+  "topic": "culture",
+  "examples": [
+   {
+    "sentence": "Hue is a World Heritage Site.",
+    "vi": "Huế là Di sản Thế giới."
+   }
+  ],
+  "synonyms": [
+   "legacy"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "cultural heritage",
+   "heritage site"
+  ],
+  "academic": false
+ },
+ {
+  "word": "custom",
+  "phonetic": "/ˈkʌstəm/",
+  "pos": "noun",
+  "meaningVi": "phong tục",
+  "meaningEn": "a traditional way of behaving",
+  "level": "B1",
+  "topic": "culture",
+  "examples": [
+   {
+    "sentence": "It is a local custom to remove shoes indoors.",
+    "vi": "Cởi giày trong nhà là phong tục địa phương."
+   }
+  ],
+  "synonyms": [
+   "tradition"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "local custom",
+   "ancient custom"
+  ],
+  "academic": false
+ },
+ {
+  "word": "government",
+  "phonetic": "/ˈɡʌvənmənt/",
+  "pos": "noun",
+  "meaningVi": "chính phủ",
+  "meaningEn": "the group of people who control a country",
+  "level": "B1",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "The government plans to build more schools.",
+    "vi": "Chính phủ dự định xây thêm trường học."
+   }
+  ],
+  "synonyms": [
+   "administration"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "local government",
+   "government policy"
+  ],
+  "academic": false
+ },
+ {
+  "word": "law",
+  "phonetic": "/lɔː/",
+  "pos": "noun",
+  "meaningVi": "luật",
+  "meaningEn": "rules made by a government",
+  "level": "B1",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "Wearing a helmet is required by law.",
+    "vi": "Đội mũ bảo hiểm là bắt buộc theo luật."
+   }
+  ],
+  "synonyms": [
+   "legislation"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "break the law",
+   "obey the law"
+  ],
+  "academic": false
+ },
+ {
+  "word": "tax",
+  "phonetic": "/tæks/",
+  "pos": "noun",
+  "meaningVi": "thuế",
+  "meaningEn": "money paid to the government",
+  "level": "B1",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "Higher taxes on cigarettes reduce smoking.",
+    "vi": "Thuế thuốc lá cao hơn giúp giảm hút thuốc."
+   }
+  ],
+  "synonyms": [
+   "duty"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "pay tax",
+   "raise taxes"
+  ],
+  "academic": false
+ },
+ {
+  "word": "experiment",
+  "phonetic": "/ɪkˈsperɪmənt/",
+  "pos": "noun",
+  "meaningVi": "thí nghiệm",
+  "meaningEn": "a scientific test",
+  "level": "B1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "Students did an experiment in the lab.",
+    "vi": "Học sinh làm thí nghiệm trong phòng lab."
+   }
+  ],
+  "synonyms": [
+   "test",
+   "trial"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "carry out an experiment"
+  ],
+  "academic": false
+ },
+ {
+  "word": "research",
+  "phonetic": "/rɪˈsɜːtʃ/",
+  "pos": "noun",
+  "meaningVi": "nghiên cứu",
+  "meaningEn": "careful study to find new facts",
+  "level": "B1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "Research shows that sleep improves memory.",
+    "vi": "Nghiên cứu cho thấy giấc ngủ cải thiện trí nhớ."
+   }
+  ],
+  "synonyms": [
+   "study",
+   "investigation"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "carry out research",
+   "research shows"
+  ],
+  "academic": false
+ },
+ {
+  "word": "crime",
+  "phonetic": "/kraɪm/",
+  "pos": "noun",
+  "meaningVi": "tội phạm, tội ác",
+  "meaningEn": "an illegal action",
+  "level": "B1",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Crime rates have fallen in the city.",
+    "vi": "Tỷ lệ tội phạm ở thành phố đã giảm."
+   }
+  ],
+  "synonyms": [
+   "offence"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "commit a crime",
+   "crime rate"
+  ],
+  "academic": false
+ },
+ {
+  "word": "punishment",
+  "phonetic": "/ˈpʌnɪʃmənt/",
+  "pos": "noun",
+  "meaningVi": "hình phạt",
+  "meaningEn": "a penalty for doing something wrong",
+  "level": "B1",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "The punishment should fit the crime.",
+    "vi": "Hình phạt nên tương xứng với tội."
+   }
+  ],
+  "synonyms": [
+   "penalty"
+  ],
+  "antonyms": [
+   "reward"
+  ],
+  "collocations": [
+   "harsh punishment",
+   "capital punishment"
+  ],
+  "academic": false
+ },
+ {
+  "word": "international",
+  "phonetic": "/ˌɪntəˈnæʃnəl/",
+  "pos": "adjective",
+  "meaningVi": "quốc tế",
+  "meaningEn": "involving more than one country",
+  "level": "B1",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "English is an international language.",
+    "vi": "Tiếng Anh là ngôn ngữ quốc tế."
+   }
+  ],
+  "synonyms": [
+   "global"
+  ],
+  "antonyms": [
+   "national",
+   "local"
+  ],
+  "collocations": [
+   "international trade",
+   "international students"
+  ],
+  "academic": false
+ },
+ {
+  "word": "trade",
+  "phonetic": "/treɪd/",
+  "pos": "noun",
+  "meaningVi": "thương mại",
+  "meaningEn": "buying and selling goods between countries",
+  "level": "B1",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "Vietnam's trade with Europe is growing.",
+    "vi": "Thương mại của Việt Nam với châu Âu đang tăng."
+   }
+  ],
+  "synonyms": [
+   "commerce"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "international trade",
+   "free trade"
+  ],
+  "academic": false
+ },
+ {
+  "word": "vocational",
+  "phonetic": "/vəʊˈkeɪʃənl/",
+  "pos": "adjective",
+  "meaningVi": "(thuộc) nghề nghiệp",
+  "meaningEn": "relating to skills for a particular job",
+  "level": "B2",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "Vocational training helps young people find jobs.",
+    "vi": "Đào tạo nghề giúp người trẻ tìm việc."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "academic"
+  ],
+  "collocations": [
+   "vocational training",
+   "vocational school"
+  ],
+  "academic": false
+ },
+ {
+  "word": "compulsory",
+  "phonetic": "/kəmˈpʌlsəri/",
+  "pos": "adjective",
+  "meaningVi": "bắt buộc",
+  "meaningEn": "required by law or a rule",
+  "level": "B2",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "English is a compulsory subject.",
+    "vi": "Tiếng Anh là môn học bắt buộc."
+   }
+  ],
+  "synonyms": [
+   "mandatory",
+   "obligatory"
+  ],
+  "antonyms": [
+   "optional",
+   "voluntary"
+  ],
+  "collocations": [
+   "compulsory education",
+   "compulsory subject"
+  ],
+  "academic": false
+ },
+ {
+  "word": "critical thinking",
+  "phonetic": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/",
+  "pos": "noun",
+  "meaningVi": "tư duy phản biện",
+  "meaningEn": "the ability to analyse information objectively",
+  "level": "B2",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "Schools should develop critical thinking.",
+    "vi": "Nhà trường nên phát triển tư duy phản biện."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "rote learning"
+  ],
+  "collocations": [
+   "develop critical thinking"
+  ],
+  "academic": false
+ },
+ {
+  "word": "deforestation",
+  "phonetic": "/diːˌfɒrɪˈsteɪʃn/",
+  "pos": "noun",
+  "meaningVi": "nạn phá rừng",
+  "meaningEn": "cutting down large areas of forest",
+  "level": "B2",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Deforestation destroys wildlife habitats.",
+    "vi": "Phá rừng phá hủy môi trường sống của động vật hoang dã."
+   }
+  ],
+  "synonyms": [
+   "logging"
+  ],
+  "antonyms": [
+   "reforestation"
+  ],
+  "collocations": [
+   "cause deforestation",
+   "tackle deforestation"
+  ],
+  "academic": false
+ },
+ {
+  "word": "sustainable",
+  "phonetic": "/səˈsteɪnəbl/",
+  "pos": "adjective",
+  "meaningVi": "bền vững",
+  "meaningEn": "able to continue without harming the environment",
+  "level": "B2",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "We need more sustainable transport.",
+    "vi": "Chúng ta cần giao thông bền vững hơn."
+   }
+  ],
+  "synonyms": [
+   "eco-friendly"
+  ],
+  "antonyms": [
+   "unsustainable"
+  ],
+  "collocations": [
+   "sustainable development",
+   "sustainable energy"
+  ],
+  "academic": false
+ },
+ {
+  "word": "emission",
+  "phonetic": "/iˈmɪʃn/",
+  "pos": "noun",
+  "meaningVi": "khí thải",
+  "meaningEn": "gas sent out into the air",
+  "level": "B2",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Cars are a major source of carbon emissions.",
+    "vi": "Ô tô là nguồn khí thải carbon lớn."
+   }
+  ],
+  "synonyms": [
+   "discharge"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "carbon emissions",
+   "reduce emissions"
+  ],
+  "academic": false
+ },
+ {
+  "word": "endangered",
+  "phonetic": "/ɪnˈdeɪndʒəd/",
+  "pos": "adjective",
+  "meaningVi": "có nguy cơ tuyệt chủng",
+  "meaningEn": "at risk of no longer existing",
+  "level": "B2",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "The Saola is an endangered species.",
+    "vi": "Sao la là loài có nguy cơ tuyệt chủng."
+   }
+  ],
+  "synonyms": [
+   "threatened"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "endangered species",
+   "critically endangered"
+  ],
+  "academic": false
+ },
+ {
+  "word": "innovation",
+  "phonetic": "/ˌɪnəˈveɪʃn/",
+  "pos": "noun",
+  "meaningVi": "sự đổi mới",
+  "meaningEn": "a new idea, method or product",
+  "level": "B2",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Technological innovation drives economic growth.",
+    "vi": "Đổi mới công nghệ thúc đẩy tăng trưởng kinh tế."
+   }
+  ],
+  "synonyms": [
+   "invention"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "technological innovation",
+   "encourage innovation"
+  ],
+  "academic": false
+ },
+ {
+  "word": "artificial intelligence",
+  "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+  "pos": "noun",
+  "meaningVi": "trí tuệ nhân tạo",
+  "meaningEn": "computer systems that can perform tasks needing human intelligence",
+  "level": "B2",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Artificial intelligence may replace some jobs.",
+    "vi": "Trí tuệ nhân tạo có thể thay thế một số công việc."
+   }
+  ],
+  "synonyms": [
+   "AI"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "use artificial intelligence",
+   "advances in artificial intelligence"
+  ],
+  "academic": false
+ },
+ {
+  "word": "addiction",
+  "phonetic": "/əˈdɪkʃn/",
+  "pos": "noun",
+  "meaningVi": "sự nghiện",
+  "meaningEn": "being unable to stop doing something harmful",
+  "level": "B2",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Smartphone addiction affects sleep.",
+    "vi": "Nghiện điện thoại ảnh hưởng đến giấc ngủ."
+   }
+  ],
+  "synonyms": [
+   "dependence"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "internet addiction",
+   "gaming addiction"
+  ],
+  "academic": false
+ },
+ {
+  "word": "privacy",
+  "phonetic": "/ˈprɪvəsi/",
+  "pos": "noun",
+  "meaningVi": "quyền riêng tư",
+  "meaningEn": "the right to keep personal matters secret",
+  "level": "B2",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "Social networks raise privacy concerns.",
+    "vi": "Mạng xã hội làm dấy lên lo ngại về quyền riêng tư."
+   }
+  ],
+  "synonyms": [
+   "confidentiality"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "invasion of privacy",
+   "protect privacy"
+  ],
+  "academic": false
+ },
+ {
+  "word": "sedentary",
+  "phonetic": "/ˈsedntri/",
+  "pos": "adjective",
+  "meaningVi": "ít vận động",
+  "meaningEn": "involving a lot of sitting",
+  "level": "B2",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "A sedentary lifestyle increases health risks.",
+    "vi": "Lối sống ít vận động làm tăng nguy cơ sức khỏe."
+   }
+  ],
+  "synonyms": [
+   "inactive"
+  ],
+  "antonyms": [
+   "active"
+  ],
+  "collocations": [
+   "sedentary lifestyle"
+  ],
+  "academic": false
+ },
+ {
+  "word": "well-being",
+  "phonetic": "/ˈwel biːɪŋ/",
+  "pos": "noun",
+  "meaningVi": "sức khỏe và hạnh phúc",
+  "meaningEn": "the state of being comfortable, healthy and happy",
+  "level": "B2",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Exercise improves mental well-being.",
+    "vi": "Tập thể dục cải thiện sức khỏe tinh thần."
+   }
+  ],
+  "synonyms": [
+   "welfare",
+   "wellness"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "mental well-being",
+   "physical well-being"
+  ],
+  "academic": false
+ },
+ {
+  "word": "healthcare",
+  "phonetic": "/ˈhelθkeər/",
+  "pos": "noun",
+  "meaningVi": "chăm sóc sức khỏe",
+  "meaningEn": "medical services",
+  "level": "B2",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Everyone should have access to healthcare.",
+    "vi": "Ai cũng nên được tiếp cận dịch vụ y tế."
+   }
+  ],
+  "synonyms": [
+   "medical care"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "access to healthcare",
+   "healthcare system"
+  ],
+  "academic": false
+ },
+ {
+  "word": "inequality",
+  "phonetic": "/ˌɪnɪˈkwɒləti/",
+  "pos": "noun",
+  "meaningVi": "sự bất bình đẳng",
+  "meaningEn": "unfair differences between groups",
+  "level": "B2",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Income inequality is growing.",
+    "vi": "Bất bình đẳng thu nhập đang tăng."
+   }
+  ],
+  "synonyms": [
+   "disparity"
+  ],
+  "antonyms": [
+   "equality"
+  ],
+  "collocations": [
+   "social inequality",
+   "reduce inequality"
+  ],
+  "academic": false
+ },
+ {
+  "word": "urbanisation",
+  "phonetic": "/ˌɜːbənaɪˈzeɪʃn/",
+  "pos": "noun",
+  "meaningVi": "đô thị hóa",
+  "meaningEn": "the growth of cities",
+  "level": "B2",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Rapid urbanisation causes housing shortages.",
+    "vi": "Đô thị hóa nhanh gây thiếu nhà ở."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "rapid urbanisation"
+  ],
+  "academic": false
+ },
+ {
+  "word": "generation gap",
+  "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+  "pos": "noun",
+  "meaningVi": "khoảng cách thế hệ",
+  "meaningEn": "differences between young and old people",
+  "level": "B2",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Technology has widened the generation gap.",
+    "vi": "Công nghệ đã nới rộng khoảng cách thế hệ."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "bridge the generation gap"
+  ],
+  "academic": false
+ },
+ {
+  "word": "productivity",
+  "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+  "pos": "noun",
+  "meaningVi": "năng suất",
+  "meaningEn": "the rate at which work is done",
+  "level": "B2",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "Flexible hours can increase productivity.",
+    "vi": "Giờ làm linh hoạt có thể tăng năng suất."
+   }
+  ],
+  "synonyms": [
+   "efficiency"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "increase productivity",
+   "labour productivity"
+  ],
+  "academic": false
+ },
+ {
+  "word": "remote work",
+  "phonetic": "/rɪˌməʊt ˈwɜːk/",
+  "pos": "noun",
+  "meaningVi": "làm việc từ xa",
+  "meaningEn": "working from home or outside the office",
+  "level": "B2",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "Remote work saves commuting time.",
+    "vi": "Làm việc từ xa tiết kiệm thời gian đi lại."
+   }
+  ],
+  "synonyms": [
+   "teleworking"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "switch to remote work"
+  ],
+  "academic": false
+ },
+ {
+  "word": "work-life balance",
+  "phonetic": "/ˌwɜːk laɪf ˈbæləns/",
+  "pos": "noun",
+  "meaningVi": "cân bằng công việc và cuộc sống",
+  "meaningEn": "time divided between work and personal life",
+  "level": "B2",
+  "topic": "work",
+  "examples": [
+   {
+    "sentence": "A good work-life balance reduces stress.",
+    "vi": "Cân bằng công việc – cuộc sống tốt giúp giảm căng thẳng."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "achieve work-life balance"
+  ],
+  "academic": false
+ },
+ {
+  "word": "entrepreneur",
+  "phonetic": "/ˌɒntrəprəˈnɜːr/",
+  "pos": "noun",
+  "meaningVi": "doanh nhân khởi nghiệp",
+  "meaningEn": "a person who starts a business",
+  "level": "B2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Young entrepreneurs need start-up funding.",
+    "vi": "Doanh nhân trẻ cần vốn khởi nghiệp."
+   }
+  ],
+  "synonyms": [
+   "businessperson"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "young entrepreneur",
+   "successful entrepreneur"
+  ],
+  "academic": false
+ },
+ {
+  "word": "consumer",
+  "phonetic": "/kənˈsjuːmər/",
+  "pos": "noun",
+  "meaningVi": "người tiêu dùng",
+  "meaningEn": "a person who buys goods",
+  "level": "B2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Consumers prefer cheaper products.",
+    "vi": "Người tiêu dùng chuộng sản phẩm rẻ hơn."
+   }
+  ],
+  "synonyms": [
+   "buyer",
+   "customer"
+  ],
+  "antonyms": [
+   "producer"
+  ],
+  "collocations": [
+   "consumer demand",
+   "consumer goods"
+  ],
+  "academic": false
+ },
+ {
+  "word": "revenue",
+  "phonetic": "/ˈrevənjuː/",
+  "pos": "noun",
+  "meaningVi": "doanh thu",
+  "meaningEn": "income from business",
+  "level": "B2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Online sales increased the company's revenue.",
+    "vi": "Bán hàng trực tuyến tăng doanh thu công ty."
+   }
+  ],
+  "synonyms": [
+   "income",
+   "turnover"
+  ],
+  "antonyms": [
+   "expenditure"
+  ],
+  "collocations": [
+   "generate revenue",
+   "tax revenue"
+  ],
+  "academic": false
+ },
+ {
+  "word": "mass tourism",
+  "phonetic": "/ˌmæs ˈtʊərɪzəm/",
+  "pos": "noun",
+  "meaningVi": "du lịch đại trà",
+  "meaningEn": "large numbers of people visiting the same places",
+  "level": "B2",
+  "topic": "travel",
+  "examples": [
+   {
+    "sentence": "Mass tourism can damage natural sites.",
+    "vi": "Du lịch đại trà có thể gây hại cho các khu tự nhiên."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [
+   "ecotourism"
+  ],
+  "collocations": [
+   "negative effects of mass tourism"
+  ],
+  "academic": false
+ },
+ {
+  "word": "cultural identity",
+  "phonetic": "/ˌkʌltʃərəl aɪˈdentəti/",
+  "pos": "noun",
+  "meaningVi": "bản sắc văn hóa",
+  "meaningEn": "the feeling of belonging to a culture",
+  "level": "B2",
+  "topic": "culture",
+  "examples": [
+   {
+    "sentence": "Language is part of cultural identity.",
+    "vi": "Ngôn ngữ là một phần của bản sắc văn hóa."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "preserve cultural identity",
+   "lose cultural identity"
+  ],
+  "academic": false
+ },
+ {
+  "word": "preserve",
+  "phonetic": "/prɪˈzɜːv/",
+  "pos": "verb",
+  "meaningVi": "bảo tồn",
+  "meaningEn": "to keep something in its original state",
+  "level": "B2",
+  "topic": "culture",
+  "examples": [
+   {
+    "sentence": "We should preserve traditional crafts.",
+    "vi": "Chúng ta nên bảo tồn nghề thủ công truyền thống."
+   }
+  ],
+  "synonyms": [
+   "conserve",
+   "protect"
+  ],
+  "antonyms": [
+   "destroy"
+  ],
+  "collocations": [
+   "preserve traditions",
+   "preserve heritage"
+  ],
+  "academic": false
+ },
+ {
+  "word": "policy",
+  "phonetic": "/ˈpɒləsi/",
+  "pos": "noun",
+  "meaningVi": "chính sách",
+  "meaningEn": "a plan of action adopted by a government",
+  "level": "B2",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "The new policy aims to reduce traffic.",
+    "vi": "Chính sách mới nhằm giảm ùn tắc giao thông."
+   }
+  ],
+  "synonyms": [
+   "strategy"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "government policy",
+   "introduce a policy"
+  ],
+  "academic": false
+ },
+ {
+  "word": "invest",
+  "phonetic": "/ɪnˈvest/",
+  "pos": "verb",
+  "meaningVi": "đầu tư",
+  "meaningEn": "to put money into something to improve it",
+  "level": "B2",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "The government should invest in public transport.",
+    "vi": "Chính phủ nên đầu tư vào giao thông công cộng."
+   }
+  ],
+  "synonyms": [
+   "fund"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "invest in education",
+   "invest money"
+  ],
+  "academic": false
+ },
+ {
+  "word": "regulation",
+  "phonetic": "/ˌreɡjuˈleɪʃn/",
+  "pos": "noun",
+  "meaningVi": "quy định",
+  "meaningEn": "an official rule",
+  "level": "B2",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "Stricter regulations on factories are needed.",
+    "vi": "Cần có quy định chặt chẽ hơn với nhà máy."
+   }
+  ],
+  "synonyms": [
+   "rule",
+   "control"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "strict regulations",
+   "safety regulations"
+  ],
+  "academic": false
+ },
+ {
+  "word": "discovery",
+  "phonetic": "/dɪˈskʌvəri/",
+  "pos": "noun",
+  "meaningVi": "sự phát hiện",
+  "meaningEn": "finding something new",
+  "level": "B2",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "The discovery of penicillin saved millions of lives.",
+    "vi": "Việc phát hiện penicillin đã cứu hàng triệu người."
+   }
+  ],
+  "synonyms": [
+   "finding"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "scientific discovery",
+   "make a discovery"
+  ],
+  "academic": false
+ },
+ {
+  "word": "evidence",
+  "phonetic": "/ˈevɪdəns/",
+  "pos": "noun",
+  "meaningVi": "bằng chứng",
+  "meaningEn": "facts showing something is true",
+  "level": "B2",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "There is strong evidence that smoking causes cancer.",
+    "vi": "Có bằng chứng rõ ràng rằng hút thuốc gây ung thư."
+   }
+  ],
+  "synonyms": [
+   "proof"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "scientific evidence",
+   "provide evidence"
+  ],
+  "academic": false
+ },
+ {
+  "word": "offender",
+  "phonetic": "/əˈfendər/",
+  "pos": "noun",
+  "meaningVi": "người phạm tội",
+  "meaningEn": "a person who commits a crime",
+  "level": "B2",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Young offenders need education, not just prison.",
+    "vi": "Người phạm tội trẻ tuổi cần được giáo dục, không chỉ bị giam."
+   }
+  ],
+  "synonyms": [
+   "criminal"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "young offender",
+   "repeat offender"
+  ],
+  "academic": false
+ },
+ {
+  "word": "rehabilitation",
+  "phonetic": "/ˌriːəˌbɪlɪˈteɪʃn/",
+  "pos": "noun",
+  "meaningVi": "sự cải tạo, phục hồi",
+  "meaningEn": "helping someone return to normal life",
+  "level": "B2",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Prisons should focus on rehabilitation.",
+    "vi": "Nhà tù nên chú trọng cải tạo."
+   }
+  ],
+  "synonyms": [
+   "reform"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "rehabilitation programme"
+  ],
+  "academic": false
+ },
+ {
+  "word": "deter",
+  "phonetic": "/dɪˈtɜːr/",
+  "pos": "verb",
+  "meaningVi": "ngăn chặn, răn đe",
+  "meaningEn": "to discourage someone from doing something",
+  "level": "B2",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Heavy fines deter people from speeding.",
+    "vi": "Phạt nặng răn đe người ta chạy quá tốc độ."
+   }
+  ],
+  "synonyms": [
+   "discourage",
+   "prevent"
+  ],
+  "antonyms": [
+   "encourage"
+  ],
+  "collocations": [
+   "deter crime"
+  ],
+  "academic": false
+ },
+ {
+  "word": "multinational",
+  "phonetic": "/ˌmʌltiˈnæʃnəl/",
+  "pos": "adjective",
+  "meaningVi": "đa quốc gia",
+  "meaningEn": "operating in many countries",
+  "level": "B2",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "Multinational companies employ millions of workers.",
+    "vi": "Các công ty đa quốc gia thuê hàng triệu lao động."
+   }
+  ],
+  "synonyms": [
+   "global"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "multinational company",
+   "multinational corporation"
+  ],
+  "academic": false
+ },
+ {
+  "word": "interconnected",
+  "phonetic": "/ˌɪntəkəˈnektɪd/",
+  "pos": "adjective",
+  "meaningVi": "liên kết với nhau",
+  "meaningEn": "connected to each other",
+  "level": "B2",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "The world economy is highly interconnected.",
+    "vi": "Nền kinh tế thế giới liên kết chặt chẽ."
+   }
+  ],
+  "synonyms": [
+   "linked"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "increasingly interconnected"
+  ],
+  "academic": false
+ },
+ {
+  "word": "detrimental",
+  "phonetic": "/ˌdetrɪˈmentl/",
+  "pos": "adjective",
+  "meaningVi": "có hại",
+  "meaningEn": "causing harm",
+  "level": "C1",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Too much screen time is detrimental to children's eyesight.",
+    "vi": "Dùng màn hình quá nhiều có hại cho thị lực của trẻ."
+   }
+  ],
+  "synonyms": [
+   "harmful",
+   "damaging"
+  ],
+  "antonyms": [
+   "beneficial"
+  ],
+  "collocations": [
+   "detrimental effect",
+   "detrimental to"
+  ],
+  "academic": false
+ },
+ {
+  "word": "exacerbate",
+  "phonetic": "/ɪɡˈzæsəbeɪt/",
+  "pos": "verb",
+  "meaningVi": "làm trầm trọng thêm",
+  "meaningEn": "to make a problem worse",
+  "level": "C1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Building more roads may exacerbate congestion.",
+    "vi": "Xây thêm đường có thể làm tắc nghẽn trầm trọng hơn."
+   }
+  ],
+  "synonyms": [
+   "worsen",
+   "aggravate"
+  ],
+  "antonyms": [
+   "alleviate"
+  ],
+  "collocations": [
+   "exacerbate the problem"
+  ],
+  "academic": false
+ },
+ {
+  "word": "alleviate",
+  "phonetic": "/əˈliːvieɪt/",
+  "pos": "verb",
+  "meaningVi": "làm giảm bớt",
+  "meaningEn": "to make a problem less severe",
+  "level": "C1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Public housing can alleviate poverty.",
+    "vi": "Nhà ở xã hội có thể giảm bớt nghèo đói."
+   }
+  ],
+  "synonyms": [
+   "ease",
+   "relieve"
+  ],
+  "antonyms": [
+   "exacerbate"
+  ],
+  "collocations": [
+   "alleviate poverty",
+   "alleviate pressure"
+  ],
+  "academic": false
+ },
+ {
+  "word": "mitigate",
+  "phonetic": "/ˈmɪtɪɡeɪt/",
+  "pos": "verb",
+  "meaningVi": "giảm nhẹ",
+  "meaningEn": "to reduce the harmful effects of something",
+  "level": "C1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Planting trees helps mitigate climate change.",
+    "vi": "Trồng cây giúp giảm nhẹ biến đổi khí hậu."
+   }
+  ],
+  "synonyms": [
+   "reduce",
+   "lessen"
+  ],
+  "antonyms": [
+   "intensify"
+  ],
+  "collocations": [
+   "mitigate the effects",
+   "mitigate risks"
+  ],
+  "academic": false
+ },
+ {
+  "word": "unprecedented",
+  "phonetic": "/ʌnˈpresɪdentɪd/",
+  "pos": "adjective",
+  "meaningVi": "chưa từng có",
+  "meaningEn": "never having happened before",
+  "level": "C1",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "The pandemic caused unprecedented disruption.",
+    "vi": "Đại dịch gây gián đoạn chưa từng có."
+   }
+  ],
+  "synonyms": [
+   "unparalleled"
+  ],
+  "antonyms": [
+   "common"
+  ],
+  "collocations": [
+   "unprecedented growth",
+   "unprecedented scale"
+  ],
+  "academic": false
+ },
+ {
+  "word": "disparity",
+  "phonetic": "/dɪˈspærəti/",
+  "pos": "noun",
+  "meaningVi": "sự chênh lệch",
+  "meaningEn": "a large difference",
+  "level": "C1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "There is a disparity between urban and rural incomes.",
+    "vi": "Có sự chênh lệch giữa thu nhập thành thị và nông thôn."
+   }
+  ],
+  "synonyms": [
+   "gap",
+   "inequality"
+  ],
+  "antonyms": [
+   "equality"
+  ],
+  "collocations": [
+   "income disparity",
+   "regional disparity"
+  ],
+  "academic": true
+ },
+ {
+  "word": "infrastructure",
+  "phonetic": "/ˈɪnfrəstrʌktʃər/",
+  "pos": "noun",
+  "meaningVi": "cơ sở hạ tầng",
+  "meaningEn": "basic systems such as roads, power and water",
+  "level": "C1",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "Investment in infrastructure creates jobs.",
+    "vi": "Đầu tư vào cơ sở hạ tầng tạo việc làm."
+   }
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "collocations": [
+   "transport infrastructure",
+   "invest in infrastructure"
+  ],
+  "academic": true
+ },
+ {
+  "word": "legislation",
+  "phonetic": "/ˌledʒɪsˈleɪʃn/",
+  "pos": "noun",
+  "meaningVi": "pháp luật, đạo luật",
+  "meaningEn": "laws made by a government",
+  "level": "C1",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "New legislation bans single-use plastics.",
+    "vi": "Luật mới cấm đồ nhựa dùng một lần."
+   }
+  ],
+  "synonyms": [
+   "law"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "introduce legislation",
+   "pass legislation"
+  ],
+  "academic": true
+ },
+ {
+  "word": "proliferation",
+  "phonetic": "/prəˌlɪfəˈreɪʃn/",
+  "pos": "noun",
+  "meaningVi": "sự gia tăng nhanh",
+  "meaningEn": "a rapid increase in number",
+  "level": "C1",
+  "topic": "technology",
+  "examples": [
+   {
+    "sentence": "The proliferation of smartphones changed how we read news.",
+    "vi": "Sự bùng nổ điện thoại thông minh thay đổi cách chúng ta đọc tin."
+   }
+  ],
+  "synonyms": [
+   "spread",
+   "growth"
+  ],
+  "antonyms": [
+   "decline"
+  ],
+  "collocations": [
+   "the proliferation of"
+  ],
+  "academic": false
+ },
+ {
+  "word": "homogenisation",
+  "phonetic": "/həˌmɒdʒənaɪˈzeɪʃn/",
+  "pos": "noun",
+  "meaningVi": "sự đồng nhất hóa",
+  "meaningEn": "making things the same",
+  "level": "C1",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "Globalisation may lead to cultural homogenisation.",
+    "vi": "Toàn cầu hóa có thể dẫn đến đồng nhất văn hóa."
+   }
+  ],
+  "synonyms": [
+   "standardisation"
+  ],
+  "antonyms": [
+   "diversity"
+  ],
+  "collocations": [
+   "cultural homogenisation"
+  ],
+  "academic": false
+ },
+ {
+  "word": "empirical",
+  "phonetic": "/ɪmˈpɪrɪkl/",
+  "pos": "adjective",
+  "meaningVi": "thực nghiệm",
+  "meaningEn": "based on observation or experiment",
+  "level": "C1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "The theory lacks empirical evidence.",
+    "vi": "Lý thuyết này thiếu bằng chứng thực nghiệm."
+   }
+  ],
+  "synonyms": [
+   "experimental"
+  ],
+  "antonyms": [
+   "theoretical"
+  ],
+  "collocations": [
+   "empirical evidence",
+   "empirical research"
+  ],
+  "academic": true
+ },
+ {
+  "word": "hypothesis",
+  "phonetic": "/haɪˈpɒθəsɪs/",
+  "pos": "noun",
+  "meaningVi": "giả thuyết",
+  "meaningEn": "an idea that can be tested",
+  "level": "C1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "The experiment confirmed the hypothesis.",
+    "vi": "Thí nghiệm đã xác nhận giả thuyết."
+   }
+  ],
+  "synonyms": [
+   "theory"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "test a hypothesis",
+   "support a hypothesis"
+  ],
+  "academic": true
+ },
+ {
+  "word": "recidivism",
+  "phonetic": "/rɪˈsɪdɪvɪzəm/",
+  "pos": "noun",
+  "meaningVi": "tái phạm",
+  "meaningEn": "the tendency to commit crimes again",
+  "level": "C1",
+  "topic": "crime",
+  "examples": [
+   {
+    "sentence": "Education programmes reduce recidivism.",
+    "vi": "Các chương trình giáo dục giảm tỷ lệ tái phạm."
+   }
+  ],
+  "synonyms": [
+   "reoffending"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "reduce recidivism",
+   "recidivism rate"
+  ],
+  "academic": false
+ },
+ {
+  "word": "lucrative",
+  "phonetic": "/ˈluːkrətɪv/",
+  "pos": "adjective",
+  "meaningVi": "sinh lợi",
+  "meaningEn": "producing a lot of money",
+  "level": "C1",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Tourism is a lucrative industry.",
+    "vi": "Du lịch là ngành sinh lời."
+   }
+  ],
+  "synonyms": [
+   "profitable"
+  ],
+  "antonyms": [
+   "unprofitable"
+  ],
+  "collocations": [
+   "lucrative business",
+   "lucrative contract"
+  ],
+  "academic": false
+ },
+ {
+  "word": "outweigh",
+  "phonetic": "/ˌaʊtˈweɪ/",
+  "pos": "verb",
+  "meaningVi": "lớn hơn, vượt trội hơn",
+  "meaningEn": "to be more important than",
+  "level": "C1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "The benefits outweigh the drawbacks.",
+    "vi": "Lợi ích lớn hơn bất lợi."
+   }
+  ],
+  "synonyms": [
+   "exceed"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "outweigh the disadvantages"
+  ],
+  "academic": false
+ },
+ {
+  "word": "significant",
+  "phonetic": "/sɪɡˈnɪfɪkənt/",
+  "pos": "adjective",
+  "meaningVi": "đáng kể",
+  "meaningEn": "large or important enough to be noticed",
+  "level": "B1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "There was a significant increase in sales.",
+    "vi": "Doanh số tăng đáng kể."
+   }
+  ],
+  "synonyms": [
+   "considerable",
+   "substantial"
+  ],
+  "antonyms": [
+   "insignificant"
+  ],
+  "collocations": [
+   "significant increase",
+   "significant impact"
+  ],
+  "academic": true
+ },
+ {
+  "word": "analyse",
+  "phonetic": "/ˈænəlaɪz/",
+  "pos": "verb",
+  "meaningVi": "phân tích",
+  "meaningEn": "to examine something in detail",
+  "level": "B1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "Researchers analysed the data carefully.",
+    "vi": "Các nhà nghiên cứu đã phân tích dữ liệu kỹ lưỡng."
+   }
+  ],
+  "synonyms": [
+   "examine",
+   "study"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "analyse data",
+   "analyse results"
+  ],
+  "academic": true
+ },
+ {
+  "word": "factor",
+  "phonetic": "/ˈfæktər/",
+  "pos": "noun",
+  "meaningVi": "yếu tố",
+  "meaningEn": "something that influences a result",
+  "level": "B1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Cost is a key factor in choosing a university.",
+    "vi": "Chi phí là yếu tố then chốt khi chọn đại học."
+   }
+  ],
+  "synonyms": [
+   "element",
+   "cause"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "key factor",
+   "contributing factor"
+  ],
+  "academic": true
+ },
+ {
+  "word": "approach",
+  "phonetic": "/əˈprəʊtʃ/",
+  "pos": "noun",
+  "meaningVi": "cách tiếp cận",
+  "meaningEn": "a way of dealing with something",
+  "level": "B1",
+  "topic": "education",
+  "examples": [
+   {
+    "sentence": "We need a new approach to teaching maths.",
+    "vi": "Chúng ta cần cách tiếp cận mới trong dạy toán."
+   }
+  ],
+  "synonyms": [
+   "method",
+   "strategy"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "different approach",
+   "take an approach"
+  ],
+  "academic": true
+ },
+ {
+  "word": "benefit",
+  "phonetic": "/ˈbenɪfɪt/",
+  "pos": "noun",
+  "meaningVi": "lợi ích",
+  "meaningEn": "an advantage",
+  "level": "B1",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "The benefits of exercise are well known.",
+    "vi": "Lợi ích của tập thể dục ai cũng biết."
+   }
+  ],
+  "synonyms": [
+   "advantage"
+  ],
+  "antonyms": [
+   "drawback",
+   "disadvantage"
+  ],
+  "collocations": [
+   "bring benefits",
+   "benefit from"
+  ],
+  "academic": true
+ },
+ {
+  "word": "impact",
+  "phonetic": "/ˈɪmpækt/",
+  "pos": "noun",
+  "meaningVi": "tác động",
+  "meaningEn": "a strong effect",
+  "level": "B1",
+  "topic": "environment",
+  "examples": [
+   {
+    "sentence": "Tourism has a negative impact on the environment.",
+    "vi": "Du lịch có tác động tiêu cực đến môi trường."
+   }
+  ],
+  "synonyms": [
+   "effect",
+   "influence"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "negative impact",
+   "have an impact on"
+  ],
+  "academic": true
+ },
+ {
+  "word": "contribute",
+  "phonetic": "/kənˈtrɪbjuːt/",
+  "pos": "verb",
+  "meaningVi": "góp phần",
+  "meaningEn": "to help cause something",
+  "level": "B2",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Many factors contribute to obesity.",
+    "vi": "Nhiều yếu tố góp phần gây béo phì."
+   }
+  ],
+  "synonyms": [
+   "add to"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "contribute to",
+   "contribute significantly"
+  ],
+  "academic": true
+ },
+ {
+  "word": "decline",
+  "phonetic": "/dɪˈklaɪn/",
+  "pos": "verb",
+  "meaningVi": "giảm",
+  "meaningEn": "to become smaller or fewer",
+  "level": "B2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "The number of visitors declined in 2020.",
+    "vi": "Số du khách giảm vào năm 2020."
+   }
+  ],
+  "synonyms": [
+   "decrease",
+   "fall"
+  ],
+  "antonyms": [
+   "increase",
+   "rise"
+  ],
+  "collocations": [
+   "decline sharply",
+   "steady decline"
+  ],
+  "academic": true
+ },
+ {
+  "word": "fluctuate",
+  "phonetic": "/ˈflʌktʃueɪt/",
+  "pos": "verb",
+  "meaningVi": "dao động",
+  "meaningEn": "to change frequently up and down",
+  "level": "B2",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "Oil prices fluctuated throughout the year.",
+    "vi": "Giá dầu dao động suốt năm."
+   }
+  ],
+  "synonyms": [
+   "vary"
+  ],
+  "antonyms": [
+   "stabilise"
+  ],
+  "collocations": [
+   "fluctuate wildly",
+   "fluctuate between"
+  ],
+  "academic": true
+ },
+ {
+  "word": "consequence",
+  "phonetic": "/ˈkɒnsɪkwəns/",
+  "pos": "noun",
+  "meaningVi": "hậu quả",
+  "meaningEn": "a result of an action",
+  "level": "B2",
+  "topic": "society",
+  "examples": [
+   {
+    "sentence": "Pollution has serious consequences for health.",
+    "vi": "Ô nhiễm gây hậu quả nghiêm trọng cho sức khỏe."
+   }
+  ],
+  "synonyms": [
+   "result",
+   "outcome"
+  ],
+  "antonyms": [
+   "cause"
+  ],
+  "collocations": [
+   "serious consequences",
+   "as a consequence"
+  ],
+  "academic": true
+ },
+ {
+  "word": "sufficient",
+  "phonetic": "/səˈfɪʃnt/",
+  "pos": "adjective",
+  "meaningVi": "đủ",
+  "meaningEn": "enough",
+  "level": "B2",
+  "topic": "health",
+  "examples": [
+   {
+    "sentence": "Children need sufficient sleep.",
+    "vi": "Trẻ em cần ngủ đủ."
+   }
+  ],
+  "synonyms": [
+   "adequate",
+   "enough"
+  ],
+  "antonyms": [
+   "insufficient"
+  ],
+  "collocations": [
+   "sufficient evidence",
+   "sufficient time"
+  ],
+  "academic": true
+ },
+ {
+  "word": "allocate",
+  "phonetic": "/ˈæləkeɪt/",
+  "pos": "verb",
+  "meaningVi": "phân bổ",
+  "meaningEn": "to give resources for a purpose",
+  "level": "B2",
+  "topic": "government",
+  "examples": [
+   {
+    "sentence": "The city allocated more money to parks.",
+    "vi": "Thành phố phân bổ thêm ngân sách cho công viên."
+   }
+  ],
+  "synonyms": [
+   "assign",
+   "distribute"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "allocate funds",
+   "allocate resources"
+  ],
+  "academic": true
+ },
+ {
+  "word": "phenomenon",
+  "phonetic": "/fəˈnɒmɪnən/",
+  "pos": "noun",
+  "meaningVi": "hiện tượng",
+  "meaningEn": "a fact or event that can be observed",
+  "level": "C1",
+  "topic": "science",
+  "examples": [
+   {
+    "sentence": "Urban heat islands are a common phenomenon.",
+    "vi": "Đảo nhiệt đô thị là hiện tượng phổ biến."
+   }
+  ],
+  "synonyms": [
+   "occurrence"
+  ],
+  "antonyms": [],
+  "collocations": [
+   "social phenomenon",
+   "natural phenomenon"
+  ],
+  "academic": true
+ },
+ {
+  "word": "substantial",
+  "phonetic": "/səbˈstænʃl/",
+  "pos": "adjective",
+  "meaningVi": "đáng kể, lớn",
+  "meaningEn": "large in amount",
+  "level": "C1",
+  "topic": "business",
+  "examples": [
+   {
+    "sentence": "The project requires substantial investment.",
+    "vi": "Dự án cần khoản đầu tư lớn."
+   }
+  ],
+  "synonyms": [
+   "considerable",
+   "significant"
+  ],
+  "antonyms": [
+   "minor"
+  ],
+  "collocations": [
+   "substantial amount",
+   "substantial increase"
+  ],
+  "academic": true
+ },
+ {
+  "word": "inevitable",
+  "phonetic": "/ɪnˈevɪtəbl/",
+  "pos": "adjective",
+  "meaningVi": "không thể tránh khỏi",
+  "meaningEn": "certain to happen",
+  "level": "C1",
+  "topic": "globalization",
+  "examples": [
+   {
+    "sentence": "Some job losses are inevitable with automation.",
+    "vi": "Mất một số việc làm là không thể tránh khỏi khi tự động hóa."
+   }
+  ],
+  "synonyms": [
+   "unavoidable"
+  ],
+  "antonyms": [
+   "avoidable"
+  ],
+  "collocations": [
+   "inevitable consequence"
+  ],
+  "academic": true
+ }
+]

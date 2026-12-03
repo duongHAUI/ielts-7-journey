@@ -1,0 +1,103 @@
+{
+ "slug": "listening-b-alphabet-numbers",
+ "title": "Alphabet & Numbers: Joining a club",
+ "description": "Nghe tên, số điện thoại, tuổi được đánh vần và đọc số.",
+ "category": "Listening",
+ "level": "Beginner",
+ "difficulty": "Easy",
+ "durationMinutes": 8,
+ "topics": [
+  "alphabet-numbers"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Joining a sports club",
+   "instructions": "Nghe cuộc đăng ký thành viên câu lạc bộ và điền thông tin.",
+   "passage": null,
+   "transcript": "Woman: Hello, Green Park Sports Club. How can I help you?\nMan: Hi. I'd like to join the club, please.\nWoman: Sure. What's your first name?\nMan: It's Tom.\nWoman: And your surname?\nMan: Baker. B-A-K-E-R.\nWoman: Thank you. How old are you, Tom?\nMan: I'm nineteen.\nWoman: And what's your phone number?\nMan: It's 0 7 7 1 2, 5 6 0, 3 9 8.\nWoman: Great. Membership is fifteen pounds a month.\nMan: OK, that's fine.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "FormCompletion",
+     "groupInstruction": "Viết MỘT TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "Surname: ______",
+     "answers": [
+      "Baker"
+     ],
+     "explanation": "Tên được đánh vần B-A-K-E-R.",
+     "evidence": "Baker. B-A-K-E-R.",
+     "tags": [
+      "listening.numbers",
+      "pron.alphabet"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 2,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Age: ______",
+     "answers": [
+      "19",
+      "nineteen"
+     ],
+     "explanation": "\"I'm nineteen\" – chú ý phân biệt nineteen (19) và ninety (90).",
+     "evidence": "I'm nineteen.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 3,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Phone number: ______",
+     "answers": [
+      "07712560398",
+      "07712 560 398",
+      "0771 2560 398"
+     ],
+     "explanation": "Ghi lại từng chữ số theo thứ tự người nói đọc.",
+     "evidence": "It's 0 7 7 1 2, 5 6 0, 3 9 8.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    },
+    {
+     "number": 4,
+     "type": "FormCompletion",
+     "groupInstruction": null,
+     "prompt": "Monthly fee: £______",
+     "answers": [
+      "15",
+      "fifteen"
+     ],
+     "explanation": "\"fifteen pounds a month\" – fifteen (15), không phải fifty (50).",
+     "evidence": "Membership is fifteen pounds a month.",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}

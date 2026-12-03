@@ -1,0 +1,223 @@
+{
+ "slug": "reading-ielts-printing",
+ "title": "IELTS Academic: The Printing Revolution",
+ "description": "History – Matching information, short answer, multiple choice.",
+ "category": "Reading",
+ "level": "IELTS",
+ "difficulty": "Hard",
+ "durationMinutes": 20,
+ "topics": [
+  "history",
+  "technology"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Passage – The Printing Revolution",
+   "instructions": "Đọc bài và trả lời các câu hỏi.",
+   "passage": "**The Printing Revolution**\n\n**A** Before the fifteenth century, books in Europe were copied by hand, usually by monks. Producing a single Bible could take a scribe more than a year, so books were rare and extremely expensive. Most people never owned one.\n\n**B** Around 1450, Johannes Gutenberg, a goldsmith from Mainz in Germany, developed a printing press that used movable metal type. Individual letters could be arranged to form a page, printed, and then reused. Gutenberg also created a new oil-based ink that stuck well to metal. His most famous work, the Gutenberg Bible, was completed around 1455; about 180 copies were printed.\n\n**C** It is worth noting that printing was not invented in Europe. Woodblock printing had been used in China since at least the ninth century, and movable type made of clay was developed by Bi Sheng in the eleventh century. However, Chinese writing uses thousands of characters, which made movable type less practical than for European alphabets.\n\n**D** The spread of printing was remarkably fast. By 1500, presses were operating in more than 250 European cities, and an estimated twenty million books had been printed. Prices fell dramatically, and literacy began to rise among merchants and craftsmen.\n\n**E** The consequences were profound. Scientists could share their findings accurately, without the errors that crept in during hand copying. New ideas, including religious arguments, spread more quickly than authorities could control them. Some historians argue that without printing, the Scientific Revolution would not have been possible.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MatchingInformation",
+     "groupInstruction": "Đoạn nào (A–E) chứa thông tin sau?",
+     "prompt": "an explanation of why a technology was less useful in one culture",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Đoạn C: chữ Hán có hàng nghìn ký tự nên chữ rời ít thực tế.",
+     "evidence": "which made movable type less practical than for European alphabets",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MatchingInformation",
+     "groupInstruction": null,
+     "prompt": "figures showing how widely printing spread",
+     "answers": [
+      "D"
+     ],
+     "explanation": "Đoạn D: hơn 250 thành phố, khoảng 20 triệu cuốn sách.",
+     "evidence": "presses were operating in more than 250 European cities",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MatchingInformation",
+     "groupInstruction": null,
+     "prompt": "a reference to improved accuracy of information",
+     "answers": [
+      "E"
+     ],
+     "explanation": "Đoạn E: chia sẻ kết quả chính xác, không có lỗi chép tay.",
+     "evidence": "Scientists could share their findings accurately",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "ShortAnswer",
+     "groupInstruction": "Trả lời câu hỏi. Viết KHÔNG QUÁ BA TỪ VÀ/HOẶC MỘT SỐ.",
+     "prompt": "What was Gutenberg's original profession?",
+     "answers": [
+      "goldsmith",
+      "a goldsmith"
+     ],
+     "explanation": "\"a goldsmith from Mainz\".",
+     "evidence": "a goldsmith from Mainz in Germany",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 3
+     }
+    },
+    {
+     "number": 5,
+     "type": "ShortAnswer",
+     "groupInstruction": null,
+     "prompt": "Approximately how many copies of the Gutenberg Bible were printed?",
+     "answers": [
+      "180",
+      "about 180"
+     ],
+     "explanation": "\"about 180 copies were printed\".",
+     "evidence": "about 180 copies were printed",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 3
+     }
+    },
+    {
+     "number": 6,
+     "type": "ShortAnswer",
+     "groupInstruction": null,
+     "prompt": "Who developed clay movable type in China?",
+     "answers": [
+      "Bi Sheng"
+     ],
+     "explanation": "\"movable type made of clay was developed by Bi Sheng\".",
+     "evidence": "movable type made of clay was developed by Bi Sheng",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 3
+     }
+    },
+    {
+     "number": 7,
+     "type": "MultipleChoice",
+     "groupInstruction": "Chọn đáp án đúng.",
+     "prompt": "What does the writer say about the invention of printing?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Đoạn C: in khắc gỗ ở Trung Quốc từ thế kỷ 9.",
+     "evidence": "It is worth noting that printing was not invented in Europe.",
+     "tags": [
+      "reading.main-idea"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "It began in Germany."
+      },
+      {
+       "key": "B",
+       "text": "It existed in China before Gutenberg."
+      },
+      {
+       "key": "C",
+       "text": "It was invented by monks."
+      },
+      {
+       "key": "D",
+       "text": "It was first used for science."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

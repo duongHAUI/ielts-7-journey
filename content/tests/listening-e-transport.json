@@ -1,0 +1,162 @@
+{
+ "slug": "listening-e-transport",
+ "title": "Transportation: Train station announcements",
+ "description": "Nghe thông báo tại nhà ga: số sân ga, giờ khởi hành, thay đổi lịch trình.",
+ "category": "Listening",
+ "level": "Elementary",
+ "difficulty": "Medium",
+ "durationMinutes": 10,
+ "topics": [
+  "transportation"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Listening",
+   "title": "Station announcements",
+   "instructions": "Nghe các thông báo và trả lời câu hỏi.",
+   "passage": null,
+   "transcript": "Good afternoon. This is an announcement for passengers travelling to Manchester.\nThe two fifteen train to Manchester will now leave from platform six, not platform four.\nPassengers for Leeds, the three o'clock service is delayed by twenty minutes because of a signal problem.\nWe apologise for any inconvenience.\nThe café on platform one is now closed. Hot drinks and snacks are available from the shop near the main entrance.\nPlease keep your luggage with you at all times.",
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Which platform does the Manchester train now leave from?",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Tàu được chuyển sang sân ga 6, \"not platform four\" là thông tin cũ.",
+     "evidence": "will now leave from platform six, not platform four",
+     "tags": [
+      "listening.distractors"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "platform 1"
+      },
+      {
+       "key": "B",
+       "text": "platform 4"
+      },
+      {
+       "key": "C",
+       "text": "platform 6"
+      },
+      {
+       "key": "D",
+       "text": "platform 15"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "ShortAnswer",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ VÀ/HOẶC MỘT SỐ cho mỗi câu trả lời.",
+     "prompt": "What time is the Manchester train?",
+     "answers": [
+      "2:15",
+      "2.15",
+      "two fifteen",
+      "14:15"
+     ],
+     "explanation": "\"The two fifteen train\".",
+     "evidence": "The two fifteen train to Manchester",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 3,
+     "type": "ShortAnswer",
+     "groupInstruction": null,
+     "prompt": "How many minutes is the Leeds train delayed?",
+     "answers": [
+      "20",
+      "twenty"
+     ],
+     "explanation": "\"delayed by twenty minutes\".",
+     "evidence": "delayed by twenty minutes",
+     "tags": [
+      "listening.numbers"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 4,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Why is the Leeds train delayed?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "\"because of a signal problem\".",
+     "evidence": "because of a signal problem",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "bad weather"
+      },
+      {
+       "key": "B",
+       "text": "a signal problem"
+      },
+      {
+       "key": "C",
+       "text": "staff shortage"
+      },
+      {
+       "key": "D",
+       "text": "an accident"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "MultipleChoice",
+     "groupInstruction": null,
+     "prompt": "Where can passengers buy hot drinks now?",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Quán cà phê đã đóng; đồ uống bán ở cửa hàng gần lối vào chính.",
+     "evidence": "available from the shop near the main entrance",
+     "tags": [
+      "listening.detail"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "the café on platform one"
+      },
+      {
+       "key": "B",
+       "text": "the shop near the main entrance"
+      },
+      {
+       "key": "C",
+       "text": "on the train"
+      },
+      {
+       "key": "D",
+       "text": "nowhere"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

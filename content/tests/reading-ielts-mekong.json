@@ -1,0 +1,293 @@
+{
+ "slug": "reading-ielts-mekong",
+ "title": "IELTS Academic: Saving the Mekong Delta",
+ "description": "Environment – Matching information, matching features, sentence completion.",
+ "category": "Reading",
+ "level": "IELTS",
+ "difficulty": "Hard",
+ "durationMinutes": 20,
+ "topics": [
+  "environment"
+ ],
+ "scoring": {},
+ "sections": [
+  {
+   "order": 1,
+   "skill": "Reading",
+   "title": "Passage – Saving the Mekong Delta",
+   "instructions": "Đọc bài và trả lời các câu hỏi.",
+   "passage": "**Saving the Mekong Delta**\n\n**A** The Mekong Delta in southern Vietnam is home to around seventeen million people and produces more than half of the country's rice. Yet this fertile region faces an uncertain future. Rising sea levels, combined with the land itself slowly sinking, mean that salt water is moving further inland each year.\n\n**B** One major cause of the sinking is the extraction of groundwater. As cities and farms have grown, millions of wells have been drilled, and the land above has compacted. According to Dr Minh Tran, a hydrologist, some parts of the delta are sinking by more than two centimetres a year – faster than the sea is rising.\n\n**C** Upstream dams on the Mekong River add to the problem. They trap sediment that would naturally flow down and rebuild the delta. Professor Sarah Lane, who studies river systems, argues that without this sediment the coastline will continue to erode no matter how many sea walls are built.\n\n**D** Farmers are already adapting. In some coastal provinces, rice fields have been converted to shrimp farms, which tolerate salty water. Others alternate between rice in the rainy season and shrimp in the dry season. Economist Le Hoang, however, warns that shrimp farming carries high financial risks, as disease can destroy an entire harvest.\n\n**E** The government has introduced a plan that treats salt water not only as a threat but also as a resource. Instead of trying to keep the sea out completely, it encourages farming systems that work with natural conditions. Dr Tran believes that reducing groundwater use is the single most important step, while Professor Lane insists that regional cooperation on dams is essential.",
+   "transcript": null,
+   "durationMinutes": null,
+   "questions": [
+    {
+     "number": 1,
+     "type": "MatchingInformation",
+     "groupInstruction": "Đoạn nào (A–E) chứa thông tin sau?",
+     "prompt": "a description of a farming method that changes with the seasons",
+     "answers": [
+      "D"
+     ],
+     "explanation": "Đoạn D: lúa mùa mưa, tôm mùa khô.",
+     "evidence": "Others alternate between rice in the rainy season and shrimp in the dry season.",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "type": "MatchingInformation",
+     "groupInstruction": null,
+     "prompt": "the importance of the region for national food production",
+     "answers": [
+      "A"
+     ],
+     "explanation": "Đoạn A: sản xuất hơn một nửa lượng gạo cả nước.",
+     "evidence": "produces more than half of the country's rice",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "type": "MatchingInformation",
+     "groupInstruction": null,
+     "prompt": "a reason why building walls may not be enough",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Đoạn C: thiếu phù sa thì bờ biển vẫn xói mòn dù xây bao nhiêu đê.",
+     "evidence": "no matter how many sea walls are built",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "type": "MatchingInformation",
+     "groupInstruction": null,
+     "prompt": "a change in how a problem is viewed",
+     "answers": [
+      "E"
+     ],
+     "explanation": "Đoạn E: coi nước mặn vừa là mối đe dọa vừa là tài nguyên.",
+     "evidence": "treats salt water not only as a threat but also as a resource",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Đoạn A"
+      },
+      {
+       "key": "B",
+       "text": "Đoạn B"
+      },
+      {
+       "key": "C",
+       "text": "Đoạn C"
+      },
+      {
+       "key": "D",
+       "text": "Đoạn D"
+      },
+      {
+       "key": "E",
+       "text": "Đoạn E"
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "type": "MatchingFeatures",
+     "groupInstruction": "Nối mỗi ý kiến với đúng người (A–C).",
+     "prompt": "Countries in the region need to work together on dams.",
+     "answers": [
+      "B"
+     ],
+     "explanation": "Professor Lane khẳng định hợp tác khu vực về đập là thiết yếu.",
+     "evidence": "Professor Lane insists that regional cooperation on dams is essential",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Dr Minh Tran"
+      },
+      {
+       "key": "B",
+       "text": "Professor Sarah Lane"
+      },
+      {
+       "key": "C",
+       "text": "Le Hoang"
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "type": "MatchingFeatures",
+     "groupInstruction": null,
+     "prompt": "An alternative type of farming involves significant financial danger.",
+     "answers": [
+      "C"
+     ],
+     "explanation": "Le Hoang cảnh báo nuôi tôm có rủi ro tài chính cao.",
+     "evidence": "shrimp farming carries high financial risks",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Dr Minh Tran"
+      },
+      {
+       "key": "B",
+       "text": "Professor Sarah Lane"
+      },
+      {
+       "key": "C",
+       "text": "Le Hoang"
+      }
+     ]
+    },
+    {
+     "number": 7,
+     "type": "MatchingFeatures",
+     "groupInstruction": null,
+     "prompt": "Using less groundwater is the top priority.",
+     "answers": [
+      "A"
+     ],
+     "explanation": "Dr Tran: giảm dùng nước ngầm là bước quan trọng nhất.",
+     "evidence": "Dr Tran believes that reducing groundwater use is the single most important step",
+     "tags": [
+      "reading.paraphrase"
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Dr Minh Tran"
+      },
+      {
+       "key": "B",
+       "text": "Professor Sarah Lane"
+      },
+      {
+       "key": "C",
+       "text": "Le Hoang"
+      }
+     ]
+    },
+    {
+     "number": 8,
+     "type": "SentenceCompletion",
+     "groupInstruction": "Viết KHÔNG QUÁ HAI TỪ lấy từ bài đọc.",
+     "prompt": "Some areas of the delta are sinking by over ______ a year.",
+     "answers": [
+      "two centimetres",
+      "2 centimetres",
+      "2 cm",
+      "two centimeters"
+     ],
+     "explanation": "\"more than two centimetres a year\".",
+     "evidence": "sinking by more than two centimetres a year",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 2
+     }
+    },
+    {
+     "number": 9,
+     "type": "SentenceCompletion",
+     "groupInstruction": null,
+     "prompt": "Dams prevent ______ from reaching the delta.",
+     "answers": [
+      "sediment"
+     ],
+     "explanation": "\"They trap sediment\".",
+     "evidence": "They trap sediment",
+     "tags": [
+      "reading.detail"
+     ],
+     "options": [],
+     "meta": {
+      "maxWords": 1
+     }
+    }
+   ]
+  }
+ ]
+}
